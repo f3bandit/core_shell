@@ -100,17 +100,25 @@ def system_files():
     return files, linux
 
 
+# MiSTer's Main through Edo Tensei (MiSTer-devel's Main_MiSTer merged in every day); its own commits are f3bandit's
+EDO_MAIN = 'https://github.com/f3bandit/EdoTensei_Main_MiSTer.git'
+EDO_AUTHOR = '4943324+f3bandit@users.noreply.github.com'
+
+
 def main_source():
-    """(commit, date, [failed probes]) for Main_MiSTer's latest commit."""
-    d = os.path.join(CACHE, 'MiSTer-devel__Main_MiSTer')
+    """(commit, date, [failed probes]) for Main_MiSTer's latest commit: the newest MiSTer-devel commit Edo Tensei has
+    taken in (the files are Edo Tensei's master: MiSTer-devel's, plus its README and workflow)."""
+    d = os.path.join(CACHE, 'EdoTensei__Main_MiSTer')
     if os.path.isdir(d):
-        subprocess.call(['git', '-C', d, 'fetch', '-q', '--depth', '1', 'origin'])
+        subprocess.call(['git', '-C', d, 'fetch', '-q', '--depth', '50', 'origin'])
         subprocess.call(['git', '-C', d, 'reset', '-q', '--hard', 'origin/HEAD'])
     else:
         os.makedirs(CACHE, exist_ok=True)
-        subprocess.check_call(['git', 'clone', '-q', '--depth', '1',
-                               'https://github.com/MiSTer-devel/Main_MiSTer.git', d])
-    commit = subprocess.check_output(['git', '-C', d, 'log', '-1', '--format=%H %cs']).decode().split()
+        subprocess.check_call(['git', 'clone', '-q', '--depth', '50', EDO_MAIN, d])
+    commit = subprocess.check_output(['git', '-C', d, 'log', '-1', '--format=%H %cs', '--perl-regexp',
+                                      '--author=^(?!.*<%s>)' % re.escape(EDO_AUTHOR)]).decode().split()
+    if not commit:      # (more than 50 commits of Edo Tensei's own on top: its head, then)
+        commit = subprocess.check_output(['git', '-C', d, 'log', '-1', '--format=%H %cs']).decode().split()
     failed = []
     for f, rx, why in PROBES:
         try:

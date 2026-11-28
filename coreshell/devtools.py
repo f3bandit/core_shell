@@ -47,13 +47,16 @@ from . import mains as mn
 
 PATCH_URL = ('https://raw.githubusercontent.com/f3bandit/super-memcard/main/main/patch/'
              'main-mister-super-memcard.patch')
-UPSTREAM = 'https://github.com/MiSTer-devel/Main_MiSTer'
+# MiSTer's own Main comes through Edo Tensei: MiSTer-devel's Main_MiSTer merged in every day, the same commits (and
+# releases/ folder), so a Main built from it is MiSTer's release as it is
+MAIN_REPO = 'f3bandit/EdoTensei_Main_MiSTer'
+UPSTREAM = 'https://github.com/' + MAIN_REPO
 
 # How each Main fork is built. kind: main (a Main_MiSTer fork: the patch applied, the conflicts settled, make),
 # dvd (stock Main + the fork's overlay, its own build script), quake / 3s (a Main wrapper inside the fork's tree).
 # asset: the release file (a regex) and, in a zip, the member that's the Main (a regex), for the stock build's md5.
 FORKS = {
-    'main': dict(repo='MiSTer-devel/Main_MiSTer', name='MiSTer', kind='main', by='Sorgelig and the MiSTer devs'),
+    'main': dict(repo=MAIN_REPO, name='MiSTer', kind='main', by='Sorgelig and the MiSTer devs'),
     'ra': dict(repo='odelot/Main_MiSTer', name='MiSTer_RA', kind='main', by='odelot', link=True,
                asset=(r'^Main_Mister-.*\.zip$', r'(^|/)MiSTer$'), file=lambda t: 'Main_Mister-%s.zip' % t),
     'physical-cd': dict(repo='Anime0t4ku/Main_MiSTer_Physical_Disc', name='MiSTer_Physical-CD', kind='main',
@@ -355,7 +358,7 @@ def _checkout(cache, repo, ref, upstream=True):
         _run(['git', 'clone', '-q', 'https://github.com/%s' % repo, d])
     else:
         _run(['git', 'fetch', '-q', '--tags', 'origin'], cwd=d)
-    if upstream and repo != 'MiSTer-devel/Main_MiSTer':
+    if upstream and repo != MAIN_REPO:
         # Main_MiSTer's history beside the fork's: git apply --3way finds the patch's base files there
         _run('git remote get-url up >/dev/null 2>&1 || git remote add up %s' % UPSTREAM, cwd=d, quiet=True)
         _run(['git', 'fetch', '-q', 'up'], cwd=d)
@@ -563,7 +566,7 @@ def build_fork(fid, ref=None, patch=None, out='shim-mains', cache=None, known=No
         d = _checkout(cache, fork['repo'], tag, upstream=False)
         ref_main = re.search(r'MAIN_MISTER_REF="\$\{MAIN_MISTER_REF:-(\w+)\}"',
                              open(os.path.join(d, 'main', 'build_main.sh')).read()).group(1)
-        m = _checkout(cache, 'MiSTer-devel/Main_MiSTer', ref_main, upstream=False)
+        m = _checkout(cache, MAIN_REPO, ref_main, upstream=False)
         _apply_3way(m, patch)
         _run(['git', '-c', 'user.name=coreshell', '-c', 'user.email=coreshell@localhost', 'commit', '-qam',
               'Super MemCard shim'], cwd=m)
@@ -603,7 +606,7 @@ def build_fork(fid, ref=None, patch=None, out='shim-mains', cache=None, known=No
         os.chmod(os.path.join(fake, 'docker'), 0o755)
         # their pin (Main_MiSTer 3380931, Mar 2026) is older than the patch's base: the old-Main path
         # (_patch_old, as Quake's wrapper); upstream from Coreshell's own clone, no second download
-        up_d = _checkout(cache, 'MiSTer-devel/Main_MiSTer', up, upstream=False)
+        up_d = _checkout(cache, MAIN_REPO, up, upstream=False)
         env = dict(os.environ, PATH=fake + os.pathsep + os.environ.get('PATH', ''), UPSTREAM_URL=up_d,
                    OUTPUT_DIR=os.path.join(cache, 'hybrid-build'))
         shutil.rmtree(env['OUTPUT_DIR'], ignore_errors=True)

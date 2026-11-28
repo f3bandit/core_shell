@@ -364,16 +364,16 @@ pick_point() {
 }
 
 # do_rollback <point> <hold 0|1>
-# fetch_linux <version e.g. 260907> <dest> : that MiSTer Linux release's linux.img, from MiSTer-devel's
-# SD installer repository (the same releases MiSTer's own updater installs), checked by 7-Zip's CRC
+# fetch_linux <version e.g. 260907> <dest> : that MiSTer Linux release's linux.img, from Edo Tensei's copy of
+# MiSTer-devel's SD installer repository (EdoTensei_SD-Installer_MiSTer, merged in every day) (the same releases MiSTer's own updater installs), checked by 7-Zip's CRC
 fetch_linux() {
 	local v="$1" dst="$2" rel url w part n=0 ca=()
 	rel="release_20$v"
 	w="$POINTS_DIR/download"
 	rm -rf "$w"; mkdir -p "$w" || return 1
 	[ -f /etc/ssl/certs/cacert.pem ] && ca=(--cacert /etc/ssl/certs/cacert.pem)
-	url="https://raw.githubusercontent.com/MiSTer-devel/SD-Installer-Win64_MiSTer/master"
-	echo "Downloading MiSTer Linux $v from MiSTer-devel..."
+	url="https://raw.githubusercontent.com/f3bandit/EdoTensei_SD-Installer_MiSTer/master"
+	echo "Downloading MiSTer Linux $v from Edo Tensei..."
 	if curl -fsL "${ca[@]}" -o "$w/$rel.7z" "$url/$rel.7z" 2>/dev/null; then
 		n=1
 	else
