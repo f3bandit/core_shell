@@ -27,7 +27,8 @@
     "SG",
     "SC",
     "BIN",
-    "ROM"
+    "ROM",
+    "SMS"
    ],
    "label": "Cartridge"
   },
@@ -82,7 +83,8 @@
     "SG",
     "SC",
     "BIN",
-    "ROM"
+    "ROM",
+    "SMS"
    ],
    "label": "Cartridge",
    "page": 0,
@@ -236,6 +238,43 @@
     "H1"
    ],
    "key": "Machine/SF-7000",
+   "mgl_ok": true
+  },
+  {
+   "page": "Machine",
+   "name": "SK-1100 keyboard",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    30,
+    30
+   ],
+   "core_flags": [
+    "H2"
+   ],
+   "key": "Machine/SK-1100 keyboard",
+   "mgl_ok": true
+  },
+  {
+   "page": "Machine",
+   "name": "Cart RAM",
+   "values": [
+    "Auto",
+    "Off",
+    "2KB",
+    "16KB",
+    "32KB"
+   ],
+   "default": "Auto",
+   "bits": [
+    27,
+    29
+   ],
+   "core_flags": [],
+   "key": "Machine/Cart RAM",
    "mgl_ok": true
   },
   {
@@ -409,10 +448,11 @@
  "hide": [],
  "source": {
   "repo": "MiSTer-devel/SC3000_MiSTer",
-  "commit": "7528f78ce7764b5da0041d75865319115ad6ce37",
+  "commit": "a6ad9edb2d8962896cbc9ce5d60e779d129240fc",
   "file": "SC3000.sv",
-  "rbf": "SC3000_20261125.rbf",
-  "rbf_md5": "7141c8ac2c217eec3c687514f40ce0a9",
-  "from": "source"
+  "rbf": "SC3000_20261126.rbf",
+  "rbf_md5": "e0b983cf85fdf51816f86122b0966b61",
+  "from": "source",
+  "confstr_sha1": "b9c9fcf01dee1b59a70e7a94709acf02159745cd"
  }
 }
