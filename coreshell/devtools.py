@@ -360,7 +360,8 @@ def _checkout(cache, repo, ref, upstream=True):
         _run(['git', 'fetch', '-q', '--tags', 'origin'], cwd=d)
     if upstream and repo != MAIN_REPO:
         # Main_MiSTer's history beside the fork's: git apply --3way finds the patch's base files there
-        _run('git remote get-url up >/dev/null 2>&1 || git remote add up %s' % UPSTREAM, cwd=d, quiet=True)
+        # (set-url: a clone cached from before the switch to Edo Tensei has "up" at MiSTer-devel)
+        _run('git remote set-url up %s 2>/dev/null || git remote add up %s' % (UPSTREAM, UPSTREAM), cwd=d, quiet=True)
         _run(['git', 'fetch', '-q', 'up'], cwd=d)
     _run(['git', 'reset', '-q', '--hard'], cwd=d)
     _run(['git', 'clean', '-qfdx'], cwd=d)
