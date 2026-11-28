@@ -357,7 +357,8 @@ def _checkout(cache, repo, ref, upstream=True):
     if not os.path.isdir(os.path.join(d, '.git')):
         _run(['git', 'clone', '-q', 'https://github.com/%s' % repo, d])
     else:
-        _run(['git', 'fetch', '-q', '--tags', 'origin'], cwd=d)
+        # (--force: a fork that moved one of its tags (ZaparooProject did) made a cached clone's fetch exit 1)
+        _run(['git', 'fetch', '-q', '--tags', '--force', 'origin'], cwd=d)
     if upstream and repo != MAIN_REPO:
         # Main_MiSTer's history beside the fork's: git apply --3way finds the patch's base files there
         # (set-url: a clone cached from before the switch to Edo Tensei has "up" at MiSTer-devel)
