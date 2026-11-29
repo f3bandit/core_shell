@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/MCR3Scroll_20240525.rbf",
+ "rbf_md5": "6ea33b0bf55e8aff51630e4e356365c5",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.MCR3SC;;H0OEF,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];H3H0O2,Orientation,Vert,Horz;O35,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;D4OD,Deinterlacer Hi-Res,Off,On;-;H2OA,Accelerator,Digital,Analog;H2OBC,Steering,Digital,Analog X,Paddle;h1O9,Show Lamps,Off,On;-;DIP;-;R0,Reset;J1;V,v240525",
+ "dumped": "2026-11-29T07:31:58"
+}

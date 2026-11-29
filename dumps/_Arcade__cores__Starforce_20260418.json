@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/Starforce_20260418.rbf",
+ "rbf_md5": "6e220f3b23fc4aa26aa52d41fc0cea17",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "StarForce;;-;HFO1,Aspect Ratio,Original,Wide;HFO2,Orientation,Vert,Horz;O7,Flip Screen,Off,On;O8,Pause,Off,On;O35,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;-;DIP;-;O6,Invincibility,OFF,ON;R[0],Reset and close OSD;v,6;J1,Fire,Start 1P,Coin,Pause,Start 2P;jn,A,Start,Select,L,R;V,v260418",
+ "dumped": "2026-11-29T07:40:35"
+}

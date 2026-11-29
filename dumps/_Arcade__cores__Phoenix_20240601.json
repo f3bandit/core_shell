@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/Phoenix_20240601.rbf",
+ "rbf_md5": "5a727df8eb17169e1cd0e035d482af57",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.PHNX;;H0OJK,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];H0O2,Orientation,Vert,Horz;O35,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;OF,Flip Screen,Off,On;-;O89,Lives,3,4,5,6;ODE,Bonus Life,3k/30k,4k/40k,5k/50k,6k/60k;OC,Cabinet,Upright,Cocktail;-;H1OR,Autosave Hiscores,Off,On;P1,Pause options;P1OP,Pause when OSD is open,On,Off;P1OQ,Dim video after 10s,On,Off;-;R0,Reset;J1,Fire,Barrier,Start 1P,Start 2P,Coin,Pause;jn,A,B,Start,Select,R,C;V,v240601",
+ "dumped": "2026-11-29T07:33:36"
+}

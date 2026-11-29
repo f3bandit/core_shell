@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/CrystalCastles_20240526.rbf",
+ "rbf_md5": "169d759525e38bfff57c783064411d47",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.CrystalCastles;;-;O[122:121],Aspect ratio,Original,Full Screen,[ARC1],[ARC2];O2,Self Test Mode,Off,On;O3,Cabinet,Upright,Cocktail;-;O45,TrackBall,Joystick Digital,Joystick Analog,Mouse,SNAC;O67,Sensitivity,25%,50%,100%,200%;-;R0,Reset;J1,Jump/Start 1,Jump/Start 2,Coin Left,Coin Right,Coin Aux,Slam;V,v240526",
+ "dumped": "2026-11-29T07:26:45"
+}

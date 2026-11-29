@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/vimana_20240404.rbf",
+ "rbf_md5": "737fc2aefd0f3bcf453cf55fb45e579d",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "Toaplan V1;;-;P1,Video Settings;P1-;P1O89,Aspect Ratio,Original,Full Screen,[ARC1],[ARC2];P1O3,Orientation,Horz,Vert;P1-;P1O46,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%,CRT 100%;P1OA,Force Scandoubler,Off,On;P1-;P1O7,Video Mode,NTSC,PAL;P1OM,Video Signal,RGBS/YPbPr,Y/C;P1OJ,Refresh Rate,Native,NTSC;P1-;P1OOR,H-sync Pos Adj,0,1,2,3,4,5,6,7,-8,-7,-6,-5,-4,-3,-2,-1;P1OSV,V-sync Pos Adj,0,1,2,3,4,5,6,7,-8,-7,-6,-5,-4,-3,-2,-1;P1-;P1oOR,H-sync Width Adj,0,1,2,3,4,5,6,7,-8,-7,-6,-5,-4,-3,-2,-1;P1oSV,V-sync Width Adj,0,1,2,3,4,5,6,7,-8,-7,-6,-5,-4,-3,-2,-1;P1-;P2,Audio Settings;P2-;P2oBC,OPL2 Volume,Default,50%,25%,0%;P2-;-;P3,Core Options;P3-;P3o6,Swap P1/P2 Joystick,Off,On;P3-;P3OF,68k Freq.,10Mhz,17.5MHz;P3-;P3o0,Scroll Debug,Off,On;P3-;DIP;-;OK,Pause OSD,Off,When Open;OL,Dim Video,Off,10s;-;R0,Reset;V,v240404",
+ "dumped": "2026-11-29T07:18:00"
+}

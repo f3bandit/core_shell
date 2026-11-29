@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/Pong_20240601.rbf",
+ "rbf_md5": "43d5ac686a8e60b09e64b545b594b71c",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.PONG;;-;H0OEF,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];O35,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;-;O8,Max Points,11,15;O9A,Control P1,Y,X,Inv-X,Paddle;OBC,Control P2,Y,X,Inv-X,Paddle;-;R0,Reset;J1,Start;jn,Start;V,v240601",
+ "dumped": "2026-11-29T07:33:58"
+}

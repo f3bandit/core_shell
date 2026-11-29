@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/TaitoF2_20251027.rbf",
+ "rbf_md5": "13d56745169a7f4abc10004ab79ca9d8",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "TaitoF2;SS3E000000:400000;-;P1,Video Settings;P1O[2:1],Aspect ratio,Original,Full Screen,[ARC1],[ARC2];P1O[5:3],Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;P1O[7:6],Scale,Normal,V-Integer,Narrower HV-Integer,Wider HV-Integer;P1-;P1O[8],Orientation,Horz,Vert;P1-;P1O[19],Consumer CRT Sync,On,Off;P1O[13:9],Analog Video H-Pos,0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-15,-14,-13,-12,-11,-10,-9,-8,-7,-6,-5,-4,-3,-2,-1;P1O[18:14],Analog Video V-Pos,0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-15,-14,-13,-12,-11,-10,-9,-8,-7,-6,-5,-4,-3,-2,-1;-;O[33:32],Rotary Input,Joystick,Paddle,Spinner,D-Pad;O[36:34],Rotary Sensitivity,100%,50%,25%,12%,6%,200%,150%,125%;O[37],Rotary Invert,No,Yes;-;O[38],OSD Pause,No,Yes;O[39],Pause Dim,Yes,No;-;O[42:41],Savestate Slot,1,2,3,4;O[40],Autoincrement Slot,Off,On;R[43],Save state (Alt-F1);R[44],Restore state (F1);-;DIP;-;T[0],Reset;R[0],Reset and close OSD;I,Load=DPAD Up|Save=Down|Slot=L+R,Active Slot 1,Active Slot 2,Active Slot 3,Active Slot 4,Save to state 1,Restore state 1,Save to state 2,Restore state 2,Save to state 3,Restore state 3,Save to state 4,Restore state 4;DEFMRA,/_Development/F2.mra;v,1;V,v251027",
+ "dumped": "2026-11-29T07:41:26"
+}

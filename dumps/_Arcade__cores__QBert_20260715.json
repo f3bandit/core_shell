@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/QBert_20260715.rbf",
+ "rbf_md5": "ec73113251d7892f170efef5bf0f6146",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "QBert;;-;H0O89,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];O5,Orientation,Vert,Horz;OFH,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;OB,Flip Screen,Off,On;-;O6,Test mode,Off,On;O7,Original column bug,Off,On;OA,Diagonal joystick,Off,On;OE,Pause,Off,On;OCD,Trackball speed,25%,50%,100%;-;DIP;-;R0,Reset and close OSD;J1,Service Select,Start 1P,Start 2P,Coin,Pause;jn,A,Start,Select,R;jp,B,Start,,Select;V,v260715",
+ "dumped": "2026-11-29T07:34:31"
+}

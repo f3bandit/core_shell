@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/Performan_20260714.rbf",
+ "rbf_md5": "26da6aa4a384c18f93c14294aa3839db",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.PERFORMAN;;OTU,Aspect ratio,Original,Full Screen;O2,Orientation,Vert,Horz;O6,Flip,Off,On;O35,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;-;DIP;-;H1OS,Autosave Hiscores,Off,On;P1,Pause options;P1OP,Pause when OSD is open,On,Off;P1OQ,Dim video after 10s,On,Off;-;R0,Reset;J1,Button 1,Button 2,Start 1P,Start 2P,Coin,Pause;V,v260714",
+ "dumped": "2026-11-29T07:33:31"
+}

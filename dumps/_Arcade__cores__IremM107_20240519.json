@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/IremM107_20240519.rbf",
+ "rbf_md5": "3f5edabfd3b99ffb448ad8726b1e237f",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "IremM107;;-;P1,Video Settings;P1O[2:1],Aspect ratio,Original,Full Screen,[ARC1],[ARC2];P1O[31:29],Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;P1O[6:5],Scale,Normal,V-Integer,Narrower HV-Integer,Wider HV-Integer;P1-;P1O[10],Orientation,Horz,Vert;P1-;P1O[11],Squished 224p,Off,On;P1-;P1O[21:17],Analog Video H-Pos,0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-15,-14,-13,-12,-11,-10,-9,-8,-7,-6,-5,-4,-3,-2,-1;P1O[26:22],Analog Video V-Pos,0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-15,-14,-13,-12,-11,-10,-9,-8,-7,-6,-5,-4,-3,-2,-1;-;O[7],OSD Pause,Off,On;-;O[8],Autosave Score Data,Off,On;-;O[28:27],FX Volume,Normal,Medium (-3dB),Low (-6dB),Lowest (-9dB);-;O[16],CPU Speed,Normal,Turbo;-;DIP;-;P2,Debug;P2-;P2O[64],Layer 1,On,Off;P2O[65],Layer 2,On,Off;P2O[66],Layer 3,On,Off;P2O[67],Layer 4,On,Off;P2-;P2O[68],Solid Sprites,Off,On;-;T[0],Reset;DEFMRA,/_Arcade/m107.mra;V,v240519",
+ "dumped": "2026-11-29T07:30:18"
+}

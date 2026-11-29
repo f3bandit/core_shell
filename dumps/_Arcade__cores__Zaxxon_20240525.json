@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/Zaxxon_20240525.rbf",
+ "rbf_md5": "9202308fd1432e4a36ce17523ecd6d17",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "ZAXXON;;-;H0OJK,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];H0O2,Orientation,Vert,Horz;O35,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;-;H1OR,Autosave Hiscores,Off,On;P1,Pause options;P1OP,Pause when OSD is open,On,Off;P1OQ,Dim video after 10s,On,Off;-;DIP;-;O7,Flip,Off,On;-;R0,Reset;J1,Fire 1,Fire 2,Start 1P,Start 2P,Coin,Pause;jn,A,B,Start,Select,R,L;V,v240525",
+ "dumped": "2026-11-29T07:43:39"
+}

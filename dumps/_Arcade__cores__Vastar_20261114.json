@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/Vastar_20261114.rbf",
+ "rbf_md5": "eba5f71e5ee71c8ed4686c3ad83d70ff",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "VASTAR;;P1,Video Options;P1ODE,Aspect Ratio,Original,Full screen,[ARC1],[ARC2];P1OC,Orientation,Vert,Horz;P1OB,HDMI Flip,Off,On;P1OM,CRT Flip,Off,On;P1OFH,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;-;H1OR,Autosave Hiscores,Off,On;P2,Pause Options;P2OP,Pause when OSD is open,On,Off;P2OQ,Dim video after 10s,On,Off;-;DIP;-;P3,Screen Centering;P3O36,H Center,0,+1,+2,+3,+4,+5,+6,+7,-8,-7,-6,-5,-4,-3,-2,-1;P3O7A,V Center,0,+1,+2,+3,+4,+5,+6,+7,-8,-7,-6,-5,-4,-3,-2,-1;-;R0,Reset;J1,Fire,Fire2,Start P1,Start P2,Coin,Pause;jn,A,B,Start,R,Select,L;V,v261114",
+ "dumped": "2026-11-29T07:43:12"
+}

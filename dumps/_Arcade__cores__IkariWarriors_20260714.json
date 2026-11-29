@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/IkariWarriors_20260714.rbf",
+ "rbf_md5": "c45a290be82c6d2f5ac21b4577811b1b",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "Ikari Warriors;;-;P1,Screen Settings;P1-;P1O[9:8],Aspect ratio,Original,Full Screen,[ARC1],[ARC2];P1O[10],Orientation,Horz.,Vert.;P1O[11],Rotate CCW,Off,On;P1O[6:4],Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;P1-;-;P2,Other Video Settings;P2-;P2O[14],VGA Scaler,Off,On;P2O[15],Flip,Off,On;P2-;P3,SNAC & GRS Super JoyStick;P3-;P3O[21:20],DB15 Devices,Off,OnlyP1,OnlyP2,P1&P2;P3O[23:22],Native LS-30 Adapter,Off,OnlyP1,OnlyP2,P1&P2;P3O[24],Use GRS Super JoyStick (Keystroke Mode), Off, On;P3-;P4,Debug;P4-;P4O[16],Side Layer,On,Off;P4O[17],Back Layer,On,Off;P4O[18],Front1 Layer,On,Off;P4O[19],Front2 Layer,On,Off;P4-;H1O[30:29],Rotary Speed,Normal,Slow,Fast,Very Fast;DIP;-;T[0],Reset;R[0],Reset and close OSD;J1,Shot,Grenade,Start1,Coin1,Rotate Left,Rotate Right,Pause,Service;jn,A,B,Start,Select,L,R,X,Y;DEFMRA,IkariWarriors_JP.mra;V,v260714",
+ "dumped": "2026-11-29T07:30:07"
+}

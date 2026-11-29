@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/ST-V_20251003.rbf",
+ "rbf_md5": "be9bffd1b64242fed5aaf2debe979604",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "ST-V;;-;D1O[30],BIOS select,Default,Alternative;-;D0O[26],Autosave,Off,On;-;P1,Audio & Video;P1-;P1o[63:62],Aspect ratio,Original,Full Screen,[ARC1],[ARC2];P1O[11],320x224 Aspect,Original,Corrected;P1O[29],Deinterlacing, Weave, Bob;P1-;P1o[50],Composite Blend,Off,On;P1-;P1o[64],Horizontal Crop,Off,On;D8P1o[81:80],Vertical Crop,Disabled,216p(5x),224p;D8P1o[54:51],Crop Offset,0,2,4,8,10,12,-12,-10,-8,-6,-4,-2;P1o[56:55],Scale,Normal,V-Integer,Narrower HV-Integer,Wider HV-Integer;P1-;P1o[75],CRT H/V offset,Off,On;D5P1o[69:65],CRT H offset,0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-15,-14,-13,-12,-11,-10,-9,-8,-7,-6,-5,-4,-3,-2,-1;D5P1o[74:70],CRT V offset,0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-15,-14,-13,-12,-11,-10,-9,-8,-7,-6,-5,-4,-3,-2,-1;P2,Input;P2-;P3,Hardware;P3-;P3OS,Timing,Original,Fast;P3OV,Blurred VDP1 mesh,Off,On;-;R0,Reset;J1,B1,B2,B3,B4,B5,B6,Start,Coin,Service,Test;V,v251003",
+ "dumped": "2026-11-29T07:38:49"
+}

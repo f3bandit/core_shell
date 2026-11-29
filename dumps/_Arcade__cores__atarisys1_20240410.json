@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/atarisys1_20240410.rbf",
+ "rbf_md5": "6091b1c6717a906f623e9b5f00efb08c",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.ATARISYS1;;-;O[122:121],Aspect ratio,Original,Full Screen,[ARC1],[ARC2];O[5:3],Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;-;O[6],Service,Off,On;-;O[7],Mouse Buttons,Normal,Swapped;O[9:8],Marble Speed,1:1,1:2,1:4,1:8;-;R[0],Reset;-;J1,Button1,Button2,Button3,Button4,Coin,VStart;jn,A,B,X,Y,R,Start;V,v240410",
+ "dumped": "2026-11-29T07:43:48"
+}

@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/TNKIII_20240615.rbf",
+ "rbf_md5": "9db7b796d4191006b2532be3fa861fdb",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "SNK_TripleZ80;;-;P1,Screen Settings;P1-;P1O[9:8],Aspect ratio,Original,Full Screen,[ARC1],[ARC2];P1O[10],Orientation,Horz.,Vert.;P1O[11],Rotate CCW,Off,On;P1O[6:4],Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;P1-;-;P2,Other Settings;P2-;P2O[14],VGA Scaler,Off,On;P2O[15],Flip,Off,On;P2O[16],Side Layer,On,Off;P2O[17],Back Layer,On,Off;P2O[18],Front Layer,On,Off;P2-;P3,SNAC & GRS Super JoyStick;P3-;P3O[21:20],DB15 Devices,Off,OnlyP1,OnlyP2,P1&P2;P3O[23:22],Native LS-30 Adapter,Off,OnlyP1,OnlyP2,P1&P2;P3O[24],Use GRS Super JoyStick (Keystroke Mode), Off, On;P3-;H1O[30:29],Rotary Speed,Normal,Slow,Fast,Very Fast;DIP;-;T[0],Reset;R[0],Reset and close OSD;J1,PUSH1,PUSH2,Start1,Coin,Rotate Left,Rotate Right,Service,Pause;jn,A,B,Start,C,L,R,X,Y,Z;DEFMRA,TNKIII.mra;V,v240615",
+ "dumped": "2026-11-29T07:40:58"
+}

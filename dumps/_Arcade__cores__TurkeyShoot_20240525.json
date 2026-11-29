@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/TurkeyShoot_20240525.rbf",
+ "rbf_md5": "82960b9efa7be9820e4333bcd3367aed",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.TURKEYSHOOT;;-;O[9:8],Aspect ratio,Original,Full Screen,[ARC1],[ARC2];O[5:3],Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;-;O[10],Advance,Off,On;O[11],Auto Up,Off,On;O[12],High Score Reset,Off,On;-;R[0],Reset;J1,Fire,Grenade,Gobble,Start 1P,Start 2P,Coin;jn,A,B,X,Start,Select,R;V,v240525",
+ "dumped": "2026-11-29T07:42:49"
+}

@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/armedf_20221013.rbf",
+ "rbf_md5": "a94c221b2fe4f01cadb42e72ca4b6f2b",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "Armed F;;-;P1,Video Settings;P1-;P1O89,Aspect Ratio,Original,Full Screen,[ARC1],[ARC2];P1O3,Orientation,Horz,Vert;P1-;P1O46,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%,CRT 100%;P1OA,Force Scandoubler,Off,On;P1-;P1O7,Video Mode,NTSC,PAL;P1OM,Video Signal,RGBS/YPbPr,Y/C;P1-;P1OOR,H-sync Pos Adj,0,1,2,3,4,5,6,7,-8,-7,-6,-5,-4,-3,-2,-1;P1OSV,V-sync Pos Adj,0,1,2,3,4,5,6,7,-8,-7,-6,-5,-4,-3,-2,-1;P1-;P1oOR,H-sync Width Adj,0,1,2,3,4,5,6,7,-8,-7,-6,-5,-4,-3,-2,-1;P1oSV,V-sync Width Adj,0,1,2,3,4,5,6,7,-8,-7,-6,-5,-4,-3,-2,-1;P1-;P2,Pause Options;P2-;P2OK,Pause when OSD is open,Off,On;P2OL,Dim video after 10s,Off,On;-;P3,Debug Settings;P3-;P3OB,Turbo (Legion Sets),Off,On;P3o3,Service Menu,Off,On;P3o4,Debug Menu,Off,On;P3-;P3o5,Text Layer,On,Off;P3o6,Foreground Layer,On,Off;P3o7,Background Layer,On,Off;P3o8,Sprite Layer,On,Off;P3-;DIP;-;R0,Reset;J1,Button 1,Button 2,Button 3,Start,Coin,Pause;jn,A,B,X,R,L,Start;V,v221013",
+ "dumped": "2026-11-29T06:53:50"
+}

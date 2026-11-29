@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/SNK_TripleZ80_20260109.rbf",
+ "rbf_md5": "3c56beee05457d3f89f00d0070699e4d",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "SNK_TripleZ80;;-;P1,Screen Settings;P1-;P1O[9:8],Aspect ratio,Original,Full Screen,[ARC1],[ARC2];P1O[10],Orientation,Horz.,Vert.;P1O[11],Rotate CW,Off,On;P1O[6:4],Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;P1-;-;P2,Other Settings;P2-;P2O[14],VGA Scaler,Off,On;P2O[15],Flip,Off,On;P2O[16],Side Layer,On,Off;P2O[17],Back Layer,On,Off;P2O[18],Front Layer,On,Off;P2-;P3,SNAC;P3-;P3O[21:20],DB15 Devices,Off,OnlyP1,OnlyP2,P1&P2;P3-;DIP;-;T[0],Reset;R[0],Reset and close OSD;J1,Fire,Missile,Armor,Start,Coin,Pause,Service;jn,A,B,C,Start,X,Y,Z;V,v260109",
+ "dumped": "2026-11-29T07:38:44"
+}

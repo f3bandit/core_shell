@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/BurgerTime_20240525.rbf",
+ "rbf_md5": "fa6e1733ed974c2b3e0e04bbf891703a",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.BTIME;;H0OJK,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];H0O2,Orientation,Vert,Horz;O35,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;O7,Flip Screen,Off,On;O8,Video timing,Original,59.8Hz;-;H1OR,Autosave Hiscores,Off,On;P1,Pause options;P1OP,Pause when OSD is open,On,Off;P1OQ,Dim video after 10s,On,Off;-;DIP;-;R0,Reset;J1,Fire,Start 1P,Start 2P,Coin,Pause;jn,A,Start,Select,R,L;V,v240525",
+ "dumped": "2026-11-29T07:25:26"
+}

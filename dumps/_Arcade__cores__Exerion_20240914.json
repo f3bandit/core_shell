@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/Exerion_20240914.rbf",
+ "rbf_md5": "fd24fff97c0df9d6af8ad810a5d907a6",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.EXERION;;P1,Video Settings;P1O[20:19],Aspect ratio,Original,Full Screen,[ARC1],[ARC2];P1O[5:3],Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;P1O[7:6],Scale,Normal,V-Integer,Narrower HV-Integer,Wider HV-Integer;P1O[2],Orientation,Vert,Horz;-;DIP;-;O[28],Autosave Hiscores,Off,On;P3,Pause options;P3O[25],Pause when OSD is open,On,Off;P3O[26],Dim video after 10s,On,Off;-;R0,Reset;J1,Fire,Fast Fire,Start 1P,Start 2P,Coin,Pause;v,0;V,v240914",
+ "dumped": "2026-11-29T07:28:21"
+}

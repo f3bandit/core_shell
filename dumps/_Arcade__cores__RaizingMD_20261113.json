@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/RaizingMD_20261113.rbf",
+ "rbf_md5": "0bc674345b5e9bcb87052c340143040d",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "RaizingMD;SS3E000000:400000;P1,Video Settings;P1O[17:16],Aspect Ratio,Original,Full Screen,[ARC1],[ARC2];P1O[40:39],Rotate Screen,Yes,No (Original),No (Flip);P1O[3],Scandoubler,Off,On;P1O[5:4],CRT Scanlines,None,25%,50%,75%;P1-;P1O[48],CRT H-Scale,Off,On;P1O[76:72],CRT Width,0,+1,+2,+3,+4,+5,+6,+7,+8,+9,+10,+11,+12,+13,+14,-14,-13,-12,-11,-10,-9,-8,-7,-6,-5,-4,-3,-2,-1;P1O[81:77],CRT H Offset,0,+1,+2,+3,+4,+5,+6,+7,+8,+9,+10,+11,+12,+13,+14,-14,-13,-12,-11,-10,-9,-8,-7,-6,-5,-4,-3,-2,-1;P1O[86:82],CRT V Offset,0,+1,+2,+3,+4,+5,+6,+7,+8,+9,+10,+11,+12,+13,+14,-14,-13,-12,-11,-10,-9,-8,-7,-6,-5,-4,-3,-2,-1;P2,Audio Settings;H0P2O[7:6],FX Volume,High,Very High,Very Low,Low;H0P2O[8],FX,On,Off;H0P2O[9],FM,On,Off;h0P2O[7:6],Volume,Normal,200%,50%,75%;h0P2O[8],Audio,On,Off;-;DIP;-;O[65:64],Savestate Slot,1,2,3,4;O[66],Autoincrement Slot,Off,On;R[67],Save State;R[68],Restore State;-;O[69],Autosave NVRAM,Off,On;T[70],Save NVRAM;-;R[0],Reset;I,Load=Up|Save=Down|Slot=Left+Right,Active Slot 1,Active Slot 2,Active Slot 3,Active Slot 4,Save State 1,Restore State 1,Save State 2,Restore State 2,Save State 3,Restore State 3,Save State 4,Restore State 4,Incompatible State;v,1;V,v261113",
+ "dumped": "2026-11-29T07:34:49"
+}

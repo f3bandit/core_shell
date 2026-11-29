@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/Cosmic_20241217.rbf",
+ "rbf_md5": "920c89f6d88f8262551d53ee8386c655",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.COSMIC;;OOR,CRT H adjust,0,+1,+2,+3,+4,+5,+6,+7,-8,-7,-6,-5,-4,-3,-2,-1;OSV,CRT V adjust,0,+1,+2,+3,+4,+5,+6,+7,-8,-7,-6,-5,-4,-3,-2,-1;H0OJK,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];H1H0O2,Orientation,Vert,Horz;O35,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;-;DIP;-;H2ON,Autosave Hiscores,Off,On;P1,Pause options;P1OL,Pause when OSD is open,On,Off;P1OM,Dim video after 10s,On,Off;-;R0,Reset;J1,Fire 1,Fire 2,Start 1P,Start 2P,Coin,Pause;jn,A,B,Start,Select,R,L;V,v241217",
+ "dumped": "2026-11-29T07:26:22"
+}

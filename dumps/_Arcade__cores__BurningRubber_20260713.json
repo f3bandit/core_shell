@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/BurningRubber_20260713.rbf",
+ "rbf_md5": "fa5b4cc789bfbbb63eb468a2492b4361",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.BRUBBR;;H0OJK,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];H0O2,Orientation,Vert,Horz;O1,Flip,Off,On;O35,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;h1ON,Autosave Hiscores,Off,On;-;DIP;-;P1,Pause options;P1OL,Pause when OSD is open,On,Off;P1OM,Dim video after 10s,On,Off;-;R0,Reset;J1,Fire,Start 1P,Start 2P,Coin,Pause;jn,A,Start,Select,R;V,v260713",
+ "dumped": "2026-11-29T07:25:31"
+}

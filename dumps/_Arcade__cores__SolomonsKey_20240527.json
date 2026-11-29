@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/SolomonsKey_20240527.rbf",
+ "rbf_md5": "69f13d2b522c02459fa4995c99b8e135",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.SolmnsKey;;H0O12,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];O35,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;-;O89,Difficulty,Normal,Middle,Easy,Hard;OAB,Lives,3,5,4,2;OCD,Timer Speed,Normal,Faster,Slow,Fastest;OE,Extra,Normal,Difficult;OGI,Bonus Life,30k 200k 500k,30k,30k 200k,200k,100k 300k 800k,100k,100k 300k,None;-;OF,Demo Sound,On,Off;-;OOS,Analog Video H-Pos,0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31;OTV,Analog Video V-Pos,0,1,2,3,4,5,6,7;-;R0,Reset;J1,Trig1,Trig2,Start 1P,Start 2P,Coin;jn,A,B,Start,Select,R;V,v240527",
+ "dumped": "2026-11-29T07:39:53"
+}

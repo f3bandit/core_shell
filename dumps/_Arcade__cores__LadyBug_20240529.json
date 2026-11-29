@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/LadyBug_20240529.rbf",
+ "rbf_md5": "3530a42a99528bc43e06e19b3c1a102f",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.LADYBG;;H0OJK,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];H1H0O2,Orientation,Vert,Horz;H1H0O6,Vertical flip,Off,On;O35,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;-;H2OR,Autosave Hiscores,Off,On;P1,Pause options;P1OP,Pause when OSD is open,On,Off;P1OQ,Dim video after 10s,On,Off;-;DIP;-;R0,Reset;J1,Fire,Bomb,Start 1P,Start 2P,Coin,Pause;jn,A,B,Start,Select,R,L;V,v240529",
+ "dumped": "2026-11-29T07:31:22"
+}

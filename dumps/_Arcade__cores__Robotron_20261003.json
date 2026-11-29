@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/Robotron_20261003.rbf",
+ "rbf_md5": "3e5df95d44b424c9dc6dd33f5b751ebc",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.ROBTRN;;-;H0OGH,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];H1H0O2,Orientation,Vert,Horz;O35,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;-;h2O6,Fire,4-way,Move+Fire;h3O67,Control,Mode 1,Mode 2,Cabinet;h4O67,Fire,4-way,Move with Fire,Second Joystick;h2h3h4-;DIP;-;H5OR,Autosave Hiscores,Off,On;P1,Pause options;P1OP,Pause when OSD is open,On,Off;P1OQ,Dim video after 10s,On,Off;-;R0,Reset;J1,Fire 1,Fire 2,Fire 3,Fire 4,Start 1P,Start 2P,Coin,Pause;V,v261003",
+ "dumped": "2026-11-29T07:35:18"
+}

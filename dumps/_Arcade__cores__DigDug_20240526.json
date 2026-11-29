@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/DigDug_20240526.rbf",
+ "rbf_md5": "ce7de9e76ce2c7b0e3640450d155ec6a",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.DIGDUG;;H0OJK,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];H0O2,Orientation,Vert,Horz;O35,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;-;O89,Difficulty,Medium,Hardest,Easy,Hard;OAB,Life,3,5,1,2;OCE,Bonus Life,M3,M4,M5,M6,M7,Nothing,M1,M2;OF,Allow Continue,No,Yes;OG,Demo Sound,Off,On;-;OH,Service Mode,Off,On;OI,Vertical flip,Off,On;H1OR,Autosave Hiscores,Off,On;P1,Pause options;P1OP,Pause when OSD is open,On,Off;P1OQ,Dim video after 10s,On,Off;-;R0,Reset;J1,Pump,Start 1P,Start 2P,Coin,Pause;jn,A,Start,Select,R,L;V,v240526",
+ "dumped": "2026-11-29T07:27:44"
+}

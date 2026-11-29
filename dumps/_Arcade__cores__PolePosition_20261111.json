@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/PolePosition_20261111.rbf",
+ "rbf_md5": "32b208baee2eba6ddc006d6673242d3f",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "Pole Position;;P1,Video Settings;P1-;P1OMR,CRT H-sync adjust,0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,-32,-31,-30,-29,-28,-27,-26,-25,-24,-23,-22,-21,-20,-19,-18,-17,-16,-15,-14,-13,-12,-11,-10,-9,-8,-7,-6,-5,-4,-3,-2,-1;P1OSV,CRT V-sync adjust,0,1,2,3,4,5,6,7,-8,-7,-6,-5,-4,-3,-2,-1;P1O1,Orientation,Horz,Vert;P1O8,Flip Screen,Off,On;P1O35,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;P1-;H0P1OJK,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];DIP;-;H1OC,Autosave Hiscores,Off,On;P2,Pause options;P2OA,Pause when OSD is open,On,Off;P2OB,Dim video after 10s,On,Off;P3,Controls;P3OHI,Steering,D-pad,Analog stick/wheel,Paddle;P3OEG,Steering sensitivity,1.0x,0.75x,0.5x,0.25x,0.125x,1.25x,1.5x,2.0x;P3OD,Steering direction,Normal,Reversed;P3O9,Pedals,Digital buttons,Analog;P3OL,Pedal axis,Left stick Y,Right stick Y;P3-;P3-,Spinner and mouse always steer;P3-,Analog pedals: up = gas, down = brake;-;O2,Watchdog,On,Off;O6,Service Mode,Off,On;O7,Palette Swatch,Off,On;R0,Reset;J1,Accelerate,Brake,Gear,Service Mode,Coin,Start 1P,Start 2P,Pause;jn,A,B,X,Y,Select,Start,R,L;V,v261111",
+ "dumped": "2026-11-29T07:33:49"
+}

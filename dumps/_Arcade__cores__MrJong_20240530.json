@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/MrJong_20240530.rbf",
+ "rbf_md5": "d914c3a00954b6674b85b3d1ab22c2cb",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "MrJong;;-;O[122:121],Aspect ratio,Original,Full Screen,[ARC1],[ARC2];OFH,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;O5,Orientation,Horiz,Vert;-;DIP;-;J1,Fire,Start 1P,Start 2P,Coin,Coin2;Jn,A,Start,Select,R,L;T[0],Reset;R[0],Reset and close OSD;V,v240530",
+ "dumped": "2026-11-29T07:32:31"
+}

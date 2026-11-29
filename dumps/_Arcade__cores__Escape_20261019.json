@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/Escape_20261019.rbf",
+ "rbf_md5": "89ee9e2ef8d2a92fc6cd7a6babc6972f",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "ESCAPE;;-;P1,Video;P1O[122:121],Aspect ratio,Original,Full Screen,[ARC1],[ARC2];P1O[16:15],Rotate,No,CCW,CW;P1O[17],Flip 180,Off,On;P1O[5:3],Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;P1-;P1O[27:24],CRT H Adjust,0,+1,+2,+3,+4,+5,+6,+7,-8,-7,-6,-5,-4,-3,-2,-1;P1O[31:28],CRT V Adjust,0,+1,+2,+3,+4,+5,+6,+7,-8,-7,-6,-5,-4,-3,-2,-1;-;P2,Audio;P2O[11:9],Music Volume,7,6,5,4,3,2,1,0;P2O[14:12],Speech Volume,7,6,5,4,3,2,1,0;-;P3,Pause options;P3O[18],Pause when OSD is open,Off,On;P3O[20],Dim video after 10s,On,Off;-;P4,Debug;P4O[8],ROM Shadow 0x54000,On,Off;P4O[7],Skip Self-Test,Off,On;-;O[32],Autosave NVRAM,Off,On;T[33],Save NVRAM;-;O[6],Service Mode,Off,On;-;R[0],Reset;-;J1,Jump,Fire,Duck,Bomb,Start,Coin,Pause;jn,Y,B,A,X,Start,Select,L;V,v261019 by spoonelli;",
+ "dumped": "2026-11-29T07:28:16"
+}

@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/Deco16_20260826.rbf",
+ "rbf_md5": "be80024b6c84c1b2987db278e0389d94",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "Arcade-Deco16;;-;P1,Video Settings;P1O[14:13],Aspect ratio,Original,Full Screen,[ARC1],[ARC2];P1O[2:1],Vertical rotation,Off,CW,CCW,Off;P1O[5:3],Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;P1-;P1O[32],CRT Adjust,Off,On;H1P1O[37:33],CRT H-Size,0,+1,+2,+3,+4,+5,+6,+7,+8,+9,+10,+11,+12,+13,+14,+15,-16,-15,-14,-13,-12,-11,-10,-9,-8,-7,-6,-5,-4,-3,-2,-1;H1P1O[42:38],CRT H-Position,0,+1,+2,+3,+4,+5,+6,+7,+8,+9,+10,+11,+12,+13,+14,+15,-16,-15,-14,-13,-12,-11,-10,-9,-8,-7,-6,-5,-4,-3,-2,-1;H1P1O[47:43],CRT V-Shift,0,+1,+2,+3,+4,+5,+6,+7,+8,+9,+10,+11,+12,+13,+14,+15,-16,-15,-14,-13,-12,-11,-10,-9,-8,-7,-6,-5,-4,-3,-2,-1;-;DIP;-;T[0],Reset;R[0],Reset and close OSD;J1,Attack,Jump,Special,Start,Coin,Pause;jn,A,B,X,Start,Select,R;V,v260825",
+ "dumped": "2026-11-29T07:27:30"
+}

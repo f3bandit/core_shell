@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/Galivan_20240526.rbf",
+ "rbf_md5": "2d11be19b3bcf5db8db2a0e11c4d5fa7",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "Galivan;;-;O[122:121],Aspect ratio,Original,Full Screen,[ARC1],[ARC2];OFH,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;O5,Orientation,Vert,Horz;OB,HFlip,Off,On;-;P2,Screen Centering;P2oRU,H Center,0,+1,+2,+3,+4,+5,+6,+7,-8,-7,-6,-5,-4,-3,-2,-1;P2oNQ,V Center,0,+1,+2,+3,+4,+5,+6,+7,-8,-7,-6,-5,-4,-3,-2,-1;-;P1,Debug Options;P1-;P1-, -= Debug Options =-;P1-;P1OI,BG Layer,On,Off;P1OJ,Text Layer,On,Off;P1OK,Sprite Layer,On,Off;P1O[2:1],FDiv,1/1,1/2,1/3,0;-;DIP;-;J1,Fire,Start 1P,Start 2P,Coin,Pause;Jn,A,Start,Select,R,L;T[0],Reset;R[0],Reset and close OSD;V,v240526",
+ "dumped": "2026-11-29T07:29:21"
+}

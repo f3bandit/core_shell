@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/TankBattalion_20261005.rbf",
+ "rbf_md5": "cdb855b5eb9e7f7c5695e3d8f9232b14",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.TANKBATTALION;;H0OJK,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];H1H0O2,Orientation,Vert,Horz;O35,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;-;O8,Test Mode,Off,On;O9,Lives,3,2;OAB,Bonus,20000,10000,None,15000;OCD,Coinage,1 Coin/1 Credit,2 Coins/1 Credit,1 Coin/2 Credits,Freeplay;OE,Cabinet,Upright,Cocktail;-;R0,Reset;J1,Shoot,Start 1P,Start 2P,Coin,Service;Jn,A,Start,Select,Left,Right;V,v261005",
+ "dumped": "2026-11-29T07:41:40"
+}

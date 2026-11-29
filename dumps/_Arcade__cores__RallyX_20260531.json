@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/RallyX_20260531.rbf",
+ "rbf_md5": "89694a30945ce3b2a690f91ca0f45678",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.NRALLYX;;H0OGH,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];-;DIP;-;H1OR,Autosave Hiscores,Off,On;P1,Pause options;P1OP,Pause when OSD is open,On,Off;P1OQ,Dim video after 10s,On,Off;-;R0,Reset;J1,Smoke,Start 1P,Start 2P,Coin,Pause;V,v260531",
+ "dumped": "2026-11-29T07:34:54"
+}

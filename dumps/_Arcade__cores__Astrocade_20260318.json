@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/Astrocade_20260318.rbf",
+ "rbf_md5": "8861d43b7a75a1b8f053df24a30dd9b3",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.ASTROCADE;;-;H0OJK,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];H1H0O2,Orientation,Vert,Horz;O35,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;-;H2OR,Autosave Hiscores,Off,On;H2OP,Pause when OSD is open,On,Off;-;DIP;-;R0,Reset;J1,Fire 1,Fire 2,Start 1P,Start 2P,Coin,Pause;V,v260316",
+ "dumped": "2026-11-29T07:23:31"
+}

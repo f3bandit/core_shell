@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/JunoFirst_20261025.rbf",
+ "rbf_md5": "3bfd5fcfcfec97f82093d3dd95fc45d1",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "JUNOFIRST;;P1,Video Options;P1ODE,Aspect Ratio,Original,Full screen,[ARC1],[ARC2];P1OC,Orientation,Vert,Horz;P1OB,HDMI Flip,Off,On;P1OM,CRT Flip,Off,On;P1OFH,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;-;OL,Game Speed,Native,60Hz Adjust;-;H1OR,Autosave Hiscores,Off,On;P2,Pause Options;P2OP,Pause when OSD is open,On,Off;P2OQ,Dim video after 10s,On,Off;-;DIP;-;P3,Screen Centering;P3O36,H Center,0,-1,-2,-3,-4,-5,-6,-7,+7,+6,+5,+4,+3,+2,+1;P3O7A,V Center,0,-1,-2,-3,-4,-5,-6,-7,-8,-9,-10,-11,-12;-;R0,Reset;J1,Fire,Warp,Coin,Start 1P,Start 2P,Pause;jn,B,A,Select,Start,R,L;V,v261025",
+ "dumped": "2026-11-29T07:30:58"
+}

@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/Druaga_20240525.rbf",
+ "rbf_md5": "790d6f8d593b1cbd0910b28a92eb2624",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.Druaga;;H0F0,rom;H0-;HFO1,Aspect Ratio,Original,Wide;HFO2,Orientation,Vert,Horz;O35,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;O7,Flip Screen,Off,On;-;DIP;-;R0,Reset;J1,Trig1,Trig2,Start 1P,Start 2P,Coin;Jn,A,B,Start,Select,R;Jp,B,A,Start,Select,R;V,v240525",
+ "dumped": "2026-11-29T07:28:12"
+}

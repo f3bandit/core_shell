@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/Guardians_20261005.rbf",
+ "rbf_md5": "d39ce1026f768ba7047650faee11fa2b",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "Guardians;;-;P1,Hardware;P1O[3],Test / service mode,Off,On;P1O[26],Turbo CPU (+50%),Off,On;P1-;O46,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;P2,CRT Geometry;P2O[7],CRT Geometry,Off,On;P2O[11:8],H Size,0,+1,+2,+3,+4,+5,+6,+7,-8,-7,-6,-5,-4,-3,-2,-1;P2O[43:39],H Shift,0,+2,+4,+6,+8,+10,+12,+14,+16,+18,+20,+22,+24,+26,+28,+30,-32,-30,-28,-26,-24,-22,-20,-18,-16,-14,-12,-10,-8,-6,-4,-2;P2O[18:16],V Size,0,+1,+2,+3,-3,-2,-1;P2O[23:20],V Shift,0,+1,+2,+3,+4,+5,+6,+7,-8,-7,-6,-5,-4,-3,-2,-1;P2O[24],V Size Mode,Cabinet (Stable),PVM (Retimed);P2O[25],Rotation,Normal,180 deg;DIP;C,Cheats;-;T[0],Reset;R[0],Reset and close OSD;J1,Attack,Jump,Special,Pause,Start,Coin,Service;jn,A,B,X,Y,Start,Select,R;v,1.2.1 ddr-test;V,v261005",
+ "dumped": "2026-11-29T07:29:39"
+}

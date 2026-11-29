@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/TerraCrestaMD_20261116.rbf",
+ "rbf_md5": "f0142cc95c5aec8161d07282e0346309",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "TerraCrestaMD;SS3E000000:400000;-;P1,Video Settings;P1-;P1O89,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];P1OA,Orientation,Vert,Horz;P1-;P1O46,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%,CRT 100%;P1OB,Force Scandoubler,Off,On;P1-;P1OOR,H-sync Adjust,0,1,2,3,4,5,6,7,-8,-7,-6,-5,-4,-3,-2,-1;P1OSV,V-sync Adjust,0,1,2,3,4,5,6,7,-8,-7,-6,-5,-4,-3,-2,-1;P2,Pause Options;P2-;P2OM,Pause when OSD is open,Off,On;P2ON,Dim video after 10s,Off,On;P3,PCB & Debug Settings;P3-;h1P3o2,Turbo (Amazon Sets),Off,On;P3o3,Service Menu,Off,On;P3-;P3o5,Foreground Layer,On,Off;P3o4,Background Layer,On,Off;P3o6,Sprites,On,Off;P3-;P3o0,Invert Sprite X-Axis,Off,On;P3o1,Invert Sprite Y-Axis,Off,On;-;h2O[69],Autosave Hiscores,On,Off;h2T[70],Save Hiscores;h2-;O[66:65],Savestate Slot,1,2,3,4;O[64],Autoincrement Slot,Off,On;R[67],Save state (Alt-F1);R[68],Restore state (F1);-;DIP;-;R0,Reset;I,Hold L: Up=Load Down=Save Left/Right=Slot,Active Slot 1,Active Slot 2,Active Slot 3,Active Slot 4,Save to state 1,Restore state 1,Save to state 2,Restore state 2,Save to state 3,Restore state 3,Save to state 4,Restore state 4;v,1;V,v261116",
+ "dumped": "2026-11-29T07:42:16"
+}

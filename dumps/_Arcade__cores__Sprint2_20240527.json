@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/Sprint2_20240527.rbf",
+ "rbf_md5": "d1bf8a25aa531f8f5206fc85d7ae02c7",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.SPRINT2;;H0OEF,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];O35,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;-;O8,Oil Slicks,On,Off;O9,Cycle tracks on demo,On,Off;OA,Extended Play,extended,normal;OBC,Game time,150 Sec,120 Sec,90 Sec,60 Sec;OD,Test,Off,On;OG,Color,Off,On;-;R0,Reset;J1,Gas,GearUp,GearDown,Next Track,Start 1P,Start 2P,Coin;jn,A,R,L,X,Start,Select,X;V,v240527",
+ "dumped": "2026-11-29T07:40:21"
+}

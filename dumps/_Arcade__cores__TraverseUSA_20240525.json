@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/TraverseUSA_20240525.rbf",
+ "rbf_md5": "330b7d776f11a211ad6b6e543986cce1",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.TRAVRUSA;;H0OGH,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];H0O2,Orientation,Vert,Horz;O35,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;-;DIP;-;R0,Reset;J1,Gas,Brake,Start 1P,Start 2P,Coin;jn,A,B,Start,Select,R;V,v240525",
+ "dumped": "2026-11-29T07:42:35"
+}

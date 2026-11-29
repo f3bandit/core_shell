@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/Leland_20261003.rbf",
+ "rbf_md5": "0daa913ac5952914c45a0052d9515954",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "Leland;;-;P1,Video Settings;P1O[122:121],Aspect ratio,Original,Full Screen,[ARC1],[ARC2];P1O[12],Video Timing,CRT 60Hz,Native 66Hz;P1O[16:13],CRT V Position,0,Up 1,Up 2,Up 3,Up 4,Up 5,Up 6,Up 7,Up 8,Up 9,Up 10,Up 11,Up 12,Down 1,Down 2,Down 3;P1O[19:17],CRT V Size,240 (native),236,232,228,224,220,216,208;-;O[10],D-Pad Steering,Velocity,Position;R[4],Service Menu;-;T[0],Reset;R[0],Reset and close OSD;J1,Gas,Nitro,Menu Enter,Coin,Start;v,0;V,v261002",
+ "dumped": "2026-11-29T07:31:36"
+}

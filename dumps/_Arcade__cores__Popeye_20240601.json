@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/Popeye_20240601.rbf",
+ "rbf_md5": "f1c74d41d15731debef461aeff1ec958",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.POPEYE;;H0OEF,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];O3,Scandoubler,Off,On;-;DIP;-;R0,Reset;J1,Fire1,Fire2,Start 1P,Start 2P,Coin;jn,A,B,Start,Select,R;V,v240601",
+ "dumped": "2026-11-29T07:34:07"
+}

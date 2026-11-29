@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/FoodFight_20240526.rbf",
+ "rbf_md5": "0714401709f56276a0509860ea2f5998",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.FoodFight;;H0OJK,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];O35,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;-;O8,Control Player 1,Analog,D-Pad;O9,Control Player 2,Analog,D-Pad;-;OA,Self-Test,Off,On;-;R0,Reset;J1,Throw,Start 1P,Start 2P,Coin;jn,A,Start,Select,R;V,v240526",
+ "dumped": "2026-11-29T07:28:57"
+}

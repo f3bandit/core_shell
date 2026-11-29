@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/PolyPlay_20240601.rbf",
+ "rbf_md5": "12ed403f4aeaf2b33a0736c12a4f94cd",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "Poly-Play;;-;O12,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];-;O34,Stereo Mix,None,25%,50%,100%;-;O56,Light Organ,MiSTer LED,ext. DS8205D,OFF;-;T0,Reset;R0,Reset and close OSD;J1,Button 1,Coin;V,v240601",
+ "dumped": "2026-11-29T07:33:54"
+}

@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/DCon_20260530.rbf",
+ "rbf_md5": "02eda1e9d359121b5ddda3a621f1ec00",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "DCon;;-;P1,Video;P1O[122:121],Aspect ratio,Original,Full Screen,[ARC1],[ARC2];P1O[7:5],Scale,Normal,V-Integer,Narrower HV-Integer,Wider HV-Integer,HV-Integer;P1O[19],Refresh Rate,Original 59.4Hz,60Hz;P1O[18],Clean Pause,Off,On;-;DIP;-;P3,Audio;P3O[88:86],FM (YM2151) volume,100%,12%,25%,50%,75%,150%,200%,Mute;P3O[91:89],OKI ADPCM volume,100%,12%,25%,50%,75%,150%,200%,Mute;-;P4,Debug;P4O[30],BG Layer,On,Off;P4O[31],Mid Layer,On,Off;P4O[32],FG Layer,On,Off;P4O[29],Text Layer,On,Off;P4O[33],Sprites,On,Off;-;-;T[0],Reset;R[0],Reset and close OSD;-;J1,Fire,Bomb,-,-,-,-,Start,Coin,Pause,Start 2P,Coin 2P;jn,A,B,,,,,Start,R,L,Select,;V,v260530",
+ "dumped": "2026-11-29T07:26:49"
+}

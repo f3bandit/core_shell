@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/Hyprduel_20261004.rbf",
+ "rbf_md5": "69b75bf9feadc529cd886ee28bf67935",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "Hyprduel;;-;H0O[11:10],Aspect Ratio,Original,Full Screen,[ARC1],[ARC2];O[5:3],Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;H0O[13:12],Scale,Normal,V-Integer,Narrower HV-Integer,Wider HV-Integer;d1O[14],Vertical Crop,Disabled,216p(5x);d2O[18:15],Crop Offset,0,1,2,3,4,-4,-3,-2,-1;O[7],Video Timing,Native 60.24Hz,60Hz Compat;O[8],Boot Warning,Show,Skip;O[9],Autosave Hiscores,On,Off;-;DIP;-;R[0],Reset;J1,Shot,Change,Bomb,Start,Coin,Service;jn,A,B,X,Start,Select,L;v,0;V,v261004",
+ "dumped": "2026-11-29T07:29:58"
+}

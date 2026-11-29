@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/KickAndRun_20240730.rbf",
+ "rbf_md5": "944e448b122494eb02bd9907d9955999",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "KickAndRun;;-;O[122:121],Aspect ratio,Original,Full Screen,[ARC1],[ARC2];OFH,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;-;DIP;-;T[0],Reset;R[0],Reset and close OSD;v,0;V,v240730",
+ "dumped": "2026-11-29T07:31:07"
+}

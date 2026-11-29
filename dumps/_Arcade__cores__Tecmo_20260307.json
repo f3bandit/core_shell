@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/Tecmo_20260307.rbf",
+ "rbf_md5": "5201999fd0a055bb56633322c955cfb7",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.Tecmo;;O1,Aspect Ratio,Original,Wide;O2,Orientation,Horz,Vert;O3,Flip Screen,Off,On;O46,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;O7,Debug,Off,On;-;DIP;-;R0,Reset;J1,B0,B1,B2,1P Start,2P Start,Coin,Pause;jn,A,B,X,R,Select,L,Start;v,1;V,v260307",
+ "dumped": "2026-11-29T07:42:07"
+}

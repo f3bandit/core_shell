@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/PenguinKunWars_20240531.rbf",
+ "rbf_md5": "3352f1fbff04454fafdf8a453d6cbf4c",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.PenguinKunWars;;H0O1,Aspect Ratio,Original,Wide;O35,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;-;DIP;-;OOS,Analog Video H-Pos,0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31;OTV,Analog Video V-Pos,0,1,2,3,4,5,6,7;-;O8,Excite Mode,Off,On;-;R0,Reset;J1,Throw,Start 1P,Start 2P,Coin;jn,A,Start,Select,L;V,v240531",
+ "dumped": "2026-11-29T07:33:27"
+}

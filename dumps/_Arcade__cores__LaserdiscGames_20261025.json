@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/LaserdiscGames_20261025.rbf",
+ "rbf_md5": "65354d82ce9f4e7a1d934a8c8a6997ff",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "LaserdiscGames;;SC0,DLV,Load Disc;H1O9,Disc Side,Side 1,Side 2;-;P1,Video;P1OLM,Video Timing,CRT 240p60,Film 24Hz;P1ODE,Aspect Ratio,Original,Full screen,[ARC1],[ARC2];P1OK,LED Bar,On,Off;P1OB,Flip Screen,Off,On;P1OFH,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;P2,Pause Options;P2OP,Pause when OSD is open,On,Off;P2OQ,Dim video after 10s,On,Off;P3,Behaviour Options;P3OIJ,Beep Volume,Normal,Loud,Max,Off;P3ONO,Beep Speaker,Stereo,Left,Right;P3O4,Seek Behaviour,Hold Frame,Black;P3O13,Seek Delay,0,1,2,3,4,5;P3O8,Hold Frame Seek,Off,On;P3O57,Segment Tail,MRA Default,0,1,2,3,4,5;P3OR,LD-V1000 Player,Firmware,HLE;P4,SDRAM Options;P4O[38:36],SDRAM Read Latch,Auto,Normal,Early,Late,Later;P4O[35:32],SDRAM Clk Phase,Auto,0.0ns,0.8ns,1.6ns,2.3ns,3.1ns,3.9ns,4.7ns,5.5ns,6.3ns,7.0ns,7.8ns,8.6ns,9.4ns,10.2ns,10.9ns;-;DIP;-;R0,Reset;J1,Button1,Button2,Button3,Button4,Coin,Start 1P,Start 2P,Pause;jn,A,B,X,Y,Select,Start,R,L;V,v261025",
+ "dumped": "2026-11-29T07:31:27"
+}

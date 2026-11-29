@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/Darius2NinjaWarriors_20260523.rbf",
+ "rbf_md5": "34e3a72452a209b73e576377849dc7c2",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "Darius2;;-;P1,Video;P1O[122:121],Aspect ratio,Original,Full Screen,[ARC1],[ARC2];P1O[6:5],Scale,Narrower HV-Integer,V-Integer,HV-Integer;-;O[19],Clean Pause,Off,On;-;O[30],Layer BG0,On,Off;O[31],Layer BG1,On,Off;O[32],Sprite,On,Off;O[33],Layer FG0,On,Off;-;P3,Audio Mixer;P3O[88:86],FM volume,100%,12%,25%,50%,75%,150%,200%,Mute;P3O[91:89],ADPCM-A volume,100%,12%,25%,50%,75%,150%,200%,Mute;P3O[94:92],ADPCM-B volume,100%,12%,25%,50%,75%,150%,200%,Mute;P3O[95],PSG volume,Polite,MAME;-;DIP;-;T[0],Reset;R[0],Reset and close OSD;-;J1,Fire,Bomb,Start 1P,Start 2P,Coin;jn,A,B,Start,Select,R;V,v260523",
+ "dumped": "2026-11-29T07:27:21"
+}

@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/Inferno_20260104.rbf",
+ "rbf_md5": "b8ee7c11116c117bc4881005c6f4ef99",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.INFERNO;;-;H0O[9:8],Aspect ratio,Original,Full Screen,[ARC1],[ARC2];O[5:3],Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;-;O[13],Aim+Fire,Off,On;-;P1,Pause options;P1O[25],Pause when OSD is open,On,Off;P1O[26],Dim video after 10s,On,Off;-;O[27],Autosave Hiscores,Off,On;-;O[10],Advance,Off,On;O[11],Auto Up,Off,On;O[12],High Score Reset,Off,On;-;R0,Reset;J1,Trigger,Start,Coin,Aim Up,Aim Down,Aim Left,Aim Right,Pause;jn,R,Start,Select,X,B,Y,A,L;V,v260104",
+ "dumped": "2026-11-29T07:30:13"
+}

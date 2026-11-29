@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/Breakout_20260714.rbf",
+ "rbf_md5": "cedc885b1585df6d7ad3f9edbeaccbdd",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.BREAKOUT;;-;H0O23,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];O46,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;H0O7,Orientation,Vert,Horiz;OA,Flip Screen,Off,On;OR,VSYNC,TV Compatible,Original;-;DIP;-;OFH,Control P1,Digital,X,Y,Paddle,Spinner;O8,Control P1 Invert,No,Yes;OIK,Control P2,Digital,X,Y,Paddle,Spinner;O9,Control P2 Invert,No,Yes;-;ON,Digital Paddle Speed,Slow,Fast;OPQ,Spinner Paddle Speed,Slow,Medium,Fast;-;R0,Reset;J1,Coin,Start1P,Start2P,Serve;jn,R,Start,Select,A|P;V,v260714",
+ "dumped": "2026-11-29T07:25:13"
+}

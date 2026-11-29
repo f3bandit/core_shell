@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/Athena_20240525.rbf",
+ "rbf_md5": "ba7b0f6713fe26bf221564e97ef19998",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "Athena;;-;P1,Screen Settings;P1-;P1O[9:8],Aspect ratio,Original,Full Screen,[ARC1],[ARC2];P1O[10],Orientation,Horz.,Vert.;P1O[11],Rotate CCW,Off,On;P1O[6:4],Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;P1-;-;P2,Other Settings;P2-;P2O[14],VGA Scaler,Off,On;P2O[15],Flip,Off,On;P2O[16],Side Layer,On,Off;P2O[17],Back Layer,On,Off;P2O[18],Front Layer,On,Off;P2-;P3,HACKS(Only for Upright cabinet);P3-;D0P3O[19],Core Screen Flip,Off,On;P3-;P4,SNAC;P4-;D1P4O[21:20],DB15 Devices,Off,OnlyP1,OnlyP2,P1&P2;P4-;DIP;-;T[0],Reset;R[0],Reset and close OSD;J1,Button1,Button2,Start,Coin,Pause,Service;jn,A,B,Start,Select,X,Y;DEFMRA,CountryClub.mra;V,v240525",
+ "dumped": "2026-11-29T07:23:40"
+}

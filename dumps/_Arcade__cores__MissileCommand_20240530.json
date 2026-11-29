@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/MissileCommand_20240530.rbf",
+ "rbf_md5": "8d36ed30311f183eb7bed106dae35c42",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.MISSILE;;O35,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;OGJ,Analog Video H-Pos,0,-1,-2,-3,-4,-5,-6,-7,8,7,6,5,4,3,2,1;OKN,Analog Video V-Pos,0,-1,-2,-3,-4,-5,-6,-7,4,3,2,1;-;OEF,Mouse/trackball speed,25%,50%,100%,200%;OBC,Button order,LMR,LRM,MRL,MLR;OR,Joystick mode,Digital,Analog;OD,Joystick speed,Low,High;-;DIP;-;H2OQ,Autosave Hiscores,Off,On;P1,Pause options;P1OO,Pause when OSD is open,On,Off;P1OP,Dim video after 10s,On,Off;-;OA,Test mode,No,Yes;-;R0,Reset;J1,Fire L,Fire C,Fire R,Start 1P,Start 2P,Coin,Pause,Slam;Jn,A,B,C,Start,Select,R,L,Z;V,v240530",
+ "dumped": "2026-11-29T07:32:17"
+}

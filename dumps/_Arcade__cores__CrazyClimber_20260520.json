@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/CrazyClimber_20260520.rbf",
+ "rbf_md5": "7c8011a94008da875fb0ef0803a7a3fa",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.CCLIMB;;H0OJK,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];H0O35,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;-;O6,Right Hand,Buttons,Second Joystick;-;DIP;-;R0,Reset;J1,R Right,R Left,R Down,R Up,Start 1P,Start 2P,Coin;jn,A,Y,B,X,Start,Select,R;V,v260519",
+ "dumped": "2026-11-29T07:26:36"
+}

@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/ArmedFMD_20261115.rbf",
+ "rbf_md5": "4940c31cae3d5ed75365cfa7718e2f23",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "ArmedFMD;SS3E000000:400000;-;P1,Video Settings;P1-;P1O[9:8],Aspect Ratio,Original,Full Screen,[ARC1],[ARC2];H1P1O[3],Rotate Screen,Yes,No (Original);P1-;P1O[6:4],Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%,CRT 100%;P1O[10],Force Scandoubler,Off,On;P1-;P1O[27:24],H-sync Pos Adj,0,1,2,3,4,5,6,7,-8,-7,-6,-5,-4,-3,-2,-1;P1O[31:28],V-sync Pos Adj,0,1,2,3,4,5,6,7,-8,-7,-6,-5,-4,-3,-2,-1;P1-;P1O[59:56],H-sync Width Adj,0,1,2,3,4,5,6,7,-8,-7,-6,-5,-4,-3,-2,-1;P1O[63:60],V-sync Width Adj,0,1,2,3,4,5,6,7,-8,-7,-6,-5,-4,-3,-2,-1;P2,Pause Options;P2-;P2O[20],Pause when OSD is open,Off,On;P2O[21],Dim video after 10s,Off,On;P3,Debug Settings;P3-;P3O[11],Turbo (Legion Sets),Off,On;P3O[35],Service Menu,Off,On;P3O[36],Debug Menu,Off,On;P3-;P3O[37],Text Layer,On,Off;P3O[38],Foreground Layer,On,Off;P3O[39],Background Layer,On,Off;P3O[40],Sprite Layer,On,Off;-;DIP;-;O[65:64],Savestate Slot,1,2,3,4;O[66],Autoincrement Slot,Off,On;R[67],Save State (Alt-F1);R[68],Restore State (F1);-;H2O[69],Autosave Hiscores,On,Off;H2R[70],Save Hiscores;H2-;R[0],Reset;I,Load=DPAD Up|Save=Down|Slot=L+R,Active Slot 1,Active Slot 2,Active Slot 3,Active Slot 4,Save to state 1,Restore state 1,Save to state 2,Restore state 2,Save to state 3,Restore state 3,Save to state 4,Restore state 4;v,1;V,v261115",
+ "dumped": "2026-11-29T07:23:22"
+}

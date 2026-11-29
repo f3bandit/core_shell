@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/SuperBreakout_20240525.rbf",
+ "rbf_md5": "833231bef455cc41e479dae056d8b450",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.SBRKOUT;;-;H0OEF,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];H0O2,Orientation,Vert,Horz;O35,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;-;OHI,Control,Buttons,Analog Stick,Paddle;-;OAB,Language,English,German,French,Spanish;OC,Balls,3,5;O68,Bonus,200,400,600,900,1200,1600,2000,None;OJK,Level,Progresive,Cavity,Double;OL,Test,Off,On;OG,Color,On,Off;-;R0,Reset;J1,Serve,Start 1P,Start 2P,Coin;jn,A,Start,Select,R;V,v240525",
+ "dumped": "2026-11-29T07:40:44"
+}

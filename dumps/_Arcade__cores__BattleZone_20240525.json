@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/BattleZone_20240525.rbf",
+ "rbf_md5": "22cd0b44dc7c369dbdcc99fe21ac9b65",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.BATTLEZONE;;H0OEF,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];-;DIP;-;O3,Self Test,Off,On;-;R0,Reset;J1,fire,Start 1P,Start 2P,Coin;jn,A,Start,Select,R;V,v240525",
+ "dumped": "2026-11-29T07:24:08"
+}

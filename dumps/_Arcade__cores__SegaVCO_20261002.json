@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/SegaVCO_20261002.rbf",
+ "rbf_md5": "9ff733ceefbfe704cfe89049084a8029",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "SegaVCO;;-;O[122:121],Aspect ratio,Original,Full Screen,[ARC1],[ARC2];H0O[6],Rotate HDMI (Turbo),Auto,Off;H0O[7],Gear Overlay (Turbo),Off,On;H0O[10],D-Pad Steering (Turbo),Velocity,Position;-;DIP;-;T[0],Reset;R[0],Reset and close OSD;J1,Fire,Accel Fast,Accel Slow,Start,Coin,Gear Shift,Pedal;jn,A,B,X,Start,Select,Y,R;v,0;V,v261002",
+ "dumped": "2026-11-29T07:39:12"
+}

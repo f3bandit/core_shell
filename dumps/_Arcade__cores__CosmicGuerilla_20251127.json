@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/CosmicGuerilla_20251127.rbf",
+ "rbf_md5": "328743b161e49e9268bfb24a1e53969e",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.COSMICG;;OOR,CRT H adjust,0,+1,+2,+3,+4,+5,+6,+7,-8,-7,-6,-5,-4,-3,-2,-1;OSV,CRT V adjust,0,+1,+2,+3,+4,+5,+6,+7,-8,-7,-6,-5,-4,-3,-2,-1;H0OJK,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];H1H0O2,Orientation,Vert,Horz;O35,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;-;DIP;-;OC,Monochrome,Off,On;OD,Blue Background,Off,On;-;P1,Pause options;P1OL,Pause when OSD is open,On,Off;P1OM,Dim video after 10s,On,Off;-;R0,Reset;J1,Fire 1,Start 1P,Start 2P,Coin,Pause;jn,A,Start,Select,R,L;V,v251127",
+ "dumped": "2026-11-29T07:26:27"
+}

@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/SegaVICZ80_20240602.rbf",
+ "rbf_md5": "c47962c33bf40225f6ea1d550cfadd79",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.VICZ80;;O35,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;O89,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];H1H0O2,Orientation,Vert,Horz;OGJ,Analog Video H-Pos,0,-1,-2,-3,-4,-5,-6,-7,8,7,6,5,4,3,2,1;OKN,Analog Video V-Pos,0,-1,-2,-3,-4,-5,-6,-7,8,7,6,5,4,3,2,1;-;H2OP,Autosave Hiscores,Off,On;P1,Pause options;P1OQ,Pause when OSD is open,On,Off;P1OR,Dim video after 10s,On,Off;-;DIP;-;R0,Reset;J1,Fire 1,Fire 2,Fire 3,Start 1P,Start 2P,Coin,Pause;Jn,A,B,Start,C,R,L;V,v240602",
+ "dumped": "2026-11-29T07:39:17"
+}

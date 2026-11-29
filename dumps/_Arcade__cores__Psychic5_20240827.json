@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/Psychic5_20240827.rbf",
+ "rbf_md5": "d467efdf24490ef5fa5b41d66016086e",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "ikacore_Psychic5;-;P1,Scaler Settings;P1-;P1O7,Aspect ratio,original,full screen;P1O8,Orientation,vertial,horizontal;P1OA,VGA Scaler,off,on;P1O35,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;-;ON,Flip,normal,flip;OCD,Refresh rate,original,NTSC-friendly,custom;h0OFG,H refresh rate adj,0,2,4,6;h0OJL,V refresh rate adj,0,1,2,3,4,5,6,7;OPS,V position,original,-7,-6,-5,-4,-3,-2,-1,0,1,2,3,4,5,6,7;-;DIP;-;R0,Reset and close OSD;J1,Attack,Jump,Test,Service,Coin,Start;jn,A,B,Start,Select,R,L;V,v240827",
+ "dumped": "2026-11-29T07:34:27"
+}

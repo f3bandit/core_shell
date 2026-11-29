@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/PsikyoSH2_20260817.rbf",
+ "rbf_md5": "04a46dd54f7c93152f5bc37eb2c1ff76",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "Arcade-PsikyoSH2;;-;O[16],Autosave NVRAM,Off,On;D0T[17],Save NVRAM;-;O[19:18],Pause,Off,OSD,On;-;DIP;-;P1,Audio & Video;P1O[2:1],Aspect ratio,Original,Full Screen,[ARC1],[ARC2];P1O[13:11],Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;P1-;D1P1O[4:3],Rotate,No,CCW,CW;D1P1O[5],Flip 180,Off,On;D2P1O[10],Two screen,Off,On;P1O[8:6],Scale,Normal,V-Integer,Narrower HV-Integer,Wider HV-Integer,HV-Integer;P1-;P1O[9],Audio,Mono,Stereo;-;P2,Debug;P2O[37:33],Hsync offs,0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,-16,-15,-14,-13,-12,-11,-10,-9,-8,-7,-6,-5,-4,-3,-2,-1;-;R0,Reset;J1,B1,B2,B3,Start,Coin,Test,Service;V,v260817",
+ "dumped": "2026-11-29T07:34:22"
+}

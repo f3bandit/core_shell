@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/CityConnection_20260503.rbf",
+ "rbf_md5": "7aa629a3a0de7db3398b6ff759d1c7ea",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "CityConnection;;-;P1,Video;P1O[122:121],Aspect ratio,Original,Full Screen,[ARC1],[ARC2];P1O[7:5],Scale,Normal,V-Integer,Narrower HV-Integer,Wider HV-Integer,HV-Integer;P1-;O[18],Clean Pause,Off,On;-;P2,Audio;P2O[88:86],Volume,100%,125%,150%,175%,200%;-;DIP;-;T[0],Reset;R[0],Reset and close OSD;-;J1,Fire,Jump,Start 1P,Start 2P,Coin;jn,A,B,Start,Select,R;V,v260503",
+ "dumped": "2026-11-29T07:26:08"
+}

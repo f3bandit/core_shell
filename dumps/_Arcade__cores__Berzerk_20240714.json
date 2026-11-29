@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/Berzerk_20240714.rbf",
+ "rbf_md5": "589a0cf0c9854e935c5ad2f608cea6da",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.BERZERK;;H0OEF,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];O35,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;-;O89,Bonus Life,None,5000,10000,5000 and 10000;OAB,Language,English,German,French,Spanish;OC,Cabinet,Upright,Cocktail;OD,Color Test,Off,On;OH,Input Test,Off,On;OI,Crosshair Pattern,Off,On;OG,Color Mode,Bright,Dark;OR,Autosave Hiscores,Off,On;P1,Pause options;P1OP,Pause when OSD is open,On,Off;P1OQ,Dim video after 10s,On,Off;-;R0,Reset;J1,Fire,Start 1P,Start 2P,Coin,Pause;jn,A,Start,Select,R,L;V,v240714",
+ "dumped": "2026-11-29T07:24:13"
+}

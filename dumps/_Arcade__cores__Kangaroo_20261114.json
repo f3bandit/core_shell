@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/Kangaroo_20261114.rbf",
+ "rbf_md5": "b269ca9c1a6d057c7a5eaaf3cc87b50e",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "KANGAROO;;P1,Video Options;P1ODE,Aspect Ratio,Original,Full screen,[ARC1],[ARC2];P1OC,Orientation,Vert,Horz;P1OB,HDMI Flip,Off,On;P1OM,CRT Flip,Off,On;P1OFH,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;P1O36,H Center,0,+1,+2,+3,+4,+5,+6,+7,-8,-7,-6,-5,-4,-3,-2,-1;P1O79,V Center,0,+1,+2,+3,-4,-3,-2,-1;-;P2,Pause Options;P2OP,Pause when OSD is open,On,Off;P2OQ,Dim video after 10s,On,Off;-;P3,High Score Options;P3OR,Autosave Hiscores,Off,On;-;DIP;-;R0,Reset;J1,Button1,Button2,Coin,Start 1P,Start 2P,Pause;jn,A,B,Select,Start,R,L;V,v261114",
+ "dumped": "2026-11-29T07:31:03"
+}

@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/IremM72_20260824.rbf",
+ "rbf_md5": "e1afd76d57eed1e129fe105082de00f8",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "M72;SS3E000000:400000;-;P1,Video Settings;P1O[2:1],Aspect ratio,Original,Full Screen,[ARC1],[ARC2];P1O[4:3],Scandoubler Fx,None,CRT 25%,CRT 50%,CRT 75%;P1O[6:5],Scale,Normal,V-Integer,Narrower HV-Integer,Wider HV-Integer;P1-;P1O[9:8],Video Timing,Normal(55Hz),50Hz,57Hz,60Hz;P1O[10],Orientation,Horz,Vert;P1-;d1P1O[11],240p Crop,Off,On;d2P1O[16:12],Crop Offset,0,1,2,3,4,5,6,7,8,-8,-7,-6,-5,-4,-3,-2,-1;P1-;P1O[20:17],Analog Video H-Pos,0,-1,-2,-3,-4,-5,-6,-7,8,7,6,5,4,3,2,1;P1O[24:21],Analog Video V-Pos,0,-1,-2,-3,-4,-5,-6,-7,8,7,6,5,4,3,2,1;-;O[7],OSD Pause,Off,On;O[25],Autosave Hiscores,Off,On;O[26],DB15 SNAC,Off,On;-;O[42:41],Savestate Slot,1,2,3,4;O[40],Autoincrement Slot,Off,On;R[43],Save state (Alt-F1);R[44],Restore state (F1);-;DIP;-;P2,Debug;P2-;P2O[64],Layer A,On,Off;P2O[65],Layer B,On,Off;P2O[66],Sprites,On,Off;P2O[67],Layer Palette,On,Off;P2O[68],Sprite Palette,On,Off;P2O[69],Sprite Freeze,Off,On;P2O[70],Audio Filtering,On,Off;-;T[0],Reset;I,Slot=DPAD|Save/Load=Start+DPAD,Active Slot 1,Active Slot 2,Active Slot 3,Active Slot 4,Save to state 1,Restore state 1,Save to state 2,Restore state 2,Save to state 3,Restore state 3,Save to state 4,Restore state 4;DEFMRA,/_Arcade/m72.mra;V,v260824",
+ "dumped": "2026-11-29T07:30:27"
+}

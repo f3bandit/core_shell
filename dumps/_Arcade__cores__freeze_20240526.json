@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/freeze_20240526.rbf",
+ "rbf_md5": "a676fd222b1eead2e5e1c86924cfa4da",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "Freeze;;-;O[122:121],Aspect ratio,Original,Full Screen,[ARC1],[ARC2];OFH,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;O5,Orientation,Vert,Horz;-;DIP;-;J1,Fire,Start 1P,Start 2P,Coin,Pause;Jn,A,B,Start,Select,R,L;T[0],Reset;R[0],Reset and close OSD;v,0;V,v240526",
+ "dumped": "2026-11-29T07:43:57"
+}

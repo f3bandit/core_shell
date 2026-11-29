@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/PinballAction_20260819.rbf",
+ "rbf_md5": "00f66e248f3ce8ada8508c1c2be42ebc",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "PinballAction;;-;O2,Flip,Off,On;OFG,Rotate,None,CW 90,180,CCW 90;OU,Flippers,Normal,Split Controllers;-;O48,Analog HPos,0,+1,+2,+3,+4,+5,+6,+7,+8,+9,+10,+11,+12,+13,+14,+15,-16,-15,-14,-13,-12,-11,-10,-9,-8,-7,-6,-5,-4,-3,-2,-1;O9D,Analog VPos,0,+1,+2,+3,+4,+5,+6,+7,+8,+9,+10,+11,+12,+13,+14,+15,-16,-15,-14,-13,-12,-11,-10,-9,-8,-7,-6,-5,-4,-3,-2,-1;-;DIP;OJK,Lives,3,4,5,2;OL,Cabinet,Upright,Cocktail;OE,Demo Sounds,On,Off;OMO,Bonus Life,70k 200k,70k 200k 1000k,100k,100k 300k,100k 300k 1000k,200k,200k 1000k,None;OP,Extra,Easy,Hard;OQR,Difficulty Flippers,Easy,Medium,Hard,Hardest;OST,Difficulty Outlanes,Easy,Medium,Hard,Hardest;-;R0,Reset;J1,Flipper L,Flipper R,Nudge,Launch,Start 1P,Start 2P,Coin,Pause;jn,A,B,X,Y,Start,Select,R,L;V,v260819",
+ "dumped": "2026-11-29T07:33:41"
+}

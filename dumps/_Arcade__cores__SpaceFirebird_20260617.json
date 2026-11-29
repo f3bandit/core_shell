@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/SpaceFirebird_20260617.rbf",
+ "rbf_md5": "177b74d0db2e81e309164c6233c387ae",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.FIREBIRD;;OOR,CRT H adjust,0,+1,+2,+3,+4,+5,+6,+7,-8,-7,-6,-5,-4,-3,-2,-1;OSV,CRT V adjust,0,+1,+2,+3,+4,+5,+6,+7,-8,-7,-6,-5,-4,-3,-2,-1;H0OJK,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];H1H0O2,Orientation,Vert,Horz;H1O6,Flip,Off,On;O7,Pause,Off,On;O35,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;-;DIP;-;R0,Reset;J1,Fire 1,Fire 2,Start 1P,Start 2P,Coin;jn,Start,Select,R;V,v260617",
+ "dumped": "2026-11-29T07:40:02"
+}

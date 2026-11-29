@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/Xevious_20240525.rbf",
+ "rbf_md5": "bf68950e00d5cb2fe55569bef5f37062",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "Xevious;;P1,Video Settings;P1-;P1OOR,CRT H-sync adjust,0,1,2,3,4,5,6,7,-8,-7,-6,-5,-4,-3,-2,-1;P1OSV,CRT V-sync adjust,0,1,2,3,4,5,6,7,-8,-7,-6,-5,-4,-3,-2,-1;P1O8,Flip Screen,Off,On;P1O35,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;P1-;H0P1OJK,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];H0P1O2,Orientation,Vert,Horz;DIP;-;H1OC,Autosave Hiscores,Off,On;P2,Pause options;P2OA,Pause when OSD is open,On,Off;P2OB,Dim video after 10s,On,Off;-;O6,Service Mode,Off,On;R0,Reset;J1,Fire,Bomb,Start 1P,Start 2P,Coin,Pause;jn,A,B,Start,Select,R,L;V,v240525",
+ "dumped": "2026-11-29T07:43:30"
+}

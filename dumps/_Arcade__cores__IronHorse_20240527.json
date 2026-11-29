@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/IronHorse_20240527.rbf",
+ "rbf_md5": "ad8a1db271d6457360a8488c15f22235",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.IRONHORSE;;ODE,Aspect Ratio,Original,Full screen,[ARC1],[ARC2];OFH,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;H1OL,Game Speed,Native,60Hz Adjust;-;H2OR,Autosave Hiscores,Off,On;P1,Pause Options;P1OP,Pause when OSD is open,On,Off;P1OQ,Dim video after 10s,On,Off;-;DIP;-;P2,Screen Centering;P2O36,H Center,0,-1,-2,-3,-4,-5,-6,-7,+7,+6,+5,+4,+3,+2,+1;P2O7A,V Center,0,-1,-2,-3,-4,-5,-6,-7,-8,-9,-10,-11,-12;-;R0,Reset;J1,Button 1,Button 2,Button 3,Start P1,Coin,Start P2,Pause;jn,Y,B,A,Start,R,Select,L;V,v240527",
+ "dumped": "2026-11-29T07:30:40"
+}

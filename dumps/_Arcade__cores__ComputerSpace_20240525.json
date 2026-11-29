@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/ComputerSpace_20240525.rbf",
+ "rbf_md5": "38b3610cad2a5de25d6cae72b228bb52",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.COMSPC;;-;O34,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];O2,Color,No,Yes;-;DIP;-;R0,Reset;J1,Thrust,Fire,Start,Coin;jn,B,A,Start,R;V,v240525",
+ "dumped": "2026-11-29T07:26:13"
+}

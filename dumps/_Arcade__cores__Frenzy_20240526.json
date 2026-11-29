@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/Frenzy_20240526.rbf",
+ "rbf_md5": "c3ba11748d0642bda3d12cc9b43131aa",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.FRENZY;;H0OJK,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];O35,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;-;O8B,Bonus Life,None,1k,2k,3k,4k,5k,6k,7k,8k,9k,10k,11k,12k,13k,14k,15k;OHI,Language,English,German,French,Spanish;OC,Cabinet,Upright,Cocktail;OD,Color Test,Off,On;OE,Input Test,Off,On;OF,Crosshair Pattern,Off,On;OG,Color Mode,Bright,Dark;OR,Autosave Hiscores,Off,On;P1,Pause options;P1OP,Pause when OSD is open,On,Off;P1OQ,Dim video after 10s,On,Off;-;R0,Reset;J1,Fire,Start 1P,Start 2P,Coin,Pause;jn,A,Start,Select,R,L;V,v240526",
+ "dumped": "2026-11-29T07:29:02"
+}

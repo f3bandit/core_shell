@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/TropicalAngel_20240410.rbf",
+ "rbf_md5": "38b67d6a22cf66b843cafb9438688955",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.TropicalAngel;;-;H0O[2:1],Aspect ratio,Original,Full Screen,[ARC1],[ARC2];O[5:3],Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;O[9],Color Palette,Original,Alternate;-;DIP;-;R[0],Reset;J1,Gas,Reverse,Start,Coin;jn,A,B,Start,Select;V,v240410",
+ "dumped": "2026-11-29T07:42:44"
+}

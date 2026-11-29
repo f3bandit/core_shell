@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/DottoriKun_20250105.rbf",
+ "rbf_md5": "4b9b8dbd55cfd02fb67902af6ae15557",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.DOTRIKUN;;O89,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];O35,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;-;R0,Reset;J1,Fire 1,Fire 2,Start,Coin;Jn,A,B,Start,Select;V,v250105",
+ "dumped": "2026-11-29T07:28:07"
+}

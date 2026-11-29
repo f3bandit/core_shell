@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/SpaceInvaders_20260622.rbf",
+ "rbf_md5": "4660f18cfa9d39ec1b17a8e9d68dc27a",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.INVADERS;;-;H0OPQ,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];H1H0O2,Orientation,Vert,Horz;O35,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;O6,Flip Screen (Vert only),No,Yes;OGJ,CRT H-Sync Adjust,0,1,2,3,4,5,6,7,-8,-7,-6,-5,-4,-3,-2,-1;OKN,CRT V-Sync Adjust,0,1,2,3,4,5,6,7,-8,-7,-6,-5,-4,-3,-2,-1;H4OR,Autosave Hiscores,Off,On;P1,Pause options;P1OS,Pause when OSD is open,On,Off;P1OT,Dim video after 10s,On,Off;-;DIP;-;O8,Overlay,On,Off;OA,Background Graphic,On,Off;-;H2OCD,Gun Control,Joy1,Joy2,Mouse,Disabled;H3OEF,Crosshair,Small,Medium,Big,None;-;R0,Reset;J1,Fire 1,Fire 2,Fire 3,Fire 4,Start 1P,Start 2P,Coin,Pause;V,v260622",
+ "dumped": "2026-11-29T07:40:07"
+}

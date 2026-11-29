@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/prehisle_20230708.rbf",
+ "rbf_md5": "6a44c4dde63543167f8eb6481871f5a7",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "prehisle1930;;-;P1,Video Settings;P1-;P1O89,Aspect Ratio,Original,Full Screen,[ARC1],[ARC2];P1O3,Orientation,Horz,Vert;P1-;P1O46,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%,CRT 100%;P1OA,Force Scandoubler,Off,On;P1-;P1O7,Video Mode,NTSC,PAL;P1OM,Video Signal,RGBS/YPbPr,Y/C;P1OJ,Refresh Rate,Native,NTSC;P1-;P1OOR,H-sync Pos Adj,0,1,2,3,4,5,6,7,-8,-7,-6,-5,-4,-3,-2,-1;P1OSV,V-sync Pos Adj,0,1,2,3,4,5,6,7,-8,-7,-6,-5,-4,-3,-2,-1;P1-;P1oOR,H-sync Width Adj,0,1,2,3,4,5,6,7,-8,-7,-6,-5,-4,-3,-2,-1;P1oSV,V-sync Width Adj,0,1,2,3,4,5,6,7,-8,-7,-6,-5,-4,-3,-2,-1;P1-;P2,Audio Settings;P2-;P2oDE,ADPCM Volume,Default,37.5%,25%,Off;P2oBC,OPL2 Volume,Default,50%,25%,Off;P2-;-;P3,Core Options;P3-;P3o9,Swap P1/P2 Joystick,Off,On;P3-;P3OF,68k Freq.,9Mhz,12MHz;P3-;P3-;P3-;P3o6,Foreground Layer,On,Off;P3o7,Background Layer,On,Off;P3o8,Sprite Layer,On,Off;P3o5,Text Layer,On,Off;P3-;DIP;-;OK,Pause OSD,Off,When Open;OL,Dim Video,Off,10s;-;R0,Reset;V,v230708",
+ "dumped": "2026-11-29T07:08:49"
+}

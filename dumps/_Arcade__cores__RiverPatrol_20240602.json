@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/RiverPatrol_20240602.rbf",
+ "rbf_md5": "a7c7f9f3806682fb8e7322005f5cbeec",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.RPATROL;;H0OEF,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];O35,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;-;O89,Lives,3,4,5,6;-;R0,Reset;J1,Gas,Start 1P,Start 2P,Coin;jn,A,Start,Select,R;V,v240602",
+ "dumped": "2026-11-29T07:35:12"
+}

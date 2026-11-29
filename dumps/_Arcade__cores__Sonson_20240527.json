@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/Sonson_20240527.rbf",
+ "rbf_md5": "276ecbb1bf8d8e77588ba0a516b09f45",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "Sonson;;-;O[122:121],Aspect ratio,Original,Full Screen,[ARC1],[ARC2];O35,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;P1,Video Settings;P1OAD,Analog Video H-Pos,0,+1,+2,+3,+4,+5,+6,+7,-8,-7,-6,-5,-4,-3,-2,-1;P1OEG,Analog Video V-Pos,0,+1,+2,+3,-4,-3,-2,-1;P1O7,Video Timing,Normal(59.7Hz),PCB(55.4Hz);-;DIP;-;J1,Shot,Start 1P,Start 2P,Coin,Pause;jn,A,B,Start,Select,R,L;jp,B,A,Start,,Select;R[0],Reset;V,v240527",
+ "dumped": "2026-11-29T07:39:58"
+}

@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/NinjaKun_20240530.rbf",
+ "rbf_md5": "80a65198df8f343e061635887055a7bb",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.NinjaKun;;H0OJK,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];O35,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;-;O6,Service Mode,Off,On;-;DIP;-;H1OR,Autosave Hiscores,Off,On;P1,Pause options;P1OP,Pause when OSD is open,On,Off;P1OQ,Dim video after 10s,On,Off;-;R0,Reset;J1,Shot,Jump,Start 1P,Start 2P,Coin,Pause;jn,A,B,Start,Select,R,L;jp,B,A,Start,,Select;V,v240530",
+ "dumped": "2026-11-29T07:33:08"
+}

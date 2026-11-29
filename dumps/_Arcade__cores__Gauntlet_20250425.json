@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/Gauntlet_20250425.rbf",
+ "rbf_md5": "5f9929ae5f73687cc280dfe493dae465",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.GAUNTLET;;-;O01,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];O24,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;-;h2OAB,Warrior,Joystick 1,Joystick 2,Joystick 3,Joystick 4;h2OCD,Valkyrie,Joystick 2,Joystick 3,Joystick 4,Joystick 1;h2OEF,Wizard,Joystick 3,Joystick 4,Joystick 1,Joystick 2;h2OGH,Elf,Joystick 4,Joystick 1,Joystick 2,Joystick 3;-;DIP;-;O5,Service,Off,On;R6,Reset;J1,Button1,Button2,Button3,Button4,Coin,VStart;jn,A,B,X,Y,R,Start;V,v250425",
+ "dumped": "2026-11-29T07:29:30"
+}

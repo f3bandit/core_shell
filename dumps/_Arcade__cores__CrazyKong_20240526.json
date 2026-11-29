@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/CrazyKong_20240526.rbf",
+ "rbf_md5": "77105076c093a68edb0dfd11174ab985",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.CKONG;;H0OJK,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];H0O2,Orientation,Vert,Horz;O35,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;-;O89,Lives,3,4,5,6;OAB,Bonus Life,7k,10k,15k,20k;OC,Cabinet,Upright,Cocktail;-;R0,Reset;J1,Jump,Start 1P,Start 2p,Coin;jn,A,Start,Select,R;V,v240526",
+ "dumped": "2026-11-29T07:26:40"
+}

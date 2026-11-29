@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/VBall_20240525.rbf",
+ "rbf_md5": "41c1f00a83108c757acc92cac7c774be",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "VBall;;-;O89,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];O35,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;-;-;P1,Video Settings;P1OAD,H Center,0,+1,+2,+3,+4,+5,+6,+7,-8,-7,-6,-5,-4,-3,-2,-1;P1OEG,V Center,0,+1,+2,+3,-4,-3,-2,-1;P1OH,YC Video Timing,Off,On;-;DIP;-;T7,Service;T0,Reset;R0,Reset and close OSD;J1,Start1P,Start2P,A,B,CoinA,CoinB,Service;V,v240525",
+ "dumped": "2026-11-29T07:43:07"
+}

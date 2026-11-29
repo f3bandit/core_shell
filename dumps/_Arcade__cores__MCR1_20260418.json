@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/MCR1_20260418.rbf",
+ "rbf_md5": "54ab02152569b7284db0ec40b39731ba",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.MCR1;;H0OGH,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];H0O2,Orientation,Vert,Horz;O6,Flip Screen,Off,On,O35,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;D2OD,Deinterlacer Hi-Res,Off,On;-;DIP;-;P1,Pause options;P1OP,Pause when OSD is open,On,Off;P1OQ,Dim video after 10s,On,Off;-;R0,Reset;J1,Fire A,Fire B,Fire C,Fire D,Fire E,Fire F,Start 1P, Start 2P,Coin,Pause;jn,A,B,X,Y,,,Start,Select,R,L;V,v260418",
+ "dumped": "2026-11-29T07:31:40"
+}

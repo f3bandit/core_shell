@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/ChinaGate_20260506.rbf",
+ "rbf_md5": "756fecd1bf3498a47e369730638ee591",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "ChinaGate;;-;P1,Video;P1O[122:121],Aspect ratio,Original,Full Screen,[ARC1],[ARC2];P1O[7:5],Scale,Normal,V-Integer,Narrower HV-Integer,Wider HV-Integer,HV-Integer;-;P2,System;P2O[11],Pause Style,Full,Clean;-;P4,Audio Mixer;P4O[88:86],FM (YM2151) volume,100%,12%,25%,50%,75%,150%,200%,Mute;P4O[91:89],OKI ADPCM volume,100%,12%,25%,50%,75%,150%,200%,Mute;-;P4O[92],Pickup,Polite,MAME;P4O[94],Gong,MAME,Polite;-;DIP;-;T[0],Reset;R[0],Reset and close OSD;-;J1,Attack,Jump,Special,Start,Coin;jn,A,B,X,Start,R;V,v260506",
+ "dumped": "2026-11-29T07:26:03"
+}

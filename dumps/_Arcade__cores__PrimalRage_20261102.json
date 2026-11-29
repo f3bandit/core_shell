@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/PrimalRage_20261102.rbf",
+ "rbf_md5": "e52b652731ba26dc8923b7a63b60bd31",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "PrimalRage;;-;P1,Video Settings;P1O[2:1],Aspect ratio,Original,Full Screen,[ARC1],[ARC2];P1O[5:3],Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;P1O[9:8],Scale,Normal,V-Integer,Narrower HV-Integer,Wider HV-Integer;P1-;P1O[25:20],Analog Video H-Pos,0,+1,+2,+3,+4,+5,+6,+7,+8,+9,+10,+11,+12,+13,+14,+15,+16,-16,-15,-14,-13,-12,-11,-10,-9,-8,-7,-6,-5,-4,-3,-2,-1;P1O[30:26],Analog Video V-Pos,0,+1,+2,+3,+4,+5,+6,+7,+8,-8,-7,-6,-5,-4,-3,-2,-1;-;O[19:18],Volume,100%,50%,25%,12.5%;O[7],Service Mode,Off,On;H1O[33],T-MEK Sticks,Modern,Arcade;H1O[34],T-MEK Swap Sticks,No,Yes;O[31],Autosave NVRAM,Off,On;T[32],Save NVRAM;-;R0,Reset;J1,High Quick,High Fierce,Low Quick,Low Fierce,Coin,Start;V,v261102",
+ "dumped": "2026-11-29T07:34:12"
+}

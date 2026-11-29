@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/TaitoSJ_20260321.rbf",
+ "rbf_md5": "ddeb1e96bfd8456968f152bc3d4a789d",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.TAITO SYSTEM SJ;;OTU,Aspect ratio,Original,Full Screen;O2,Orientation,Horizontal,Vertical;O35,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;-;DIP;-;H1OS,Autosave Hiscores,Off,On;P1,Pause options;P1OP,Pause when OSD is open,On,Off;P1OQ,Dim video after 10s,On,Off;-;R0,Reset;J1,Button 1,Button 2,Coin A,Start 1P,Coin B,Start 2P,Service,Pause,Gun Right,Gun Left,Gun Down,Gun Up;jn,A,B,Select,Start,X,Y,L,R,Rright,Rleft,Rdown,Rup;jp,A,B,Select,Start,L,R,Y,X,Rright,Rleft,Rdown,Rup;I,CORE WRITTEN BY ANTON GALE;V,v260321",
+ "dumped": "2026-11-29T07:41:31"
+}

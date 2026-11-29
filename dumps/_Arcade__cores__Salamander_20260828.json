@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/Salamander_20260828.rbf",
+ "rbf_md5": "f609e53894269d3e6522618d39f8a930",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "Salamander;-;O9,Player 1 Ship,Vic Viper,Lord British;-;P1,Scaler Settings;P1-;P1O7,Aspect ratio,original,full screen;P1OA,VGA Scaler,off,on;P1O35,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;-;P2,Audio;P2-;P2OB,Jamma mono out,off,on;-;DIP;-;R0,Reset and close OSD;J1,Attack,Jump,Test,Service,Coin,Start;jn,A,B,Start,Select,R,L;V,v260827",
+ "dumped": "2026-11-29T07:38:53"
+}

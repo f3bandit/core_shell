@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/TIAMC1_20240525.rbf",
+ "rbf_md5": "b1150c49682117c1bdefffe961238b9b",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "TIA-MC1;;-;O12,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];-;O34,Stereo Mix,None,25%,50%,100%;-;O56,Analog Input,Joystick,Paddle,Spinner;O7,Invert Axis,Yes,No;-;T0,Reset;R0,Reset and close OSD;J1,Button 1,Button 2,Coin/Start;V,v240525",
+ "dumped": "2026-11-29T07:40:53"
+}

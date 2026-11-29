@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/SegaXBoard_20261004.rbf",
+ "rbf_md5": "26796313c0314113f5bb78ffb1fbd92c",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "SXB;;-;O[2:1],Aspect ratio,Original,Full Screen,[ARC1],[ARC2];O[5:3],Scandoubler Fx,None,CRT 25%,CRT 50%,CRT 75%;O[22],Enhanced sprites (640x448),Off,On;O[7],Service Mode,Off,On;H2O[9:8],Stick,D-Pad,Analog,Analog+D-Pad;H3O[28],D-pad stick,Snap,Ramp;H3O[29],Stick re-centering,On,Off;H2O[24:23],Analog response,Linear,Soft,Softer;H2O[26:25],Analog range,100%,75%,50%;H3O[27],Analog zero calibration,Off,On;O[10],Pause when OSD open,Off,On;O[30],Dim video after 10s,On,Off;H4O[31],Autosave hiscores,Off,On;H0O[11],Rear speakers,On,Off;H1O[12],Gun control,Lightgun,Gamepad;H1O[16:13],P1 cursor speed,50,60,70,80,90,100,10,20,30,40;H1O[20:17],P2 cursor speed,50,60,70,80,90,100,10,20,30,40;H1O[21],Crosshair (gamepad),On,Off;-;DIP;-;R[0],Reset;J1,Button 1,Button 2,Start,Coin,Pause,Test,Service,Gas,Brake;V,vSegaXB-nogit",
+ "dumped": "2026-11-29T07:39:22"
+}

@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/XSleena_20250123.rbf",
+ "rbf_md5": "c5dd70bed6fee0589069d0606a4f343d",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "XSleena;;-;P1,Video Settings;P1O[2:1],Aspect ratio,Original,Full Screen,[ARC1],[ARC2];P1O[6],Flip,Off,On;P1O[7],Rotate CCW,Off,On;P1-;P1O[9],Video Timing,57.44Hz(Native),60Hz(Standard);P1O[10],Orientation,Horz,Vert;P1O[5:3],Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;-;O[8],OSD Pause,Off,On;-;P2,SNAC;P2O[23:22],DB15 Devices,Off,OnlyP1,OnlyP2,P1&P2;-;P3,SDRAM Debug;P3O[19],Request BACK1,On,Off;P3O[20],Request BACK2,On,Off;P3O[21],Request OBJ,On,Off;-;P4,Hacks;P4O[29],CPU Turbo,1.0x,2.0x;-;DIP;T[0],Reset;R[0],Reset and close OSD;J1,Shot,Jump,Start P1,Coin,Start P2,Pause;jn,A,B,Start,R,Select,L;DEFMRA,/_Arcade/XSleenaBA.mra;V,v250123",
+ "dumped": "2026-11-29T07:43:25"
+}

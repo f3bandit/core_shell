@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/Arabian_20261114.rbf",
+ "rbf_md5": "6bfd898007a3c5c93ddef257f200e0f1",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "ARABIAN;;P1,Video Options;P1ODE,Aspect Ratio,Original,Full screen,[ARC1],[ARC2];P1OC,Orientation,Vert,Horz;P1OB,HDMI Flip,Off,On;P1OM,CRT Flip,Off,On;P1OFH,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;-;P2,Pause Options;P2OP,Pause when OSD is open,On,Off;P2OQ,Dim video after 10s,On,Off;-;P3,High Score Options;P3OR,Autosave Hiscores,Off,On;-;H1P4,Game Options;H1P4-,Artwork (MAME layout views);H1P4O[50:48],View,Off,View 1,View 2,View 3,View 4,View 5,View 6,View 7;H1P4O[51],Backdrop,On,Off;H1P4O[52],Overlay,On,Off;H1P4O[53],Bezel,On,Off;H1P4O[56],Control Panel,On,Off;H1P4O[54],Side Art,On,Off;H1P4O[55],Zoom to Screen,Off,On;H1-;DIP;-;R0,Reset;J1,Button1,Button2,Coin,Start 1P,Start 2P,Pause;jn,A,B,Select,Start,R,L;V,v261114",
+ "dumped": "2026-11-29T07:23:13"
+}

@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/SEGASYS1_20260714.rbf",
+ "rbf_md5": "8677a6bd8b60fea92052156b249cf336",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.SEGASYS1;;-;H0OEF,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];H0O6,Orientation,Vert,Horz;OI,Flip Screen,Off,On;O35,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;O7,Pause when OSD is open,On,Off;-;h1O8,Right Stroke,Buttons,Second Joystick;-;DIP;-;OOS,Analog Video H-Pos,0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31;OTV,Analog Video V-Pos,0,1,2,3,4,5,6,7;-;R0,Reset;J1,Trig1,Trig2,Trig3,Trig4,Trig5,Start 1P,Start 2P,Coin,Pause;jn,A,B,X,,,Start,Select,R,L;V,v260714",
+ "dumped": "2026-11-29T07:37:05"
+}

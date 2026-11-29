@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/Dominos_20240526.rbf",
+ "rbf_md5": "b6a6eac8a8b46caca8800c2729a47fc7",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.DOMINOS;;-;H0OEF,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];O35,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;-;OAB,Points to Win,3,4,5,6;OD,Test,Off,On;-;R0,Reset;J1,Start,Start 1P,Start 2P,Coin;jn,Start,Select,R;V,v240526",
+ "dumped": "2026-11-29T07:27:48"
+}

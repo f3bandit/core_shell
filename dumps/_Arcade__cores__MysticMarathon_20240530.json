@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/MysticMarathon_20240530.rbf",
+ "rbf_md5": "e4aae5a58d7f4cf1be6e353cf90fbe3e",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.MYSTICMARATHON;;-;O[9:8],Aspect ratio,Original,Full Screen,[ARC1],[ARC2];O[5:3],Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;-;O[10],Advance,Off,On;O[11],Auto Up,Off,On;O[12],High Score Reset,Off,On;-;R[0],Reset;J1,Jump,Start 1P,Start 2P,Coin;jn,A,B,X,Start,Select,R,L;V,v240530",
+ "dumped": "2026-11-29T07:32:35"
+}

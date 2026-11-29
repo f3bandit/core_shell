@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/MarioBros_20240802.rbf",
+ "rbf_md5": "ed2567ae4cd0b8c0fccf5e35f4fc958f",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.MARIO;;-;O1,Aspect Ratio,Original,Wide;O2,Orientation,Horz,Vert;O35,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;ODG,Analogue Sound Vol,100%,Off,10%,20%,30%,40%,50%,60%,70%,80%,90%,;H1OR,Autosave Hiscores,Off,On;P1,Pause options;P1OP,Pause when OSD is open,On,Off;P1OQ,Dim video after 10s,On,Off;-;DIP;-;R0,Reset;J1,Jump,Start 1P,Start 2P,Pause;jn,A,Start,Select,R,L;V,v240802",
+ "dumped": "2026-11-29T07:32:12"
+}

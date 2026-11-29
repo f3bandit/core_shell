@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/ZigZag_20260710.rbf",
+ "rbf_md5": "44e12940e63e6a437d1eb095a4b7e681",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.ZIGZAG;;H0OJK,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];H0O2,Orientation,Vert,Horz;O35,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;O6,Flip Video,Off,On;-;OA,Lives,3,4;O89,Bonus Lives,1k/6k,2k/6k,3k/6k,4k/6k;OC,Cabinet,Upright,Cocktail;-;R0,Reset;J1,Fire,Start 1P,Start 2P;V,v260710",
+ "dumped": "2026-11-29T07:43:44"
+}

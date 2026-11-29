@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/CanyonBomber_20240525.rbf",
+ "rbf_md5": "e62e2892c1a39e1924949c6fa45cbb60",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.CANYON;;-;H0OEF,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];O35,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;-;O89,Misses,Three,Four,Five,Six;OA,Test,Off,On;-;R0,Reset;J1,Fire,Start 1P,Start 2P,Coin;jn,A,Start,Select,R;V,v240525",
+ "dumped": "2026-11-29T07:25:36"
+}

@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/MarbleMadness2_20260904.rbf",
+ "rbf_md5": "f174c5be1960eef1cb6cc331de81828e",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "MarbleMadness2;;-;P1,Video;P1O[2:1],Aspect ratio,Original,Full Screen,[ARC1],[ARC2];P1O[11:8],CRT H-Sync Adjust,0,+1,+2,+3,+4,+5,+6,+7,-8,-7,-6,-5,-4,-3,-2,-1;P1O[15:12],CRT V-Sync Adjust,0,+1,+2,+3,+4,+5,+6,+7,-8,-7,-6,-5,-4,-3,-2,-1;P1-;P2,Controls;P2O[3],Trackball/Mouse,On,Off;P2O[7:6],Trackball sensitivity,100%,50%,25%,200%;P2O[4],Service/Test mode,Off,On;P2-;DIP;F2,EEP,Load EEPROM;T[5],Save EEPROM;-;T[0],Reset;R[0],Reset and close OSD;v,0;V,v260904",
+ "dumped": "2026-11-29T07:32:08"
+}

@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/MCR3Mono_20240525.rbf",
+ "rbf_md5": "f32cca9da6db30f7a09f9f734b81ef72",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.MCR3MONO;;H0OJK,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];O35,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;D5OD,Deinterlacer Hi-Res,Off,On;-;h1O6,Control,Mode 1,Mode 2;h1-;h3O6,Gas 1P,Buttons,Analog Y;h3O78,Steering 1P,Buttons,Analog X,Paddle;h3O9,Gas 2P,Buttons,Analog Y;h3OAB,Steering 2P,Buttons,Analog X,Paddle;h3-;h4O6,Fire 1P,4Way,Fly+Fire;h4O7,Fire 2P,4Way,Fly+Fire;h4O8,Fire 3P,4Way,Fly+Fire;h4-;DIP;-;R0,Reset;J1,Fire A,Fire B,Fire C,Fire D,Start,Coin;jn,A,B,X,Y,Start,R;V,v240525",
+ "dumped": "2026-11-29T07:31:54"
+}

@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/Bosconian_20240525.rbf",
+ "rbf_md5": "bc101e73f21473e0ad31b319819a2219",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "Bosconian;;-,-= Analogue video output =-;OOR,H-sync Adjust,0,1,2,3,4,5,6,7,-8,-7,-6,-5,-4,-3,-2,-1;OSV,V-sync Adjust,0,1,2,3,4,5,6,7,-8,-7,-6,-5,-4,-3,-2,-1;O8,Flip Screen,Off,On;O35,Scandoubler FX,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;H0-;H0-,-= Digital video output =-;H0OMN,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];-;H1OC,Autosave Hiscores,Off,On;P1,Pause options;P1OA,Pause when OSD is open,On,Off;P1OB,Dim video after 10s,On,Off;-;DIP;R0,Reset;J1,Fire,Start 1P,Start 2P,Coin,Pause;jn,A,Start,Select,R,L;V,v240525",
+ "dumped": "2026-11-29T07:25:08"
+}

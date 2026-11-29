@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/Pacman_20260625.rbf",
+ "rbf_md5": "4dc28d7ebc5f583f33ce8f048b2f5ebe",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "A.PACMAN;;H0OEF,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];H1H0O2,Orientation,Vert,Horz;O35,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;O7,Flip Screen,Off,On;OQS,CRT H-sync Adjust,0,1,2,3,4,5,6,7;OTV,CRT V-sync Adjust,0,1,2,3,4,5,6,7;-;H2OP,Autosave Hiscores,Off,On;P1,Pause options;P1ON,Pause when OSD is open,On,Off;P1OO,Dim video after 10s,On,Off;-;DIP;-;R0,Reset;J1,Fire,Start 1P,Start 2P,Coin,Cheat,Pause;jn,A,Start,Select,R,L,X;DEFMRA,Puck Man (Japan set 1).mra;V,v260625",
+ "dumped": "2026-11-29T07:33:18"
+}

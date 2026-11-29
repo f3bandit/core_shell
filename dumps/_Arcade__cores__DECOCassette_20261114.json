@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/DECOCassette_20261114.rbf",
+ "rbf_md5": "246152129880c941e953d2566d0b6a99",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "DECOCassette;;P1,Video Options;P1O[1],Aspect Ratio,3:4,Original;P1O[2],Orientation,Vertical,Horizontal;P1O[12],Flip Screen,Off,On;P1O[17:15],Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;-;P2,Pause Options;P2O[25],Pause when OSD is open,On,Off;P2O[26],Dim video after 10s,On,Off;-;O[24],Autosave Hiscores,Off,On;O[29:27],Fast Load,Off,2x,4x,8x,16x,PLAID;O[21:18],SDRAM Clk Phase,Auto,0.0ns,0.7ns,1.3ns,2.0ns,2.6ns,3.3ns,3.9ns,4.6ns,5.2ns,5.9ns,6.5ns,7.2ns,7.8ns,8.5ns,9.1ns;-;DIP;-;R0,Reset;J1,Button 1,Button 2,Coin,Start 1P,Start 2P,Pause,R Right,R Left,R Down,R Up;jn,A,B,Select,Start,R,L;V,v261114",
+ "dumped": "2026-11-29T07:26:53"
+}

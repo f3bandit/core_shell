@@ -1,0 +1,7 @@
+{
+ "rbf": "_Arcade/cores/BubSys_20250107.rbf",
+ "rbf_md5": "d7372963ac8b47b000d9d55d763b104a",
+ "main": "phosphor/bin/MiSTer_phosphor",
+ "confstr": "BubSysROM;-;P1,Scaler Settings;P1-;P1O23,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];h0P1O4,Orientation,Horizontal,Vertical;P1O5,VGA Scaler,off,on;P1O68,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;-;P2,Game Settings;P2-;P2OA,Gamma,original,user;P2OS,Swap IRQ,default,IRQ2<=>IRQ1;P2OCF,K5289 volume,0,+1,+2,+3,+4,+5,+6,+7,-8,-7,-6,-5,-4,-3,-2,-1;P2OGJ,VLM volume,0,+1,+2,+3,+4,+5,+6,+7,-8,-7,-6,-5,-4,-3,-2,-1;P2OKN,PSG1 volume,0,+1,+2,+3,+4,+5,+6,+7,-8,-7,-6,-5,-4,-3,-2,-1;P2OOR,PSG2 volume,0,+1,+2,+3,+4,+5,+6,+7,-8,-7,-6,-5,-4,-3,-2,-1;-;DIP;-;R0,Reset and close OSD;J1,Button 1,Button 2,Button 3,Coin,Start,Service;jn,A,B,X,R,Start,Select;V,v241123",
+ "dumped": "2026-11-29T07:25:17"
+}
