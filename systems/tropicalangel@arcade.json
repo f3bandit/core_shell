@@ -1,0 +1,111 @@
+{
+ "coreshell_profile": 1,
+ "system": "tropicalangel",
+ "variant": "arcade",
+ "name": "TropicalAngel",
+ "rbf": "_Arcade/cores/TropicalAngel",
+ "setname": null,
+ "core_name": "A.TropicalAngel",
+ "config_file": "A.TropicalAngel.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/A.TropicalAngel",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    1,
+    2
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    3,
+    5
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Color Palette",
+   "values": [
+    "Original",
+    "Alternate"
+   ],
+   "default": "Original",
+   "bits": [
+    9,
+    9
+   ],
+   "core_flags": [],
+   "key": "Color Palette",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "TropicalAngel_20240410.rbf",
+  "rbf_md5": "38b67d6a22cf66b843cafb9438688955",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:42:44",
+  "confstr_sha1": "75fe1c154362da0628d0d3cf9c528848086dcb72"
+ },
+ "buttons": {
+  "names": [
+   "Gas",
+   "Reverse",
+   "Start",
+   "Coin"
+  ],
+  "pad": [
+   "A",
+   "B",
+   "Start",
+   "Select"
+  ],
+  "pos": []
+ },
+ "dips": true
+}

@@ -1,0 +1,644 @@
+{
+ "coreshell_profile": 1,
+ "system": "demonwld",
+ "variant": "arcade",
+ "name": "demonwld",
+ "rbf": "_Arcade/cores/demonwld_mister",
+ "setname": null,
+ "core_name": "DEMONWLD",
+ "config_file": "DEMONWLD.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/DEMONWLD",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "Video Settings",
+   "name": "Aspect Ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    2,
+    3
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Aspect Ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Vertical Scale",
+   "values": [
+    "Fill",
+    "Integer"
+   ],
+   "default": "Fill",
+   "bits": [
+    9,
+    9
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Vertical Scale",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Vertical Crop",
+   "values": [
+    "Disabled",
+    "216p(5x)"
+   ],
+   "default": "Disabled",
+   "bits": [
+    10,
+    10
+   ],
+   "core_flags": [
+    "d3"
+   ],
+   "key": "Video Settings/Vertical Crop",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Crop Offset",
+   "values": [
+    "0",
+    "2",
+    "4",
+    "8",
+    "10",
+    "12",
+    "-12",
+    "-10",
+    "-8",
+    "-6",
+    "-4",
+    "-2"
+   ],
+   "default": "0",
+   "bits": [
+    11,
+    14
+   ],
+   "core_flags": [
+    "h4"
+   ],
+   "key": "Video Settings/Crop Offset",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Refresh Rate",
+   "values": [
+    "Native",
+    "NTSC"
+   ],
+   "default": "Native",
+   "bits": [
+    8,
+    8
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Refresh Rate",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Force Scandoubler",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    7,
+    7
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Force Scandoubler",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Scandoubler Fx",
+   "values": [
+    "Off",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%",
+    "CRT 100%"
+   ],
+   "default": "Off",
+   "bits": [
+    4,
+    6
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "H/V-Pos Adj",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    42,
+    42
+   ],
+   "core_flags": [],
+   "key": "Video Settings/H/V-Pos Adj",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "H-Pos",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "-14",
+    "-13",
+    "-12",
+    "-11",
+    "-10",
+    "-9",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    44,
+    48
+   ],
+   "core_flags": [
+    "h1"
+   ],
+   "key": "Video Settings/H-Pos",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "V-Pos",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "-14",
+    "-13",
+    "-12",
+    "-11",
+    "-10",
+    "-9",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    49,
+    53
+   ],
+   "core_flags": [
+    "h1"
+   ],
+   "key": "Video Settings/V-Pos",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "H/V-Sync Adj",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    43,
+    43
+   ],
+   "core_flags": [],
+   "key": "Video Settings/H/V-Sync Adj",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "H-Sync",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "-14",
+    "-13",
+    "-12",
+    "-11",
+    "-10",
+    "-9",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    54,
+    58
+   ],
+   "core_flags": [
+    "h2"
+   ],
+   "key": "Video Settings/H-Sync",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "V-Sync",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "-14",
+    "-13",
+    "-12",
+    "-11",
+    "-10",
+    "-9",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    59,
+    63
+   ],
+   "core_flags": [
+    "h2"
+   ],
+   "key": "Video Settings/V-Sync",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Settings",
+   "name": "OPL2 Audio",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    15,
+    15
+   ],
+   "core_flags": [],
+   "key": "Audio Settings/OPL2 Audio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Settings",
+   "name": "OPL2 Filter",
+   "values": [
+    "IIR/FIR",
+    "Off"
+   ],
+   "default": "IIR/FIR",
+   "bits": [
+    18,
+    19
+   ],
+   "core_flags": [],
+   "key": "Audio Settings/OPL2 Filter",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Settings",
+   "name": "OPL2 Volume",
+   "values": [
+    "50.00%",
+    "75.00%",
+    "87.50%",
+    "100.00%"
+   ],
+   "default": "50.00%",
+   "bits": [
+    16,
+    17
+   ],
+   "core_flags": [],
+   "key": "Audio Settings/OPL2 Volume",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "CPU Overclock",
+   "values": [
+    "10Mhz",
+    "17.5MHz"
+   ],
+   "default": "10Mhz",
+   "bits": [
+    33,
+    33
+   ],
+   "core_flags": [],
+   "key": "Game Settings/CPU Overclock",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P1 Auto-Fire",
+   "values": [
+    "Off",
+    "Button 1",
+    " Button 2",
+    " All"
+   ],
+   "default": "Off",
+   "bits": [
+    20,
+    21
+   ],
+   "core_flags": [],
+   "key": "Game Settings/P1 Auto-Fire",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P1 Auto-Fire Rate",
+   "values": [
+    "Fastest",
+    "Fast",
+    "Medium",
+    "Slow"
+   ],
+   "default": "Fastest",
+   "bits": [
+    22,
+    23
+   ],
+   "core_flags": [
+    "h6"
+   ],
+   "key": "Game Settings/P1 Auto-Fire Rate",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P2 Auto-Fire",
+   "values": [
+    "Off",
+    "Button 1",
+    " Button 2",
+    " All"
+   ],
+   "default": "Off",
+   "bits": [
+    24,
+    25
+   ],
+   "core_flags": [],
+   "key": "Game Settings/P2 Auto-Fire",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P2 Auto-Fire Rate",
+   "values": [
+    "Fastest",
+    "Fast",
+    "Medium",
+    "Slow"
+   ],
+   "default": "Fastest",
+   "bits": [
+    26,
+    27
+   ],
+   "core_flags": [
+    "h7"
+   ],
+   "key": "Game Settings/P2 Auto-Fire Rate",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "Cheats",
+   "values": [
+    "Disabled",
+    "Enabled"
+   ],
+   "default": "Disabled",
+   "bits": [
+    64,
+    64
+   ],
+   "core_flags": [],
+   "key": "Game Settings/Cheats",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "Invincibility",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    73,
+    73
+   ],
+   "core_flags": [
+    "h5"
+   ],
+   "key": "Game Settings/Invincibility",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P1 Infinite Lives",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    65,
+    65
+   ],
+   "core_flags": [
+    "h5"
+   ],
+   "key": "Game Settings/P1 Infinite Lives",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P2 Infinite Lives",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    66,
+    66
+   ],
+   "core_flags": [
+    "h5"
+   ],
+   "key": "Game Settings/P2 Infinite Lives",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P1 Weapon Select",
+   "values": [
+    "Default",
+    "Missile",
+    "Laser",
+    "Auto",
+    "Bomb",
+    "3-Way"
+   ],
+   "default": "Default",
+   "bits": [
+    67,
+    69
+   ],
+   "core_flags": [
+    "h5"
+   ],
+   "key": "Game Settings/P1 Weapon Select",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P2 Weapon Select",
+   "values": [
+    "Default",
+    "Missile",
+    "Laser",
+    "Auto",
+    "Bomb",
+    "3-Way"
+   ],
+   "default": "Default",
+   "bits": [
+    70,
+    72
+   ],
+   "core_flags": [
+    "h5"
+   ],
+   "key": "Game Settings/P2 Weapon Select",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "demonwld_mister_20251119.rbf",
+  "rbf_md5": "aeacd813e0f8fa239ea0266529c436f8",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T06:55:49",
+  "confstr_sha1": "dc6c1a6b82787265396342a17be45cc93008d075"
+ },
+ "dips": true
+}

@@ -1,0 +1,951 @@
+{
+ "coreshell_profile": 1,
+ "system": "1941",
+ "variant": "arcade",
+ "name": "1941",
+ "rbf": "_Arcade/cores/1941_mister",
+ "setname": null,
+ "core_name": "1941",
+ "config_file": "1941.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/1941",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "Video Settings",
+   "name": "Rotate Screen",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    1,
+    1
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Rotate Screen",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Aspect Ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    2,
+    3
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Aspect Ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Vertical Scale",
+   "values": [
+    "Fill",
+    "Integer"
+   ],
+   "default": "Fill",
+   "bits": [
+    7,
+    7
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Vertical Scale",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Vertical Crop",
+   "values": [
+    "Disabled",
+    "216p(5x)"
+   ],
+   "default": "Disabled",
+   "bits": [
+    9,
+    9
+   ],
+   "core_flags": [
+    "d7"
+   ],
+   "key": "Video Settings/Vertical Crop",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Crop Offset",
+   "values": [
+    "0",
+    "2",
+    "4",
+    "8",
+    "10",
+    "12",
+    "-12",
+    "-10",
+    "-8",
+    "-6",
+    "-4",
+    "-2"
+   ],
+   "default": "0",
+   "bits": [
+    10,
+    13
+   ],
+   "core_flags": [
+    "h8"
+   ],
+   "key": "Video Settings/Crop Offset",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Refresh Rate",
+   "values": [
+    "Native",
+    "NTSC"
+   ],
+   "default": "Native",
+   "bits": [
+    15,
+    15
+   ],
+   "core_flags": [
+    "d6"
+   ],
+   "key": "Video Settings/Refresh Rate",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Force Scandoubler",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    14,
+    14
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Force Scandoubler",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Scandoubler Fx",
+   "values": [
+    "Off",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%",
+    "CRT 100%"
+   ],
+   "default": "Off",
+   "bits": [
+    4,
+    6
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "H/V-Pos Adj",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    16,
+    16
+   ],
+   "core_flags": [],
+   "key": "Video Settings/H/V-Pos Adj",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "H-Pos",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "-14",
+    "-13",
+    "-12",
+    "-11",
+    "-10",
+    "-9",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    20,
+    24
+   ],
+   "core_flags": [
+    "h2"
+   ],
+   "key": "Video Settings/H-Pos",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "V-Pos",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "-14",
+    "-13",
+    "-12",
+    "-11",
+    "-10",
+    "-9",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    25,
+    29
+   ],
+   "core_flags": [
+    "h2"
+   ],
+   "key": "Video Settings/V-Pos",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "H/V-Sync Adj",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    17,
+    17
+   ],
+   "core_flags": [],
+   "key": "Video Settings/H/V-Sync Adj",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "H-Sync",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "-14",
+    "-13",
+    "-12",
+    "-11",
+    "-10",
+    "-9",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    30,
+    34
+   ],
+   "core_flags": [
+    "h3"
+   ],
+   "key": "Video Settings/H-Sync",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "V-Sync",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "-14",
+    "-13",
+    "-12",
+    "-11",
+    "-10",
+    "-9",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    35,
+    39
+   ],
+   "core_flags": [
+    "h3"
+   ],
+   "key": "Video Settings/V-Sync",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Settings",
+   "name": "OPM Audio",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    40,
+    40
+   ],
+   "core_flags": [],
+   "key": "Audio Settings/OPM Audio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Settings",
+   "name": "MSM6295 PCM Audio",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    41,
+    41
+   ],
+   "core_flags": [],
+   "key": "Audio Settings/MSM6295 PCM Audio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Settings",
+   "name": "Audio Filter",
+   "values": [
+    "89626A",
+    "88617A",
+    "Off"
+   ],
+   "default": "89626A",
+   "bits": [
+    54,
+    55
+   ],
+   "core_flags": [],
+   "key": "Audio Settings/Audio Filter",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Settings",
+   "name": "OPM Volume",
+   "values": [
+    "100%",
+    "125%",
+    "150%",
+    "175%"
+   ],
+   "default": "100%",
+   "bits": [
+    43,
+    44
+   ],
+   "core_flags": [],
+   "key": "Audio Settings/OPM Volume",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Settings",
+   "name": "MSM6295 PCM Volume",
+   "values": [
+    "100%",
+    "125%",
+    "150%",
+    "175%"
+   ],
+   "default": "100%",
+   "bits": [
+    45,
+    46
+   ],
+   "core_flags": [],
+   "key": "Audio Settings/MSM6295 PCM Volume",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P1 Mapping",
+   "values": [
+    "Player 1",
+    "Player 2"
+   ],
+   "default": "Player 1",
+   "bits": [
+    62,
+    62
+   ],
+   "core_flags": [],
+   "key": "Game Settings/P1 Mapping",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "Synced Mapping",
+   "values": [
+    "Off",
+    "Mirror P1"
+   ],
+   "default": "Off",
+   "bits": [
+    61,
+    61
+   ],
+   "core_flags": [
+    "hE"
+   ],
+   "key": "Game Settings/Synced Mapping",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P1 Auto-Fire",
+   "values": [
+    "Off",
+    "Shot A",
+    "Shot B",
+    "All"
+   ],
+   "default": "Off",
+   "bits": [
+    89,
+    90
+   ],
+   "core_flags": [],
+   "key": "Game Settings/P1 Auto-Fire",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P1 Auto-Fire Rate",
+   "values": [
+    "Fastest",
+    "Fast",
+    "Medium",
+    "Slow"
+   ],
+   "default": "Fastest",
+   "bits": [
+    91,
+    92
+   ],
+   "core_flags": [
+    "hA"
+   ],
+   "key": "Game Settings/P1 Auto-Fire Rate",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P2 Auto-Fire",
+   "values": [
+    "Off",
+    "Shot A",
+    "Shot B",
+    "All"
+   ],
+   "default": "Off",
+   "bits": [
+    93,
+    94
+   ],
+   "core_flags": [],
+   "key": "Game Settings/P2 Auto-Fire",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P2 Auto-Fire Rate",
+   "values": [
+    "Fastest",
+    "Fast",
+    "Medium",
+    "Slow"
+   ],
+   "default": "Fastest",
+   "bits": [
+    95,
+    96
+   ],
+   "core_flags": [
+    "hB"
+   ],
+   "key": "Game Settings/P2 Auto-Fire Rate",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "Cheats",
+   "values": [
+    "Disabled",
+    "Enabled"
+   ],
+   "default": "Disabled",
+   "bits": [
+    8,
+    8
+   ],
+   "core_flags": [],
+   "key": "Game Settings/Cheats",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "Select Mission",
+   "values": [
+    "Off",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "default": "Off",
+   "bits": [
+    101,
+    103
+   ],
+   "core_flags": [
+    "h9"
+   ],
+   "key": "Game Settings/Select Mission",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "Infinite Credits",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    65,
+    65
+   ],
+   "core_flags": [
+    "h9"
+   ],
+   "key": "Game Settings/Infinite Credits",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "Invincibility - Side Fighters",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    66,
+    66
+   ],
+   "core_flags": [
+    "h9"
+   ],
+   "key": "Game Settings/Invincibility - Side Fighters",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "Rapid Fire - Side Fighters",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    67,
+    67
+   ],
+   "core_flags": [
+    "h9"
+   ],
+   "key": "Game Settings/Rapid Fire - Side Fighters",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P1 Infinite Energy",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    68,
+    68
+   ],
+   "core_flags": [
+    "h9"
+   ],
+   "key": "Game Settings/P1 Infinite Energy",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P1 Invincibility",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    69,
+    69
+   ],
+   "core_flags": [
+    "h9"
+   ],
+   "key": "Game Settings/P1 Invincibility",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P1 Infinite Weapon Time",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    71,
+    71
+   ],
+   "core_flags": [
+    "h9"
+   ],
+   "key": "Game Settings/P1 Infinite Weapon Time",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P1 Select Perm. Weapon",
+   "values": [
+    "Off",
+    "Normal",
+    "M-Gun",
+    "S-Shell",
+    "Missile"
+   ],
+   "default": "Off",
+   "bits": [
+    72,
+    74
+   ],
+   "core_flags": [
+    "h9"
+   ],
+   "key": "Game Settings/P1 Select Perm. Weapon",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P1 Max Fire Rate",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    75,
+    75
+   ],
+   "core_flags": [
+    "h9"
+   ],
+   "key": "Game Settings/P1 Max Fire Rate",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P1 Extreme Firepower",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    76,
+    76
+   ],
+   "core_flags": [
+    "h9"
+   ],
+   "key": "Game Settings/P1 Extreme Firepower",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P1 Side Fighters",
+   "values": [
+    "Off",
+    "Always"
+   ],
+   "default": "Off",
+   "bits": [
+    77,
+    77
+   ],
+   "core_flags": [
+    "h9"
+   ],
+   "key": "Game Settings/P1 Side Fighters",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P2 Infinite Energy",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    78,
+    78
+   ],
+   "core_flags": [
+    "h9"
+   ],
+   "key": "Game Settings/P2 Infinite Energy",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P2 Invincibility",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    79,
+    79
+   ],
+   "core_flags": [
+    "h9"
+   ],
+   "key": "Game Settings/P2 Invincibility",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P2 Infinite Weapon Time",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    81,
+    81
+   ],
+   "core_flags": [
+    "h9"
+   ],
+   "key": "Game Settings/P2 Infinite Weapon Time",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P2 Select Perm. Weapon",
+   "values": [
+    "Off",
+    "Normal",
+    "M-Gun",
+    "S-Shell",
+    "Missile"
+   ],
+   "default": "Off",
+   "bits": [
+    82,
+    84
+   ],
+   "core_flags": [
+    "h9"
+   ],
+   "key": "Game Settings/P2 Select Perm. Weapon",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P2 Max Fire Rate",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    85,
+    85
+   ],
+   "core_flags": [
+    "h9"
+   ],
+   "key": "Game Settings/P2 Max Fire Rate",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P2 Extreme Firepower",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    86,
+    86
+   ],
+   "core_flags": [
+    "h9"
+   ],
+   "key": "Game Settings/P2 Extreme Firepower",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P2 Side Fighters",
+   "values": [
+    "Off",
+    "Always"
+   ],
+   "default": "Off",
+   "bits": [
+    87,
+    87
+   ],
+   "core_flags": [
+    "h9"
+   ],
+   "key": "Game Settings/P2 Side Fighters",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "1941_mister_20261031.rbf",
+  "rbf_md5": "6743e2ff98b7b2eeeab5e386c2489884",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T06:53:22",
+  "confstr_sha1": "00db0591e7d57b9df366a468e7339bbf87da6100"
+ },
+ "dips": true
+}

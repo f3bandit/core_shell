@@ -22,7 +22,7 @@ FILE = os.path.join(HOME, 'quirks', 'quirks.json')
 
 BUILTIN = {
     'core_folders': ['_Console', '_Computer', '_Other', '_Utility', '_RA_Cores/Cores', '_Console (Dual SDRAM)',
-                     '_Physical Disc Cores'],
+                     '_Physical Disc Cores', '_Arcade/cores'],
     'core_skip': r'^(menu|memtest|ss1_|chip-id|linker)',
     'card_no_picker': ['PSX'],
 }

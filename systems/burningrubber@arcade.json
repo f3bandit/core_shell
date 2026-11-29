@@ -1,0 +1,180 @@
+{
+ "coreshell_profile": 1,
+ "system": "burningrubber",
+ "variant": "arcade",
+ "name": "BurningRubber",
+ "rbf": "_Arcade/cores/BurningRubber",
+ "setname": null,
+ "core_name": "A.BRUBBR",
+ "config_file": "A.BRUBBR.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/A.BRUBBR",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    19,
+    20
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Orientation",
+   "values": [
+    "Vert",
+    "Horz"
+   ],
+   "default": "Vert",
+   "bits": [
+    2,
+    2
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Orientation",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Flip",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    1,
+    1
+   ],
+   "core_flags": [],
+   "key": "Flip",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    3,
+    5
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Autosave Hiscores",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    23,
+    23
+   ],
+   "core_flags": [
+    "h1"
+   ],
+   "key": "Autosave Hiscores",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause options",
+   "name": "Pause when OSD is open",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    21,
+    21
+   ],
+   "core_flags": [],
+   "key": "Pause options/Pause when OSD is open",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause options",
+   "name": "Dim video after 10s",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    22,
+    22
+   ],
+   "core_flags": [],
+   "key": "Pause options/Dim video after 10s",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "BurningRubber_20260713.rbf",
+  "rbf_md5": "fa5b4cc789bfbbb63eb468a2492b4361",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:25:31",
+  "confstr_sha1": "db3177eae3b005612ecb6e277bfd330235d777da"
+ },
+ "buttons": {
+  "names": [
+   "Fire",
+   "Start 1P",
+   "Start 2P",
+   "Coin",
+   "Pause"
+  ],
+  "pad": [
+   "A",
+   "Start",
+   "Select",
+   "R"
+  ],
+  "pos": []
+ },
+ "dips": true
+}

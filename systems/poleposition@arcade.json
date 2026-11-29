@@ -1,0 +1,428 @@
+{
+ "coreshell_profile": 1,
+ "system": "poleposition",
+ "variant": "arcade",
+ "name": "PolePosition",
+ "rbf": "_Arcade/cores/PolePosition",
+ "setname": null,
+ "core_name": "Pole Position",
+ "config_file": "Pole Position.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/Pole Position",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "Video Settings",
+   "name": "CRT H-sync adjust",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "-32",
+    "-31",
+    "-30",
+    "-29",
+    "-28",
+    "-27",
+    "-26",
+    "-25",
+    "-24",
+    "-23",
+    "-22",
+    "-21",
+    "-20",
+    "-19",
+    "-18",
+    "-17",
+    "-16",
+    "-15",
+    "-14",
+    "-13",
+    "-12",
+    "-11",
+    "-10",
+    "-9",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    22,
+    27
+   ],
+   "core_flags": [],
+   "key": "Video Settings/CRT H-sync adjust",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "CRT V-sync adjust",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    28,
+    31
+   ],
+   "core_flags": [],
+   "key": "Video Settings/CRT V-sync adjust",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Orientation",
+   "values": [
+    "Horz",
+    "Vert"
+   ],
+   "default": "Horz",
+   "bits": [
+    1,
+    1
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Orientation",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Flip Screen",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    8,
+    8
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Flip Screen",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    3,
+    5
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    19,
+    20
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Video Settings/Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Autosave Hiscores",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    12,
+    12
+   ],
+   "core_flags": [
+    "H1"
+   ],
+   "key": "Autosave Hiscores",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause options",
+   "name": "Pause when OSD is open",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    10,
+    10
+   ],
+   "core_flags": [],
+   "key": "Pause options/Pause when OSD is open",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause options",
+   "name": "Dim video after 10s",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    11,
+    11
+   ],
+   "core_flags": [],
+   "key": "Pause options/Dim video after 10s",
+   "mgl_ok": true
+  },
+  {
+   "page": "Controls",
+   "name": "Steering",
+   "values": [
+    "D-pad",
+    "Analog stick/wheel",
+    "Paddle"
+   ],
+   "default": "D-pad",
+   "bits": [
+    17,
+    18
+   ],
+   "core_flags": [],
+   "key": "Controls/Steering",
+   "mgl_ok": true
+  },
+  {
+   "page": "Controls",
+   "name": "Steering sensitivity",
+   "values": [
+    "1.0x",
+    "0.75x",
+    "0.5x",
+    "0.25x",
+    "0.125x",
+    "1.25x",
+    "1.5x",
+    "2.0x"
+   ],
+   "default": "1.0x",
+   "bits": [
+    14,
+    16
+   ],
+   "core_flags": [],
+   "key": "Controls/Steering sensitivity",
+   "mgl_ok": true
+  },
+  {
+   "page": "Controls",
+   "name": "Steering direction",
+   "values": [
+    "Normal",
+    "Reversed"
+   ],
+   "default": "Normal",
+   "bits": [
+    13,
+    13
+   ],
+   "core_flags": [],
+   "key": "Controls/Steering direction",
+   "mgl_ok": true
+  },
+  {
+   "page": "Controls",
+   "name": "Pedals",
+   "values": [
+    "Digital buttons",
+    "Analog"
+   ],
+   "default": "Digital buttons",
+   "bits": [
+    9,
+    9
+   ],
+   "core_flags": [],
+   "key": "Controls/Pedals",
+   "mgl_ok": true
+  },
+  {
+   "page": "Controls",
+   "name": "Pedal axis",
+   "values": [
+    "Left stick Y",
+    "Right stick Y"
+   ],
+   "default": "Left stick Y",
+   "bits": [
+    21,
+    21
+   ],
+   "core_flags": [],
+   "key": "Controls/Pedal axis",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Watchdog",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    2,
+    2
+   ],
+   "core_flags": [],
+   "key": "Watchdog",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Service Mode",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    6,
+    6
+   ],
+   "core_flags": [],
+   "key": "Service Mode",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Palette Swatch",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    7,
+    7
+   ],
+   "core_flags": [],
+   "key": "Palette Swatch",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "PolePosition_20261111.rbf",
+  "rbf_md5": "32b208baee2eba6ddc006d6673242d3f",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:33:49",
+  "confstr_sha1": "f74379244de03d0a20f05d0fdf9c9b0a9ad8e37a"
+ },
+ "buttons": {
+  "names": [
+   "Accelerate",
+   "Brake",
+   "Gear",
+   "Service Mode",
+   "Coin",
+   "Start 1P",
+   "Start 2P",
+   "Pause"
+  ],
+  "pad": [
+   "A",
+   "B",
+   "X",
+   "Y",
+   "Select",
+   "Start",
+   "R",
+   "L"
+  ],
+  "pos": []
+ },
+ "dips": true
+}

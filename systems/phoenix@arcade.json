@@ -1,0 +1,234 @@
+{
+ "coreshell_profile": 1,
+ "system": "phoenix",
+ "variant": "arcade",
+ "name": "Phoenix",
+ "rbf": "_Arcade/cores/Phoenix",
+ "setname": null,
+ "core_name": "A.PHNX",
+ "config_file": "A.PHNX.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/A.PHNX",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    19,
+    20
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Orientation",
+   "values": [
+    "Vert",
+    "Horz"
+   ],
+   "default": "Vert",
+   "bits": [
+    2,
+    2
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Orientation",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    3,
+    5
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Flip Screen",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    15,
+    15
+   ],
+   "core_flags": [],
+   "key": "Flip Screen",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Lives",
+   "values": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "default": "3",
+   "bits": [
+    8,
+    9
+   ],
+   "core_flags": [],
+   "key": "Lives",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Bonus Life",
+   "values": [
+    "3k/30k",
+    "4k/40k",
+    "5k/50k",
+    "6k/60k"
+   ],
+   "default": "3k/30k",
+   "bits": [
+    13,
+    14
+   ],
+   "core_flags": [],
+   "key": "Bonus Life",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Cabinet",
+   "values": [
+    "Upright",
+    "Cocktail"
+   ],
+   "default": "Upright",
+   "bits": [
+    12,
+    12
+   ],
+   "core_flags": [],
+   "key": "Cabinet",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Autosave Hiscores",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    27,
+    27
+   ],
+   "core_flags": [
+    "H1"
+   ],
+   "key": "Autosave Hiscores",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause options",
+   "name": "Pause when OSD is open",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    25,
+    25
+   ],
+   "core_flags": [],
+   "key": "Pause options/Pause when OSD is open",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause options",
+   "name": "Dim video after 10s",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    26,
+    26
+   ],
+   "core_flags": [],
+   "key": "Pause options/Dim video after 10s",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "Phoenix_20240601.rbf",
+  "rbf_md5": "5a727df8eb17169e1cd0e035d482af57",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:33:36",
+  "confstr_sha1": "284fe2831441ee1241fd0fd4114a12a0849ba7f7"
+ },
+ "buttons": {
+  "names": [
+   "Fire",
+   "Barrier",
+   "Start 1P",
+   "Start 2P",
+   "Coin",
+   "Pause"
+  ],
+  "pad": [
+   "A",
+   "B",
+   "Start",
+   "Select",
+   "R",
+   "C"
+  ],
+  "pos": []
+ }
+}

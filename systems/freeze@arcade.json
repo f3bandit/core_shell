@@ -1,0 +1,116 @@
+{
+ "coreshell_profile": 1,
+ "system": "freeze",
+ "variant": "arcade",
+ "name": "freeze",
+ "rbf": "_Arcade/cores/freeze",
+ "setname": null,
+ "core_name": "Freeze",
+ "config_file": "Freeze.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/Freeze",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "toggle",
+   "page": 0,
+   "flags": []
+  },
+  {
+   "name": "Reset and close OSD",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    121,
+    122
+   ],
+   "core_flags": [],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    15,
+    17
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Orientation",
+   "values": [
+    "Vert",
+    "Horz"
+   ],
+   "default": "Vert",
+   "bits": [
+    5,
+    5
+   ],
+   "core_flags": [],
+   "key": "Orientation",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "freeze_20240526.rbf",
+  "rbf_md5": "a676fd222b1eead2e5e1c86924cfa4da",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:43:57",
+  "confstr_sha1": "cffe6d1a97636c5692b21dab168ba705caa8a802"
+ },
+ "buttons": {
+  "names": [
+   "A",
+   "B",
+   "Start",
+   "Select",
+   "R",
+   "L"
+  ],
+  "pad": [],
+  "pos": []
+ },
+ "dips": true
+}

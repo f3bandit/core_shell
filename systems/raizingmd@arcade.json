@@ -1,0 +1,429 @@
+{
+ "coreshell_profile": 1,
+ "system": "raizingmd",
+ "variant": "arcade",
+ "name": "RaizingMD",
+ "rbf": "_Arcade/cores/RaizingMD",
+ "setname": null,
+ "core_name": "RaizingMD",
+ "config_file": "RaizingMD_v1.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/RaizingMD",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Save State",
+   "bits": [
+    67,
+    67
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  },
+  {
+   "name": "Restore State",
+   "bits": [
+    68,
+    68
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  },
+  {
+   "name": "Save NVRAM",
+   "bits": [
+    70,
+    70
+   ],
+   "kind": "toggle",
+   "page": 0,
+   "flags": []
+  },
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "Video Settings",
+   "name": "Aspect Ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    16,
+    17
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Aspect Ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Rotate Screen",
+   "values": [
+    "Yes",
+    "No (Original)",
+    "No (Flip)"
+   ],
+   "default": "Yes",
+   "bits": [
+    39,
+    40
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Rotate Screen",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Scandoubler",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    3,
+    3
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Scandoubler",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "CRT Scanlines",
+   "values": [
+    "None",
+    "25%",
+    "50%",
+    "75%"
+   ],
+   "default": "None",
+   "bits": [
+    4,
+    5
+   ],
+   "core_flags": [],
+   "key": "Video Settings/CRT Scanlines",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "CRT H-Scale",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    48,
+    48
+   ],
+   "core_flags": [],
+   "key": "Video Settings/CRT H-Scale",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "CRT Width",
+   "values": [
+    "0",
+    "+1",
+    "+2",
+    "+3",
+    "+4",
+    "+5",
+    "+6",
+    "+7",
+    "+8",
+    "+9",
+    "+10",
+    "+11",
+    "+12",
+    "+13",
+    "+14",
+    "-14",
+    "-13",
+    "-12",
+    "-11",
+    "-10",
+    "-9",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    72,
+    76
+   ],
+   "core_flags": [],
+   "key": "Video Settings/CRT Width",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "CRT H Offset",
+   "values": [
+    "0",
+    "+1",
+    "+2",
+    "+3",
+    "+4",
+    "+5",
+    "+6",
+    "+7",
+    "+8",
+    "+9",
+    "+10",
+    "+11",
+    "+12",
+    "+13",
+    "+14",
+    "-14",
+    "-13",
+    "-12",
+    "-11",
+    "-10",
+    "-9",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    77,
+    81
+   ],
+   "core_flags": [],
+   "key": "Video Settings/CRT H Offset",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "CRT V Offset",
+   "values": [
+    "0",
+    "+1",
+    "+2",
+    "+3",
+    "+4",
+    "+5",
+    "+6",
+    "+7",
+    "+8",
+    "+9",
+    "+10",
+    "+11",
+    "+12",
+    "+13",
+    "+14",
+    "-14",
+    "-13",
+    "-12",
+    "-11",
+    "-10",
+    "-9",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    82,
+    86
+   ],
+   "core_flags": [],
+   "key": "Video Settings/CRT V Offset",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Settings",
+   "name": "FX Volume",
+   "values": [
+    "High",
+    "Very High",
+    "Very Low",
+    "Low"
+   ],
+   "default": "High",
+   "bits": [
+    6,
+    7
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Audio Settings/FX Volume",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Settings",
+   "name": "FX",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    8,
+    8
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Audio Settings/FX",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Settings",
+   "name": "FM",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    9,
+    9
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Audio Settings/FM",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Settings",
+   "name": "Volume",
+   "values": [
+    "Normal",
+    "200%",
+    "50%",
+    "75%"
+   ],
+   "default": "Normal",
+   "bits": [
+    6,
+    7
+   ],
+   "core_flags": [
+    "h0"
+   ],
+   "key": "Audio Settings/Volume",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Settings",
+   "name": "Audio",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    8,
+    8
+   ],
+   "core_flags": [
+    "h0"
+   ],
+   "key": "Audio Settings/Audio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Savestate Slot",
+   "values": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "default": "1",
+   "bits": [
+    64,
+    65
+   ],
+   "core_flags": [],
+   "key": "Savestate Slot",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Autoincrement Slot",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    66,
+    66
+   ],
+   "core_flags": [],
+   "key": "Autoincrement Slot",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Autosave NVRAM",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    69,
+    69
+   ],
+   "core_flags": [],
+   "key": "Autosave NVRAM",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "RaizingMD_20261113.rbf",
+  "rbf_md5": "0bc674345b5e9bcb87052c340143040d",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:34:49",
+  "confstr_sha1": "ea19a6a138a731a81e858a2857b4a43573f5cfd7"
+ },
+ "dips": true
+}

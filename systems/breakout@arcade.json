@@ -1,0 +1,248 @@
+{
+ "coreshell_profile": 1,
+ "system": "breakout",
+ "variant": "arcade",
+ "name": "Breakout",
+ "rbf": "_Arcade/cores/Breakout",
+ "setname": null,
+ "core_name": "A.BREAKOUT",
+ "config_file": "A.BREAKOUT.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/A.BREAKOUT",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    2,
+    3
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    4,
+    6
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Orientation",
+   "values": [
+    "Vert",
+    "Horiz"
+   ],
+   "default": "Vert",
+   "bits": [
+    7,
+    7
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Orientation",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Flip Screen",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    10,
+    10
+   ],
+   "core_flags": [],
+   "key": "Flip Screen",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "VSYNC",
+   "values": [
+    "TV Compatible",
+    "Original"
+   ],
+   "default": "TV Compatible",
+   "bits": [
+    27,
+    27
+   ],
+   "core_flags": [],
+   "key": "VSYNC",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Control P1",
+   "values": [
+    "Digital",
+    "X",
+    "Y",
+    "Paddle",
+    "Spinner"
+   ],
+   "default": "Digital",
+   "bits": [
+    15,
+    17
+   ],
+   "core_flags": [],
+   "key": "Control P1",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Control P1 Invert",
+   "values": [
+    "No",
+    "Yes"
+   ],
+   "default": "No",
+   "bits": [
+    8,
+    8
+   ],
+   "core_flags": [],
+   "key": "Control P1 Invert",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Control P2",
+   "values": [
+    "Digital",
+    "X",
+    "Y",
+    "Paddle",
+    "Spinner"
+   ],
+   "default": "Digital",
+   "bits": [
+    18,
+    20
+   ],
+   "core_flags": [],
+   "key": "Control P2",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Control P2 Invert",
+   "values": [
+    "No",
+    "Yes"
+   ],
+   "default": "No",
+   "bits": [
+    9,
+    9
+   ],
+   "core_flags": [],
+   "key": "Control P2 Invert",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Digital Paddle Speed",
+   "values": [
+    "Slow",
+    "Fast"
+   ],
+   "default": "Slow",
+   "bits": [
+    23,
+    23
+   ],
+   "core_flags": [],
+   "key": "Digital Paddle Speed",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Spinner Paddle Speed",
+   "values": [
+    "Slow",
+    "Medium",
+    "Fast"
+   ],
+   "default": "Slow",
+   "bits": [
+    25,
+    26
+   ],
+   "core_flags": [],
+   "key": "Spinner Paddle Speed",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "Breakout_20260714.rbf",
+  "rbf_md5": "cedc885b1585df6d7ad3f9edbeaccbdd",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:25:13",
+  "confstr_sha1": "32fa2c4667e04118a9f2623183c5ff0b76e66f4a"
+ },
+ "buttons": {
+  "names": [
+   "Coin",
+   "Start1P",
+   "Start2P",
+   "Serve"
+  ],
+  "pad": [
+   "R",
+   "Start",
+   "Select",
+   "A|P"
+  ],
+  "pos": []
+ },
+ "dips": true
+}

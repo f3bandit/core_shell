@@ -1,0 +1,383 @@
+{
+ "coreshell_profile": 1,
+ "system": "stv",
+ "variant": "arcade",
+ "name": "ST-V",
+ "rbf": "_Arcade/cores/ST-V",
+ "setname": null,
+ "core_name": "ST-V",
+ "config_file": "ST-V.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/ST-V",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "BIOS select",
+   "values": [
+    "Default",
+    "Alternative"
+   ],
+   "default": "Default",
+   "bits": [
+    30,
+    30
+   ],
+   "core_flags": [
+    "D1"
+   ],
+   "key": "BIOS select",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Autosave",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    26,
+    26
+   ],
+   "core_flags": [
+    "D0"
+   ],
+   "key": "Autosave",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio & Video",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    62,
+    63
+   ],
+   "core_flags": [],
+   "key": "Audio & Video/Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio & Video",
+   "name": "320x224 Aspect",
+   "values": [
+    "Original",
+    "Corrected"
+   ],
+   "default": "Original",
+   "bits": [
+    11,
+    11
+   ],
+   "core_flags": [],
+   "key": "Audio & Video/320x224 Aspect",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio & Video",
+   "name": "Deinterlacing",
+   "values": [
+    " Weave",
+    " Bob"
+   ],
+   "default": " Weave",
+   "bits": [
+    29,
+    29
+   ],
+   "core_flags": [],
+   "key": "Audio & Video/Deinterlacing",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio & Video",
+   "name": "Composite Blend",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    50,
+    50
+   ],
+   "core_flags": [],
+   "key": "Audio & Video/Composite Blend",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio & Video",
+   "name": "Horizontal Crop",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    64,
+    64
+   ],
+   "core_flags": [],
+   "key": "Audio & Video/Horizontal Crop",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio & Video",
+   "name": "Vertical Crop",
+   "values": [
+    "Disabled",
+    "216p(5x)",
+    "224p"
+   ],
+   "default": "Disabled",
+   "bits": [
+    80,
+    81
+   ],
+   "core_flags": [
+    "D8"
+   ],
+   "key": "Audio & Video/Vertical Crop",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio & Video",
+   "name": "Crop Offset",
+   "values": [
+    "0",
+    "2",
+    "4",
+    "8",
+    "10",
+    "12",
+    "-12",
+    "-10",
+    "-8",
+    "-6",
+    "-4",
+    "-2"
+   ],
+   "default": "0",
+   "bits": [
+    51,
+    54
+   ],
+   "core_flags": [
+    "D8"
+   ],
+   "key": "Audio & Video/Crop Offset",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio & Video",
+   "name": "Scale",
+   "values": [
+    "Normal",
+    "V-Integer",
+    "Narrower HV-Integer",
+    "Wider HV-Integer"
+   ],
+   "default": "Normal",
+   "bits": [
+    55,
+    56
+   ],
+   "core_flags": [],
+   "key": "Audio & Video/Scale",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio & Video",
+   "name": "CRT H/V offset",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    75,
+    75
+   ],
+   "core_flags": [],
+   "key": "Audio & Video/CRT H/V offset",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio & Video",
+   "name": "CRT H offset",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "-15",
+    "-14",
+    "-13",
+    "-12",
+    "-11",
+    "-10",
+    "-9",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    65,
+    69
+   ],
+   "core_flags": [
+    "D5"
+   ],
+   "key": "Audio & Video/CRT H offset",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio & Video",
+   "name": "CRT V offset",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "-15",
+    "-14",
+    "-13",
+    "-12",
+    "-11",
+    "-10",
+    "-9",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    70,
+    74
+   ],
+   "core_flags": [
+    "D5"
+   ],
+   "key": "Audio & Video/CRT V offset",
+   "mgl_ok": true
+  },
+  {
+   "page": "Hardware",
+   "name": "Timing",
+   "values": [
+    "Original",
+    "Fast"
+   ],
+   "default": "Original",
+   "bits": [
+    28,
+    28
+   ],
+   "core_flags": [],
+   "key": "Hardware/Timing",
+   "mgl_ok": true
+  },
+  {
+   "page": "Hardware",
+   "name": "Blurred VDP1 mesh",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    31,
+    31
+   ],
+   "core_flags": [],
+   "key": "Hardware/Blurred VDP1 mesh",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "ST-V_20251003.rbf",
+  "rbf_md5": "be9bffd1b64242fed5aaf2debe979604",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:38:49",
+  "confstr_sha1": "42bd87a84d79b36e223977d85346debffcc95293"
+ },
+ "buttons": {
+  "names": [
+   "B1",
+   "B2",
+   "B3",
+   "B4",
+   "B5",
+   "B6",
+   "Start",
+   "Coin",
+   "Service",
+   "Test"
+  ],
+  "pad": [],
+  "pos": []
+ }
+}

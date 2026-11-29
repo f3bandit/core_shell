@@ -1,0 +1,172 @@
+{
+ "coreshell_profile": 1,
+ "system": "mcr3scroll",
+ "variant": "arcade",
+ "name": "MCR3Scroll",
+ "rbf": "_Arcade/cores/MCR3Scroll",
+ "setname": null,
+ "core_name": "A.MCR3SC",
+ "config_file": "A.MCR3SC.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/A.MCR3SC",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    14,
+    15
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Orientation",
+   "values": [
+    "Vert",
+    "Horz"
+   ],
+   "default": "Vert",
+   "bits": [
+    2,
+    2
+   ],
+   "core_flags": [
+    "H3",
+    "H0"
+   ],
+   "key": "Orientation",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    3,
+    5
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Deinterlacer Hi-Res",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    13,
+    13
+   ],
+   "core_flags": [
+    "D4"
+   ],
+   "key": "Deinterlacer Hi-Res",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Accelerator",
+   "values": [
+    "Digital",
+    "Analog"
+   ],
+   "default": "Digital",
+   "bits": [
+    10,
+    10
+   ],
+   "core_flags": [
+    "H2"
+   ],
+   "key": "Accelerator",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Steering",
+   "values": [
+    "Digital",
+    "Analog X",
+    "Paddle"
+   ],
+   "default": "Digital",
+   "bits": [
+    11,
+    12
+   ],
+   "core_flags": [
+    "H2"
+   ],
+   "key": "Steering",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Show Lamps",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    9,
+    9
+   ],
+   "core_flags": [
+    "h1"
+   ],
+   "key": "Show Lamps",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "MCR3Scroll_20240525.rbf",
+  "rbf_md5": "6ea33b0bf55e8aff51630e4e356365c5",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:31:58",
+  "confstr_sha1": "0fe6a0fbaa4e574bc0d9a0e43dce1ee8ef5a562e"
+ },
+ "dips": true
+}

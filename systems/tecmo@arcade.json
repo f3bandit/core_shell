@@ -1,0 +1,145 @@
+{
+ "coreshell_profile": 1,
+ "system": "tecmo",
+ "variant": "arcade",
+ "name": "Tecmo",
+ "rbf": "_Arcade/cores/Tecmo",
+ "setname": null,
+ "core_name": "A.Tecmo",
+ "config_file": "A.Tecmo_v1.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/A.Tecmo",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect Ratio",
+   "values": [
+    "Original",
+    "Wide"
+   ],
+   "default": "Original",
+   "bits": [
+    1,
+    1
+   ],
+   "core_flags": [],
+   "key": "Aspect Ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Orientation",
+   "values": [
+    "Horz",
+    "Vert"
+   ],
+   "default": "Horz",
+   "bits": [
+    2,
+    2
+   ],
+   "core_flags": [],
+   "key": "Orientation",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Flip Screen",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    3,
+    3
+   ],
+   "core_flags": [],
+   "key": "Flip Screen",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    4,
+    6
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Debug",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    7,
+    7
+   ],
+   "core_flags": [],
+   "key": "Debug",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "Tecmo_20260307.rbf",
+  "rbf_md5": "5201999fd0a055bb56633322c955cfb7",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:42:07",
+  "confstr_sha1": "d20f5f779ebd8faf3d02526dee91743847e1e2a0"
+ },
+ "buttons": {
+  "names": [
+   "B0",
+   "B1",
+   "B2",
+   "1P Start",
+   "2P Start",
+   "Coin",
+   "Pause"
+  ],
+  "pad": [
+   "A",
+   "B",
+   "X",
+   "R",
+   "Select",
+   "L",
+   "Start"
+  ],
+  "pos": []
+ },
+ "dips": true
+}

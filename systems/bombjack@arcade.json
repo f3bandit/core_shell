@@ -1,0 +1,380 @@
+{
+ "coreshell_profile": 1,
+ "system": "bombjack",
+ "variant": "arcade",
+ "name": "BombJack",
+ "rbf": "_Arcade/cores/BombJack",
+ "setname": null,
+ "core_name": "A.BMBJCK",
+ "config_file": "A.BMBJCK.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/A.BMBJCK",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    21,
+    22
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Orientation",
+   "values": [
+    "Vert",
+    "Horz"
+   ],
+   "default": "Vert",
+   "bits": [
+    2,
+    2
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Orientation",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    3,
+    5
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Flip Screen",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    23,
+    23
+   ],
+   "core_flags": [],
+   "key": "Flip Screen",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Game Speed",
+   "values": [
+    "Native",
+    "60Hz"
+   ],
+   "default": "Native",
+   "bits": [
+    6,
+    6
+   ],
+   "core_flags": [],
+   "key": "Game Speed",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "CRT H adjust",
+   "values": [
+    "0",
+    "+1",
+    "+2",
+    "+3",
+    "+4",
+    "+5",
+    "+6",
+    "+7",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    28,
+    31
+   ],
+   "core_flags": [],
+   "key": "CRT H adjust",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "CRT V adjust",
+   "values": [
+    "0",
+    "+1",
+    "+2",
+    "+3",
+    "+4",
+    "+5",
+    "+6",
+    "+7",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    32,
+    35
+   ],
+   "core_flags": [],
+   "key": "CRT V adjust",
+   "mgl_ok": true
+  },
+  {
+   "page": "DIP Switches",
+   "name": "Demo Sounds",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    7,
+    7
+   ],
+   "core_flags": [],
+   "key": "DIP Switches/Demo Sounds",
+   "mgl_ok": true
+  },
+  {
+   "page": "DIP Switches",
+   "name": "Lives",
+   "values": [
+    "3",
+    "4",
+    "5",
+    "2"
+   ],
+   "default": "3",
+   "bits": [
+    8,
+    9
+   ],
+   "core_flags": [],
+   "key": "DIP Switches/Lives",
+   "mgl_ok": true
+  },
+  {
+   "page": "DIP Switches",
+   "name": "Bonus",
+   "values": [
+    "500k",
+    "750k"
+   ],
+   "default": "500k",
+   "bits": [
+    10,
+    11
+   ],
+   "core_flags": [],
+   "key": "DIP Switches/Bonus",
+   "mgl_ok": true
+  },
+  {
+   "page": "DIP Switches",
+   "name": "Cabinet",
+   "values": [
+    "Upright",
+    "Cocktail"
+   ],
+   "default": "Upright",
+   "bits": [
+    12,
+    12
+   ],
+   "core_flags": [],
+   "key": "DIP Switches/Cabinet",
+   "mgl_ok": true
+  },
+  {
+   "page": "DIP Switches",
+   "name": "Enemy num & speed",
+   "values": [
+    "Easy",
+    "Medium",
+    "Hard",
+    "Insane"
+   ],
+   "default": "Easy",
+   "bits": [
+    13,
+    14
+   ],
+   "core_flags": [],
+   "key": "DIP Switches/Enemy num & speed",
+   "mgl_ok": true
+  },
+  {
+   "page": "DIP Switches",
+   "name": "Bird Speed",
+   "values": [
+    "Easy",
+    "Medium",
+    "Hard",
+    "Insane"
+   ],
+   "default": "Easy",
+   "bits": [
+    18,
+    19
+   ],
+   "core_flags": [],
+   "key": "DIP Switches/Bird Speed",
+   "mgl_ok": true
+  },
+  {
+   "page": "DIP Switches",
+   "name": "Bonus Life",
+   "values": [
+    "None",
+    "Every 100k",
+    "Every 30k",
+    "50k only",
+    "100k only",
+    "50k and 100k",
+    "100k and 300k",
+    "50k and 100k and 300k"
+   ],
+   "default": "None",
+   "bits": [
+    15,
+    17
+   ],
+   "core_flags": [],
+   "key": "DIP Switches/Bonus Life",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Autosave Hiscores",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    27,
+    27
+   ],
+   "core_flags": [
+    "H1"
+   ],
+   "key": "Autosave Hiscores",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause options",
+   "name": "Pause when OSD is open",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    25,
+    25
+   ],
+   "core_flags": [],
+   "key": "Pause options/Pause when OSD is open",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause options",
+   "name": "Dim video after 10s",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    26,
+    26
+   ],
+   "core_flags": [],
+   "key": "Pause options/Dim video after 10s",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "BombJack_20240804.rbf",
+  "rbf_md5": "90464a25f9fb7239257b4d39eeae2fa2",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:24:40",
+  "confstr_sha1": "d624d550d74d9dcdebdabcb429b3dbb081bc420e"
+ },
+ "buttons": {
+  "names": [
+   "Jump",
+   "Start 1P",
+   "Start 2P",
+   "Coin",
+   "Pause"
+  ],
+  "pad": [
+   "A",
+   "Start",
+   "Select",
+   "R",
+   "L"
+  ],
+  "pos": []
+ }
+}

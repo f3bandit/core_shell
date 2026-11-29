@@ -1,0 +1,127 @@
+{
+ "coreshell_profile": 1,
+ "system": "dominos",
+ "variant": "arcade",
+ "name": "Dominos",
+ "rbf": "_Arcade/cores/Dominos",
+ "setname": null,
+ "core_name": "A.DOMINOS",
+ "config_file": "A.DOMINOS.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/A.DOMINOS",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    14,
+    15
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    3,
+    5
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Points to Win",
+   "values": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "default": "3",
+   "bits": [
+    10,
+    11
+   ],
+   "core_flags": [],
+   "key": "Points to Win",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Test",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    13,
+    13
+   ],
+   "core_flags": [],
+   "key": "Test",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "Dominos_20240526.rbf",
+  "rbf_md5": "b6a6eac8a8b46caca8800c2729a47fc7",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:27:48",
+  "confstr_sha1": "1859406fb5061dd99c01c5ac9310794d81202c73"
+ },
+ "buttons": {
+  "names": [
+   "Start",
+   "Start 1P",
+   "Start 2P",
+   "Coin"
+  ],
+  "pad": [
+   "Start",
+   "Select",
+   "R"
+  ],
+  "pos": []
+ }
+}

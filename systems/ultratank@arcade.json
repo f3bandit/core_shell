@@ -1,0 +1,265 @@
+{
+ "coreshell_profile": 1,
+ "system": "ultratank",
+ "variant": "arcade",
+ "name": "Ultratank",
+ "rbf": "_Arcade/cores/Ultratank",
+ "setname": null,
+ "core_name": "A.ULTRATNK",
+ "config_file": "A.ULTRATNK.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/A.ULTRATNK",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    1,
+    2
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    3,
+    5
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Analog Video H-Pos",
+   "values": [
+    "0",
+    "-1",
+    "-2",
+    "-3",
+    "-4",
+    "-5",
+    "-6",
+    "-7",
+    "8",
+    "7",
+    "6",
+    "5",
+    "4",
+    "3",
+    "2",
+    "1"
+   ],
+   "default": "0",
+   "bits": [
+    17,
+    20
+   ],
+   "core_flags": [],
+   "key": "Analog Video H-Pos",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Analog Video V-Pos",
+   "values": [
+    "0",
+    "-1",
+    "-2",
+    "-3",
+    "-4",
+    "-5",
+    "-6",
+    "-7",
+    "8",
+    "7",
+    "6",
+    "5",
+    "4",
+    "3",
+    "2",
+    "1"
+   ],
+   "default": "0",
+   "bits": [
+    21,
+    24
+   ],
+   "core_flags": [],
+   "key": "Analog Video V-Pos",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Extended Play",
+   "values": [
+    "none",
+    "25pts",
+    "50pts",
+    "75pts"
+   ],
+   "default": "none",
+   "bits": [
+    8,
+    9
+   ],
+   "core_flags": [],
+   "key": "Extended Play",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Game time",
+   "values": [
+    "150 Sec",
+    "120 Sec",
+    "90 Sec",
+    "60 Sec"
+   ],
+   "default": "150 Sec",
+   "bits": [
+    10,
+    11
+   ],
+   "core_flags": [],
+   "key": "Game time",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Color",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    12,
+    12
+   ],
+   "core_flags": [],
+   "key": "Color",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Test",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    13,
+    13
+   ],
+   "core_flags": [],
+   "key": "Test",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Invisible tanks",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    14,
+    14
+   ],
+   "core_flags": [],
+   "key": "Invisible tanks",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Rebounding shells",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    15,
+    15
+   ],
+   "core_flags": [],
+   "key": "Rebounding shells",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Barriers",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    16,
+    16
+   ],
+   "core_flags": [],
+   "key": "Barriers",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "Ultratank_20240525.rbf",
+  "rbf_md5": "f85c98c6375355a01328bd68ced0f806",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:43:03",
+  "confstr_sha1": "b99ca38c26789aeae62ae43fe0a94dfec6869059"
+ },
+ "buttons": {
+  "names": [
+   "Fire",
+   "Start 1P",
+   "Start 2P",
+   "Coin"
+  ],
+  "pad": [],
+  "pos": []
+ }
+}

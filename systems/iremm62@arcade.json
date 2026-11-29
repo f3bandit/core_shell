@@ -1,0 +1,244 @@
+{
+ "coreshell_profile": 1,
+ "system": "iremm62",
+ "variant": "arcade",
+ "name": "IremM62",
+ "rbf": "_Arcade/cores/IremM62",
+ "setname": null,
+ "core_name": "A.IREMM62",
+ "config_file": "A.IREMM62.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/A.IREMM62",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "CRT H adjust",
+   "values": [
+    "0",
+    "+1",
+    "+2",
+    "+3",
+    "+4",
+    "+5",
+    "+6",
+    "+7",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    16,
+    19
+   ],
+   "core_flags": [],
+   "key": "CRT H adjust",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "CRT V adjust",
+   "values": [
+    "0",
+    "+1",
+    "+2",
+    "+3",
+    "+4",
+    "+5",
+    "+6",
+    "+7",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    20,
+    23
+   ],
+   "core_flags": [],
+   "key": "CRT V adjust",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    14,
+    15
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Video timing",
+   "values": [
+    "Original",
+    "PAL"
+   ],
+   "default": "Original",
+   "bits": [
+    6,
+    6
+   ],
+   "core_flags": [],
+   "key": "Video timing",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Orientation",
+   "values": [
+    "Vert",
+    "Horz"
+   ],
+   "default": "Vert",
+   "bits": [
+    2,
+    2
+   ],
+   "core_flags": [
+    "H1",
+    "H0"
+   ],
+   "key": "Orientation",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    3,
+    5
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Autosave Hiscores",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    27,
+    27
+   ],
+   "core_flags": [
+    "H2"
+   ],
+   "key": "Autosave Hiscores",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause options",
+   "name": "Pause when OSD is open",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    25,
+    25
+   ],
+   "core_flags": [],
+   "key": "Pause options/Pause when OSD is open",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause options",
+   "name": "Dim video after 10s",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    26,
+    26
+   ],
+   "core_flags": [],
+   "key": "Pause options/Dim video after 10s",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "IremM62_20240527.rbf",
+  "rbf_md5": "0d8796d72a179af63a7ce57f5d8d1d5f",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:30:22",
+  "confstr_sha1": "4341b69d805948cb00a7976d6afd0f2cded49f0f"
+ },
+ "buttons": {
+  "names": [
+   "Dig Left",
+   "Dig Right",
+   "Start 1P",
+   "Start 2P",
+   "Coin",
+   "Pause"
+  ],
+  "pad": [
+   "A",
+   "B",
+   "Start",
+   "Select",
+   "R",
+   "L"
+  ],
+  "pos": []
+ },
+ "dips": true
+}

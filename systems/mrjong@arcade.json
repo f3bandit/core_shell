@@ -1,0 +1,115 @@
+{
+ "coreshell_profile": 1,
+ "system": "mrjong",
+ "variant": "arcade",
+ "name": "MrJong",
+ "rbf": "_Arcade/cores/MrJong",
+ "setname": null,
+ "core_name": "MrJong",
+ "config_file": "MrJong.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/MrJong",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "toggle",
+   "page": 0,
+   "flags": []
+  },
+  {
+   "name": "Reset and close OSD",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    121,
+    122
+   ],
+   "core_flags": [],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    15,
+    17
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Orientation",
+   "values": [
+    "Horiz",
+    "Vert"
+   ],
+   "default": "Horiz",
+   "bits": [
+    5,
+    5
+   ],
+   "core_flags": [],
+   "key": "Orientation",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "MrJong_20240530.rbf",
+  "rbf_md5": "d914c3a00954b6674b85b3d1ab22c2cb",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:32:31",
+  "confstr_sha1": "a2dd65bd613bf229782c84f97d0c83195bba7992"
+ },
+ "buttons": {
+  "names": [
+   "A",
+   "Start",
+   "Select",
+   "R",
+   "L"
+  ],
+  "pad": [],
+  "pos": []
+ },
+ "dips": true
+}

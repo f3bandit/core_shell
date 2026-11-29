@@ -1,0 +1,330 @@
+{
+ "coreshell_profile": 1,
+ "system": "pinballaction",
+ "variant": "arcade",
+ "name": "PinballAction",
+ "rbf": "_Arcade/cores/PinballAction",
+ "setname": null,
+ "core_name": "PinballAction",
+ "config_file": "PinballAction.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/PinballAction",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Flip",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    2,
+    2
+   ],
+   "core_flags": [],
+   "key": "Flip",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Rotate",
+   "values": [
+    "None",
+    "CW 90",
+    "180",
+    "CCW 90"
+   ],
+   "default": "None",
+   "bits": [
+    15,
+    16
+   ],
+   "core_flags": [],
+   "key": "Rotate",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Flippers",
+   "values": [
+    "Normal",
+    "Split Controllers"
+   ],
+   "default": "Normal",
+   "bits": [
+    30,
+    30
+   ],
+   "core_flags": [],
+   "key": "Flippers",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Analog HPos",
+   "values": [
+    "0",
+    "+1",
+    "+2",
+    "+3",
+    "+4",
+    "+5",
+    "+6",
+    "+7",
+    "+8",
+    "+9",
+    "+10",
+    "+11",
+    "+12",
+    "+13",
+    "+14",
+    "+15",
+    "-16",
+    "-15",
+    "-14",
+    "-13",
+    "-12",
+    "-11",
+    "-10",
+    "-9",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    4,
+    8
+   ],
+   "core_flags": [],
+   "key": "Analog HPos",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Analog VPos",
+   "values": [
+    "0",
+    "+1",
+    "+2",
+    "+3",
+    "+4",
+    "+5",
+    "+6",
+    "+7",
+    "+8",
+    "+9",
+    "+10",
+    "+11",
+    "+12",
+    "+13",
+    "+14",
+    "+15",
+    "-16",
+    "-15",
+    "-14",
+    "-13",
+    "-12",
+    "-11",
+    "-10",
+    "-9",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    9,
+    13
+   ],
+   "core_flags": [],
+   "key": "Analog VPos",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Lives",
+   "values": [
+    "3",
+    "4",
+    "5",
+    "2"
+   ],
+   "default": "3",
+   "bits": [
+    19,
+    20
+   ],
+   "core_flags": [],
+   "key": "Lives",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Cabinet",
+   "values": [
+    "Upright",
+    "Cocktail"
+   ],
+   "default": "Upright",
+   "bits": [
+    21,
+    21
+   ],
+   "core_flags": [],
+   "key": "Cabinet",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Demo Sounds",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    14,
+    14
+   ],
+   "core_flags": [],
+   "key": "Demo Sounds",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Bonus Life",
+   "values": [
+    "70k 200k",
+    "70k 200k 1000k",
+    "100k",
+    "100k 300k",
+    "100k 300k 1000k",
+    "200k",
+    "200k 1000k",
+    "None"
+   ],
+   "default": "70k 200k",
+   "bits": [
+    22,
+    24
+   ],
+   "core_flags": [],
+   "key": "Bonus Life",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Extra",
+   "values": [
+    "Easy",
+    "Hard"
+   ],
+   "default": "Easy",
+   "bits": [
+    25,
+    25
+   ],
+   "core_flags": [],
+   "key": "Extra",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Difficulty Flippers",
+   "values": [
+    "Easy",
+    "Medium",
+    "Hard",
+    "Hardest"
+   ],
+   "default": "Easy",
+   "bits": [
+    26,
+    27
+   ],
+   "core_flags": [],
+   "key": "Difficulty Flippers",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Difficulty Outlanes",
+   "values": [
+    "Easy",
+    "Medium",
+    "Hard",
+    "Hardest"
+   ],
+   "default": "Easy",
+   "bits": [
+    28,
+    29
+   ],
+   "core_flags": [],
+   "key": "Difficulty Outlanes",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "PinballAction_20260819.rbf",
+  "rbf_md5": "00f66e248f3ce8ada8508c1c2be42ebc",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:33:41",
+  "confstr_sha1": "07a96db55c6f406f910e88abe4aafcb7213fe5f1"
+ },
+ "buttons": {
+  "names": [
+   "Flipper L",
+   "Flipper R",
+   "Nudge",
+   "Launch",
+   "Start 1P",
+   "Start 2P",
+   "Coin",
+   "Pause"
+  ],
+  "pad": [
+   "A",
+   "B",
+   "X",
+   "Y",
+   "Start",
+   "Select",
+   "R",
+   "L"
+  ],
+  "pos": []
+ },
+ "dips": true
+}

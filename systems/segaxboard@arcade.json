@@ -1,0 +1,391 @@
+{
+ "coreshell_profile": 1,
+ "system": "segaxboard",
+ "variant": "arcade",
+ "name": "SegaXBoard",
+ "rbf": "_Arcade/cores/SegaXBoard",
+ "setname": null,
+ "core_name": "SXB",
+ "config_file": "SXB.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/SXB",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    1,
+    2
+   ],
+   "core_flags": [],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    3,
+    5
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Enhanced sprites (640x448)",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    22,
+    22
+   ],
+   "core_flags": [],
+   "key": "Enhanced sprites (640x448)",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Service Mode",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    7,
+    7
+   ],
+   "core_flags": [],
+   "key": "Service Mode",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Stick",
+   "values": [
+    "D-Pad",
+    "Analog",
+    "Analog+D-Pad"
+   ],
+   "default": "D-Pad",
+   "bits": [
+    8,
+    9
+   ],
+   "core_flags": [
+    "H2"
+   ],
+   "key": "Stick",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "D-pad stick",
+   "values": [
+    "Snap",
+    "Ramp"
+   ],
+   "default": "Snap",
+   "bits": [
+    28,
+    28
+   ],
+   "core_flags": [
+    "H3"
+   ],
+   "key": "D-pad stick",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Stick re-centering",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    29,
+    29
+   ],
+   "core_flags": [
+    "H3"
+   ],
+   "key": "Stick re-centering",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Analog response",
+   "values": [
+    "Linear",
+    "Soft",
+    "Softer"
+   ],
+   "default": "Linear",
+   "bits": [
+    23,
+    24
+   ],
+   "core_flags": [
+    "H2"
+   ],
+   "key": "Analog response",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Analog range",
+   "values": [
+    "100%",
+    "75%",
+    "50%"
+   ],
+   "default": "100%",
+   "bits": [
+    25,
+    26
+   ],
+   "core_flags": [
+    "H2"
+   ],
+   "key": "Analog range",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Analog zero calibration",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    27,
+    27
+   ],
+   "core_flags": [
+    "H3"
+   ],
+   "key": "Analog zero calibration",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Pause when OSD open",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    10,
+    10
+   ],
+   "core_flags": [],
+   "key": "Pause when OSD open",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Dim video after 10s",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    30,
+    30
+   ],
+   "core_flags": [],
+   "key": "Dim video after 10s",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Autosave hiscores",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    31,
+    31
+   ],
+   "core_flags": [
+    "H4"
+   ],
+   "key": "Autosave hiscores",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Rear speakers",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    11,
+    11
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Rear speakers",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Gun control",
+   "values": [
+    "Lightgun",
+    "Gamepad"
+   ],
+   "default": "Lightgun",
+   "bits": [
+    12,
+    12
+   ],
+   "core_flags": [
+    "H1"
+   ],
+   "key": "Gun control",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "P1 cursor speed",
+   "values": [
+    "50",
+    "60",
+    "70",
+    "80",
+    "90",
+    "100",
+    "10",
+    "20",
+    "30",
+    "40"
+   ],
+   "default": "50",
+   "bits": [
+    13,
+    16
+   ],
+   "core_flags": [
+    "H1"
+   ],
+   "key": "P1 cursor speed",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "P2 cursor speed",
+   "values": [
+    "50",
+    "60",
+    "70",
+    "80",
+    "90",
+    "100",
+    "10",
+    "20",
+    "30",
+    "40"
+   ],
+   "default": "50",
+   "bits": [
+    17,
+    20
+   ],
+   "core_flags": [
+    "H1"
+   ],
+   "key": "P2 cursor speed",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Crosshair (gamepad)",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    21,
+    21
+   ],
+   "core_flags": [
+    "H1"
+   ],
+   "key": "Crosshair (gamepad)",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "SegaXBoard_20261004.rbf",
+  "rbf_md5": "26796313c0314113f5bb78ffb1fbd92c",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:39:22",
+  "confstr_sha1": "29e485f0e70172d762db9ca88698502cb8d93770"
+ },
+ "buttons": {
+  "names": [
+   "Button 1",
+   "Button 2",
+   "Start",
+   "Coin",
+   "Pause",
+   "Test",
+   "Service",
+   "Gas",
+   "Brake"
+  ],
+  "pad": [],
+  "pos": []
+ },
+ "dips": true
+}

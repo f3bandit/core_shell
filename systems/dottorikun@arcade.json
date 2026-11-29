@@ -1,0 +1,87 @@
+{
+ "coreshell_profile": 1,
+ "system": "dottorikun",
+ "variant": "arcade",
+ "name": "DottoriKun",
+ "rbf": "_Arcade/cores/DottoriKun",
+ "setname": null,
+ "core_name": "A.DOTRIKUN",
+ "config_file": "A.DOTRIKUN.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/A.DOTRIKUN",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    8,
+    9
+   ],
+   "core_flags": [],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    3,
+    5
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "DottoriKun_20250105.rbf",
+  "rbf_md5": "4b9b8dbd55cfd02fb67902af6ae15557",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:28:07",
+  "confstr_sha1": "fd5ed9d90d16970063f59ca342db9d216386011b"
+ },
+ "buttons": {
+  "names": [
+   "A",
+   "B",
+   "Start",
+   "Select"
+  ],
+  "pad": [],
+  "pos": []
+ }
+}

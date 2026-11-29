@@ -1,0 +1,164 @@
+{
+ "coreshell_profile": 1,
+ "system": "crazykong",
+ "variant": "arcade",
+ "name": "CrazyKong",
+ "rbf": "_Arcade/cores/CrazyKong",
+ "setname": null,
+ "core_name": "A.CKONG",
+ "config_file": "A.CKONG.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/A.CKONG",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    19,
+    20
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Orientation",
+   "values": [
+    "Vert",
+    "Horz"
+   ],
+   "default": "Vert",
+   "bits": [
+    2,
+    2
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Orientation",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    3,
+    5
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Lives",
+   "values": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "default": "3",
+   "bits": [
+    8,
+    9
+   ],
+   "core_flags": [],
+   "key": "Lives",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Bonus Life",
+   "values": [
+    "7k",
+    "10k",
+    "15k",
+    "20k"
+   ],
+   "default": "7k",
+   "bits": [
+    10,
+    11
+   ],
+   "core_flags": [],
+   "key": "Bonus Life",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Cabinet",
+   "values": [
+    "Upright",
+    "Cocktail"
+   ],
+   "default": "Upright",
+   "bits": [
+    12,
+    12
+   ],
+   "core_flags": [],
+   "key": "Cabinet",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "CrazyKong_20240526.rbf",
+  "rbf_md5": "77105076c093a68edb0dfd11174ab985",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:26:40",
+  "confstr_sha1": "de5a634e1322bb6e53fafcc6e3186436cc821613"
+ },
+ "buttons": {
+  "names": [
+   "Jump",
+   "Start 1P",
+   "Start 2p",
+   "Coin"
+  ],
+  "pad": [
+   "A",
+   "Start",
+   "Select",
+   "R"
+  ],
+  "pos": []
+ }
+}

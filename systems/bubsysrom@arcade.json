@@ -1,0 +1,267 @@
+{
+ "coreshell_profile": 1,
+ "system": "bubsysrom",
+ "variant": "arcade",
+ "name": "BubSysROM",
+ "rbf": "_Arcade/cores/BubSysROM",
+ "setname": null,
+ "core_name": "BubSysROM",
+ "config_file": "BubSysROM.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/BubSysROM",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset and close OSD",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "Scaler Settings",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    2,
+    3
+   ],
+   "core_flags": [],
+   "key": "Scaler Settings/Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Scaler Settings",
+   "name": "Orientation",
+   "values": [
+    "Horizontal",
+    "Vertical"
+   ],
+   "default": "Horizontal",
+   "bits": [
+    4,
+    4
+   ],
+   "core_flags": [
+    "h0"
+   ],
+   "key": "Scaler Settings/Orientation",
+   "mgl_ok": true
+  },
+  {
+   "page": "Scaler Settings",
+   "name": "VGA Scaler",
+   "values": [
+    "off",
+    "on"
+   ],
+   "default": "off",
+   "bits": [
+    5,
+    5
+   ],
+   "core_flags": [],
+   "key": "Scaler Settings/VGA Scaler",
+   "mgl_ok": true
+  },
+  {
+   "page": "Scaler Settings",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    6,
+    8
+   ],
+   "core_flags": [],
+   "key": "Scaler Settings/Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "Gamma",
+   "values": [
+    "original",
+    "user"
+   ],
+   "default": "original",
+   "bits": [
+    10,
+    10
+   ],
+   "core_flags": [],
+   "key": "Game Settings/Gamma",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "K5289 volume",
+   "values": [
+    "0",
+    "+1",
+    "+2",
+    "+3",
+    "+4",
+    "+5",
+    "+6",
+    "+7",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    12,
+    15
+   ],
+   "core_flags": [],
+   "key": "Game Settings/K5289 volume",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "VLM volume",
+   "values": [
+    "0",
+    "+1",
+    "+2",
+    "+3",
+    "+4",
+    "+5",
+    "+6",
+    "+7",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    16,
+    19
+   ],
+   "core_flags": [],
+   "key": "Game Settings/VLM volume",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "PSG1 volume",
+   "values": [
+    "0",
+    "+1",
+    "+2",
+    "+3",
+    "+4",
+    "+5",
+    "+6",
+    "+7",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    20,
+    23
+   ],
+   "core_flags": [],
+   "key": "Game Settings/PSG1 volume",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "PSG2 volume",
+   "values": [
+    "0",
+    "+1",
+    "+2",
+    "+3",
+    "+4",
+    "+5",
+    "+6",
+    "+7",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    24,
+    27
+   ],
+   "core_flags": [],
+   "key": "Game Settings/PSG2 volume",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "BubSysROM_20250107.rbf",
+  "rbf_md5": "5af875d6f03362f73fa8c62aa9773258",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:25:22",
+  "confstr_sha1": "56e9e424a41ac7e9d8e1e90df34e9360a6aad349"
+ },
+ "buttons": {
+  "names": [
+   "Button 1",
+   "Button 2",
+   "Button 3",
+   "Coin",
+   "Start",
+   "Service"
+  ],
+  "pad": [
+   "A",
+   "B",
+   "X",
+   "R",
+   "Start",
+   "Select"
+  ],
+  "pos": []
+ },
+ "dips": true
+}

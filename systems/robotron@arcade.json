@@ -1,0 +1,219 @@
+{
+ "coreshell_profile": 1,
+ "system": "robotron",
+ "variant": "arcade",
+ "name": "Robotron",
+ "rbf": "_Arcade/cores/Robotron",
+ "setname": null,
+ "core_name": "A.ROBTRN",
+ "config_file": "A.ROBTRN.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/A.ROBTRN",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    16,
+    17
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Orientation",
+   "values": [
+    "Vert",
+    "Horz"
+   ],
+   "default": "Vert",
+   "bits": [
+    2,
+    2
+   ],
+   "core_flags": [
+    "H1",
+    "H0"
+   ],
+   "key": "Orientation",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    3,
+    5
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Fire",
+   "values": [
+    "4-way",
+    "Move+Fire"
+   ],
+   "default": "4-way",
+   "bits": [
+    6,
+    6
+   ],
+   "core_flags": [
+    "h2"
+   ],
+   "key": "Fire",
+   "mgl_ok": false
+  },
+  {
+   "page": "",
+   "name": "Control",
+   "values": [
+    "Mode 1",
+    "Mode 2",
+    "Cabinet"
+   ],
+   "default": "Mode 1",
+   "bits": [
+    6,
+    7
+   ],
+   "core_flags": [
+    "h3"
+   ],
+   "key": "Control",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Fire",
+   "values": [
+    "4-way",
+    "Move with Fire",
+    "Second Joystick"
+   ],
+   "default": "4-way",
+   "bits": [
+    6,
+    7
+   ],
+   "core_flags": [
+    "h4"
+   ],
+   "key": "Fire #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "",
+   "name": "Autosave Hiscores",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    27,
+    27
+   ],
+   "core_flags": [
+    "H5"
+   ],
+   "key": "Autosave Hiscores",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause options",
+   "name": "Pause when OSD is open",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    25,
+    25
+   ],
+   "core_flags": [],
+   "key": "Pause options/Pause when OSD is open",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause options",
+   "name": "Dim video after 10s",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    26,
+    26
+   ],
+   "core_flags": [],
+   "key": "Pause options/Dim video after 10s",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "Robotron_20261003.rbf",
+  "rbf_md5": "3e5df95d44b424c9dc6dd33f5b751ebc",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:35:18",
+  "confstr_sha1": "da62e6686ad36ad53efbdd593501fe61f3ff2562"
+ },
+ "buttons": {
+  "names": [
+   "Fire 1",
+   "Fire 2",
+   "Fire 3",
+   "Fire 4",
+   "Start 1P",
+   "Start 2P",
+   "Coin",
+   "Pause"
+  ],
+  "pad": [],
+  "pos": []
+ },
+ "dips": true
+}

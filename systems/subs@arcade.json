@@ -1,0 +1,125 @@
+{
+ "coreshell_profile": 1,
+ "system": "subs",
+ "variant": "arcade",
+ "name": "Subs",
+ "rbf": "_Arcade/cores/Subs",
+ "setname": null,
+ "core_name": "A.SUBS",
+ "config_file": "A.SUBS.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/A.SUBS",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    14,
+    15
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    3,
+    5
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Test",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    1,
+    1
+   ],
+   "core_flags": [],
+   "key": "Test",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Overlay",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    6,
+    6
+   ],
+   "core_flags": [],
+   "key": "Overlay",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "Subs_20240527.rbf",
+  "rbf_md5": "7bf61869cc0da8503f91b8876e1e7b98",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:40:40",
+  "confstr_sha1": "a50986f800ffc111ae5eadddeaf37a62d20a75b3"
+ },
+ "buttons": {
+  "names": [
+   "Fire",
+   "Start 1P",
+   "Coin"
+  ],
+  "pad": [
+   "A",
+   "Start",
+   "R"
+  ],
+  "pos": []
+ },
+ "dips": true
+}

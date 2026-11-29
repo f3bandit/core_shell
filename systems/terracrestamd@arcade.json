@@ -1,0 +1,401 @@
+{
+ "coreshell_profile": 1,
+ "system": "terracrestamd",
+ "variant": "arcade",
+ "name": "TerraCrestaMD",
+ "rbf": "_Arcade/cores/TerraCrestaMD",
+ "setname": null,
+ "core_name": "TerraCrestaMD",
+ "config_file": "TerraCrestaMD_v1.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/TerraCrestaMD",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Save Hiscores",
+   "bits": [
+    70,
+    70
+   ],
+   "kind": "toggle",
+   "page": 0,
+   "flags": [
+    "h2"
+   ]
+  },
+  {
+   "name": "Save state (Alt-F1)",
+   "bits": [
+    67,
+    67
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  },
+  {
+   "name": "Restore state (F1)",
+   "bits": [
+    68,
+    68
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  },
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "Video Settings",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    8,
+    9
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Orientation",
+   "values": [
+    "Vert",
+    "Horz"
+   ],
+   "default": "Vert",
+   "bits": [
+    10,
+    10
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Orientation",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%",
+    "CRT 100%"
+   ],
+   "default": "None",
+   "bits": [
+    4,
+    6
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Force Scandoubler",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    11,
+    11
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Force Scandoubler",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "H-sync Adjust",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    24,
+    27
+   ],
+   "core_flags": [],
+   "key": "Video Settings/H-sync Adjust",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "V-sync Adjust",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    28,
+    31
+   ],
+   "core_flags": [],
+   "key": "Video Settings/V-sync Adjust",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause Options",
+   "name": "Pause when OSD is open",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    22,
+    22
+   ],
+   "core_flags": [],
+   "key": "Pause Options/Pause when OSD is open",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause Options",
+   "name": "Dim video after 10s",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    23,
+    23
+   ],
+   "core_flags": [],
+   "key": "Pause Options/Dim video after 10s",
+   "mgl_ok": true
+  },
+  {
+   "page": "PCB & Debug Settings",
+   "name": "Turbo (Amazon Sets)",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    34,
+    34
+   ],
+   "core_flags": [
+    "h1"
+   ],
+   "key": "PCB & Debug Settings/Turbo (Amazon Sets)",
+   "mgl_ok": true
+  },
+  {
+   "page": "PCB & Debug Settings",
+   "name": "Service Menu",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    35,
+    35
+   ],
+   "core_flags": [],
+   "key": "PCB & Debug Settings/Service Menu",
+   "mgl_ok": true
+  },
+  {
+   "page": "PCB & Debug Settings",
+   "name": "Foreground Layer",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    37,
+    37
+   ],
+   "core_flags": [],
+   "key": "PCB & Debug Settings/Foreground Layer",
+   "mgl_ok": true
+  },
+  {
+   "page": "PCB & Debug Settings",
+   "name": "Background Layer",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    36,
+    36
+   ],
+   "core_flags": [],
+   "key": "PCB & Debug Settings/Background Layer",
+   "mgl_ok": true
+  },
+  {
+   "page": "PCB & Debug Settings",
+   "name": "Sprites",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    38,
+    38
+   ],
+   "core_flags": [],
+   "key": "PCB & Debug Settings/Sprites",
+   "mgl_ok": true
+  },
+  {
+   "page": "PCB & Debug Settings",
+   "name": "Invert Sprite X-Axis",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    32,
+    32
+   ],
+   "core_flags": [],
+   "key": "PCB & Debug Settings/Invert Sprite X-Axis",
+   "mgl_ok": true
+  },
+  {
+   "page": "PCB & Debug Settings",
+   "name": "Invert Sprite Y-Axis",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    33,
+    33
+   ],
+   "core_flags": [],
+   "key": "PCB & Debug Settings/Invert Sprite Y-Axis",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Autosave Hiscores",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    69,
+    69
+   ],
+   "core_flags": [
+    "h2"
+   ],
+   "key": "Autosave Hiscores",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Savestate Slot",
+   "values": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "default": "1",
+   "bits": [
+    65,
+    66
+   ],
+   "core_flags": [],
+   "key": "Savestate Slot",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Autoincrement Slot",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    64,
+    64
+   ],
+   "core_flags": [],
+   "key": "Autoincrement Slot",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "TerraCrestaMD_20261116.rbf",
+  "rbf_md5": "f0142cc95c5aec8161d07282e0346309",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:42:16",
+  "confstr_sha1": "33e61cb40b94e34283360a701d2b39e9c5aa4a29"
+ },
+ "dips": true
+}

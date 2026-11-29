@@ -1,0 +1,1054 @@
+{
+ "coreshell_profile": 1,
+ "system": "bublbobl",
+ "variant": "arcade",
+ "name": "bublbobl",
+ "rbf": "_Arcade/cores/bublbobl_mister",
+ "setname": null,
+ "core_name": "BUBLBOBL",
+ "config_file": "BUBLBOBL.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/BUBLBOBL",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "Video Settings",
+   "name": "Aspect Ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    2,
+    3
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Aspect Ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Vertical Scale",
+   "values": [
+    "Fill",
+    "Integer"
+   ],
+   "default": "Fill",
+   "bits": [
+    7,
+    7
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Vertical Scale",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Vertical Crop",
+   "values": [
+    "Disabled",
+    "216p(5x)"
+   ],
+   "default": "Disabled",
+   "bits": [
+    9,
+    9
+   ],
+   "core_flags": [
+    "d7"
+   ],
+   "key": "Video Settings/Vertical Crop",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Crop Offset",
+   "values": [
+    "0",
+    "2",
+    "4",
+    "8",
+    "10",
+    "12",
+    "-12",
+    "-10",
+    "-8",
+    "-6",
+    "-4",
+    "-2"
+   ],
+   "default": "0",
+   "bits": [
+    10,
+    13
+   ],
+   "core_flags": [
+    "h8"
+   ],
+   "key": "Video Settings/Crop Offset",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Refresh Rate",
+   "values": [
+    "Native",
+    "NTSC"
+   ],
+   "default": "Native",
+   "bits": [
+    15,
+    15
+   ],
+   "core_flags": [
+    "d6"
+   ],
+   "key": "Video Settings/Refresh Rate",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Force Scandoubler",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    14,
+    14
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Force Scandoubler",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Scandoubler Fx",
+   "values": [
+    "Off",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%",
+    "CRT 100%"
+   ],
+   "default": "Off",
+   "bits": [
+    4,
+    6
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "H/V-Pos Adj",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    16,
+    16
+   ],
+   "core_flags": [],
+   "key": "Video Settings/H/V-Pos Adj",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "H-Pos",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "-14",
+    "-13",
+    "-12",
+    "-11",
+    "-10",
+    "-9",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    20,
+    24
+   ],
+   "core_flags": [
+    "h2"
+   ],
+   "key": "Video Settings/H-Pos",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "V-Pos",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "-14",
+    "-13",
+    "-12",
+    "-11",
+    "-10",
+    "-9",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    25,
+    29
+   ],
+   "core_flags": [
+    "h2"
+   ],
+   "key": "Video Settings/V-Pos",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "H/V-Sync Adj",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    17,
+    17
+   ],
+   "core_flags": [],
+   "key": "Video Settings/H/V-Sync Adj",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "H-Sync",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "-14",
+    "-13",
+    "-12",
+    "-11",
+    "-10",
+    "-9",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    30,
+    34
+   ],
+   "core_flags": [
+    "h3"
+   ],
+   "key": "Video Settings/H-Sync",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "V-Sync",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "-14",
+    "-13",
+    "-12",
+    "-11",
+    "-10",
+    "-9",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    35,
+    39
+   ],
+   "core_flags": [
+    "h3"
+   ],
+   "key": "Video Settings/V-Sync",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Settings",
+   "name": "OPN FM Audio",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    40,
+    40
+   ],
+   "core_flags": [],
+   "key": "Audio Settings/OPN FM Audio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Settings",
+   "name": "OPN SSG Audio",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    41,
+    41
+   ],
+   "core_flags": [],
+   "key": "Audio Settings/OPN SSG Audio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Settings",
+   "name": "OPL Audio",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    42,
+    42
+   ],
+   "core_flags": [],
+   "key": "Audio Settings/OPL Audio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Settings",
+   "name": "Audio Filter",
+   "values": [
+    "Off",
+    "PCB"
+   ],
+   "default": "Off",
+   "bits": [
+    54,
+    54
+   ],
+   "core_flags": [],
+   "key": "Audio Settings/Audio Filter",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Settings",
+   "name": "OPN FM Volume",
+   "values": [
+    "100%",
+    "125%",
+    "150%",
+    "175%"
+   ],
+   "default": "100%",
+   "bits": [
+    43,
+    44
+   ],
+   "core_flags": [],
+   "key": "Audio Settings/OPN FM Volume",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Settings",
+   "name": "OPN SSG Volume",
+   "values": [
+    "100%",
+    "125%",
+    "150%",
+    "175%"
+   ],
+   "default": "100%",
+   "bits": [
+    45,
+    46
+   ],
+   "core_flags": [],
+   "key": "Audio Settings/OPN SSG Volume",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Settings",
+   "name": "OPL Volume",
+   "values": [
+    "100%",
+    "125%",
+    "150%",
+    "175%"
+   ],
+   "default": "100%",
+   "bits": [
+    47,
+    48
+   ],
+   "core_flags": [],
+   "key": "Audio Settings/OPL Volume",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P1 Mapping",
+   "values": [
+    "Player 1",
+    "Player 2"
+   ],
+   "default": "Player 1",
+   "bits": [
+    62,
+    62
+   ],
+   "core_flags": [],
+   "key": "Game Settings/P1 Mapping",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "Synced Mapping",
+   "values": [
+    "Off",
+    "Mirror P1"
+   ],
+   "default": "Off",
+   "bits": [
+    61,
+    61
+   ],
+   "core_flags": [
+    "hE"
+   ],
+   "key": "Game Settings/Synced Mapping",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P1 Auto-Fire",
+   "values": [
+    "Off",
+    "Button 1",
+    "Button 2",
+    "All"
+   ],
+   "default": "Off",
+   "bits": [
+    49,
+    50
+   ],
+   "core_flags": [],
+   "key": "Game Settings/P1 Auto-Fire",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P1 Auto-Fire Rate",
+   "values": [
+    "Fastest",
+    "Fast",
+    "Medium",
+    "Slow"
+   ],
+   "default": "Fastest",
+   "bits": [
+    51,
+    52
+   ],
+   "core_flags": [
+    "hA"
+   ],
+   "key": "Game Settings/P1 Auto-Fire Rate",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P2 Auto-Fire",
+   "values": [
+    "Off",
+    "Button 1",
+    "Button 2",
+    "All"
+   ],
+   "default": "Off",
+   "bits": [
+    55,
+    56
+   ],
+   "core_flags": [],
+   "key": "Game Settings/P2 Auto-Fire",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P2 Auto-Fire Rate",
+   "values": [
+    "Fastest",
+    "Fast",
+    "Medium",
+    "Slow"
+   ],
+   "default": "Fastest",
+   "bits": [
+    57,
+    58
+   ],
+   "core_flags": [
+    "hB"
+   ],
+   "key": "Game Settings/P2 Auto-Fire Rate",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "Cheats",
+   "values": [
+    "Disabled",
+    "Enabled"
+   ],
+   "default": "Disabled",
+   "bits": [
+    8,
+    8
+   ],
+   "core_flags": [],
+   "key": "Game Settings/Cheats",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "Starting Area",
+   "values": [
+    "Default",
+    "10",
+    "20",
+    "30",
+    "40",
+    "50",
+    "60",
+    "70",
+    "80",
+    "90",
+    "100"
+   ],
+   "default": "Default",
+   "bits": [
+    63,
+    66
+   ],
+   "core_flags": [
+    "h9"
+   ],
+   "key": "Game Settings/Starting Area",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "Starting Round",
+   "values": [
+    "Default",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "default": "Default",
+   "bits": [
+    101,
+    104
+   ],
+   "core_flags": [
+    "h9"
+   ],
+   "key": "Game Settings/Starting Round",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "Mode",
+   "values": [
+    "Normal",
+    "Super"
+   ],
+   "default": "Normal",
+   "bits": [
+    97,
+    97
+   ],
+   "core_flags": [
+    "h9"
+   ],
+   "key": "Game Settings/Mode",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "Ending",
+   "values": [
+    "Default",
+    "Bad",
+    "Good",
+    "True"
+   ],
+   "default": "Default",
+   "bits": [
+    99,
+    100
+   ],
+   "core_flags": [
+    "h9"
+   ],
+   "key": "Game Settings/Ending",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "Invincibility",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    67,
+    67
+   ],
+   "core_flags": [
+    "h9"
+   ],
+   "key": "Game Settings/Invincibility",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "Hit Anywhere",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    68,
+    68
+   ],
+   "core_flags": [
+    "h9"
+   ],
+   "key": "Game Settings/Hit Anywhere",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "Power-Up Mode",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    72,
+    72
+   ],
+   "core_flags": [
+    "h9"
+   ],
+   "key": "Game Settings/Power-Up Mode",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "Fireballs",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    73,
+    73
+   ],
+   "core_flags": [
+    "h9"
+   ],
+   "key": "Game Settings/Fireballs",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "Jump Height",
+   "values": [
+    "Default",
+    "0.5x",
+    "1.0x",
+    "1.5x",
+    "2.0x",
+    "2.5x",
+    "3.0x"
+   ],
+   "default": "Default",
+   "bits": [
+    69,
+    71
+   ],
+   "core_flags": [
+    "h9"
+   ],
+   "key": "Game Settings/Jump Height",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P1 Infinite Lives",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    75,
+    75
+   ],
+   "core_flags": [
+    "h9"
+   ],
+   "key": "Game Settings/P1 Infinite Lives",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P1 Movement Speed",
+   "values": [
+    "Default",
+    "Normal",
+    "Power-Up",
+    "Ultimate"
+   ],
+   "default": "Default",
+   "bits": [
+    76,
+    77
+   ],
+   "core_flags": [
+    "h9"
+   ],
+   "key": "Game Settings/P1 Movement Speed",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P1 Fire Speed",
+   "values": [
+    "Default",
+    "Normal",
+    "Power-Up",
+    "Ultimate"
+   ],
+   "default": "Default",
+   "bits": [
+    78,
+    79
+   ],
+   "core_flags": [
+    "h9"
+   ],
+   "key": "Game Settings/P1 Fire Speed",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P1 Bubble Range",
+   "values": [
+    "Default",
+    "Normal",
+    "Long",
+    "Extra Long"
+   ],
+   "default": "Default",
+   "bits": [
+    80,
+    81
+   ],
+   "core_flags": [
+    "h9"
+   ],
+   "key": "Game Settings/P1 Bubble Range",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P1 Bubble Type",
+   "values": [
+    "Default",
+    "Bubble",
+    "Lightning"
+   ],
+   "default": "Default",
+   "bits": [
+    82,
+    83
+   ],
+   "core_flags": [
+    "h9"
+   ],
+   "key": "Game Settings/P1 Bubble Type",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P1 Head Power",
+   "values": [
+    "Default",
+    "Normal",
+    "Power-Up",
+    "Ultimate"
+   ],
+   "default": "Default",
+   "bits": [
+    84,
+    85
+   ],
+   "core_flags": [
+    "h9"
+   ],
+   "key": "Game Settings/P1 Head Power",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P2 Infinite Lives",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    86,
+    86
+   ],
+   "core_flags": [
+    "h9"
+   ],
+   "key": "Game Settings/P2 Infinite Lives",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P2 Movement Speed",
+   "values": [
+    "Default",
+    "Normal",
+    "Power-Up",
+    "Ultimate"
+   ],
+   "default": "Default",
+   "bits": [
+    87,
+    88
+   ],
+   "core_flags": [
+    "h9"
+   ],
+   "key": "Game Settings/P2 Movement Speed",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P2 Fire Speed",
+   "values": [
+    "Default",
+    "Normal",
+    "Power-Up",
+    "Ultimate"
+   ],
+   "default": "Default",
+   "bits": [
+    89,
+    90
+   ],
+   "core_flags": [
+    "h9"
+   ],
+   "key": "Game Settings/P2 Fire Speed",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P2 Bubble Range",
+   "values": [
+    "Default",
+    "Normal",
+    "Long",
+    "Extra Long"
+   ],
+   "default": "Default",
+   "bits": [
+    91,
+    92
+   ],
+   "core_flags": [
+    "h9"
+   ],
+   "key": "Game Settings/P2 Bubble Range",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P2 Bubble Type",
+   "values": [
+    "Default",
+    "Bubble",
+    "Lightning"
+   ],
+   "default": "Default",
+   "bits": [
+    93,
+    94
+   ],
+   "core_flags": [
+    "h9"
+   ],
+   "key": "Game Settings/P2 Bubble Type",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P2 Head Power",
+   "values": [
+    "Default",
+    "Normal",
+    "Power-Up",
+    "Ultimate"
+   ],
+   "default": "Default",
+   "bits": [
+    95,
+    96
+   ],
+   "core_flags": [
+    "h9"
+   ],
+   "key": "Game Settings/P2 Head Power",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "bublbobl_mister_20260927.rbf",
+  "rbf_md5": "acf5d3716d1804f2e7f8eb9ebc48a5cd",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T06:54:17",
+  "confstr_sha1": "e4ce3f6bfa64900fc029b727e22504e11272e9f3"
+ },
+ "dips": true
+}

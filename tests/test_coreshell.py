@@ -84,6 +84,37 @@ class Parse(unittest.TestCase):
         self.assertEqual(self.core['triggers'][0]['bits'], [0, 0])
 
 
+ARCADE = ('A.DFNDR;;H0OEF,Aspect ratio,Original,Full Screen,[ARC1],[ARC2];H1H0O2,Orientation,Vert,Horz;-;DIP;-;'
+          'H6CH0DIP;R0,Reset;J1,Fire 1,Fire 2,Start 1P,Coin,Advance,Pause;jn,A,B,Start,Select,R,L;jp,Y,B,Start,Select;V,v1')
+
+
+class ArcadeParse(unittest.TestCase):
+    def test_dips_and_buttons(self):
+        c = cs.parse(ARCADE)
+        self.assertTrue(c['dips'])
+        self.assertEqual([o['name'] for o in c['options']], ['Aspect ratio', 'Orientation'])   # (DIP isn't an option)
+        self.assertEqual(c['joystick'], ['Fire 1', 'Fire 2', 'Start 1P', 'Coin', 'Advance', 'Pause'])
+        self.assertEqual(c['joy_pad'], ['A', 'B', 'Start', 'Select', 'R', 'L'])
+        self.assertEqual(c['joy_pos'], ['Y', 'B', 'Start', 'Select'])
+        self.assertFalse(cs.parse(SAMPLE)['dips'])
+
+    def test_profile_keeps_them(self):
+        p = pf.build(ARCADE, 'defender', 'Defender', '_Arcade/cores/Defender', variant='arcade')
+        self.assertTrue(p['dips'])
+        self.assertEqual(p['buttons']['names'][4], 'Advance')
+        self.assertEqual(p['buttons']['pad'][:2], ['A', 'B'])
+        self.assertNotIn('buttons', pf.build('X;;O1,A,Off,On', 'x', 'X', '_Console/X'))
+
+    def test_from_dump(self):
+        sys.path.insert(0, os.path.join(ROOT, 'tools'))
+        import profiles_from_dumps as pfd
+        fname, p = pfd.from_dump({'rbf': '_Arcade/cores/Defender_20260714.rbf', 'rbf_md5': 'x', 'confstr': ARCADE}, {})
+        self.assertEqual((fname, p['variant'], p['name'], p['rbf'], p['games_dir']),
+                         ('defender@arcade', 'arcade', 'Defender', '_Arcade/cores/Defender', 'games/mame'))
+        fname, p = pfd.from_dump({'rbf': '_Arcade/cores/sf2_mister_20261031.rbf', 'rbf_md5': 'x', 'confstr': ARCADE}, {})
+        self.assertEqual((fname, p['name'], p['rbf']), ('sf2@arcade', 'sf2', '_Arcade/cores/sf2_mister'))
+
+
 class Profiles(unittest.TestCase):
     def setUp(self):
         self.p = pf.build(SAMPLE, 'test', 'Test', '_Console/TEST',
@@ -917,7 +948,9 @@ class RealProfiles(unittest.TestCase):
             self.assertEqual(len(keys), len(set(keys)), n)
             for o in p['menu']:
                 s, e = o['bits']
-                self.assertLessEqual(len(o['values']), 1 << (e - s + 1), (n, o['name']))
+                if p.get('variant') != 'arcade':  # (an arcade core can list more than its bits hold, as the core
+                    # has it: Coin-Op's boogwing "P1 Shot Power" has 17 in 4 bits; Main's menu cycles them)
+                    self.assertLessEqual(len(o['values']), 1 << (e - s + 1), (n, o['name']))
                 self.assertIn(o['default'], o['values'])
 
 

@@ -1,0 +1,111 @@
+{
+ "coreshell_profile": 1,
+ "system": "suprloco",
+ "variant": "arcade",
+ "name": "SuprLoco",
+ "rbf": "_Arcade/cores/SuprLoco",
+ "setname": null,
+ "core_name": "ikacore_SuprLoco",
+ "config_file": "ikacore_SuprLoco.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/ikacore_SuprLoco",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset and close OSD",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "Scaler Settings",
+   "name": "Aspect ratio",
+   "values": [
+    "original",
+    "full screen"
+   ],
+   "default": "original",
+   "bits": [
+    7,
+    7
+   ],
+   "core_flags": [],
+   "key": "Scaler Settings/Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Scaler Settings",
+   "name": "VGA Scaler",
+   "values": [
+    "off",
+    "on"
+   ],
+   "default": "off",
+   "bits": [
+    10,
+    10
+   ],
+   "core_flags": [],
+   "key": "Scaler Settings/VGA Scaler",
+   "mgl_ok": true
+  },
+  {
+   "page": "Scaler Settings",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    3,
+    5
+   ],
+   "core_flags": [],
+   "key": "Scaler Settings/Scandoubler Fx",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "SuprLoco_20240616.rbf",
+  "rbf_md5": "6830fedc7fae019a8555467c184e49b9",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:40:49",
+  "confstr_sha1": "70e2074a50cf9225dfa5101a61c29f65d29d2868"
+ },
+ "buttons": {
+  "names": [
+   "Attack",
+   "Jump",
+   "Test",
+   "Service",
+   "Coin",
+   "Start"
+  ],
+  "pad": [
+   "A",
+   "B",
+   "Start",
+   "Select",
+   "R",
+   "L"
+  ],
+  "pos": []
+ },
+ "dips": true
+}

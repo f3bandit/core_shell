@@ -1,0 +1,1427 @@
+{
+ "coreshell_profile": 1,
+ "system": "3wonders",
+ "variant": "arcade",
+ "name": "3wonders",
+ "rbf": "_Arcade/cores/3wonders_mister",
+ "setname": null,
+ "core_name": "3WONDERS",
+ "config_file": "3WONDERS.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/3WONDERS",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "Video Settings",
+   "name": "Aspect Ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    2,
+    3
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Aspect Ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Vertical Scale",
+   "values": [
+    "Fill",
+    "Integer"
+   ],
+   "default": "Fill",
+   "bits": [
+    7,
+    7
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Vertical Scale",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Vertical Crop",
+   "values": [
+    "Disabled",
+    "216p(5x)"
+   ],
+   "default": "Disabled",
+   "bits": [
+    9,
+    9
+   ],
+   "core_flags": [
+    "d7"
+   ],
+   "key": "Video Settings/Vertical Crop",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Crop Offset",
+   "values": [
+    "0",
+    "2",
+    "4",
+    "8",
+    "10",
+    "12",
+    "-12",
+    "-10",
+    "-8",
+    "-6",
+    "-4",
+    "-2"
+   ],
+   "default": "0",
+   "bits": [
+    10,
+    13
+   ],
+   "core_flags": [
+    "h8"
+   ],
+   "key": "Video Settings/Crop Offset",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Refresh Rate",
+   "values": [
+    "Native",
+    "NTSC"
+   ],
+   "default": "Native",
+   "bits": [
+    15,
+    15
+   ],
+   "core_flags": [
+    "d6"
+   ],
+   "key": "Video Settings/Refresh Rate",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Force Scandoubler",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    14,
+    14
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Force Scandoubler",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Scandoubler Fx",
+   "values": [
+    "Off",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%",
+    "CRT 100%"
+   ],
+   "default": "Off",
+   "bits": [
+    4,
+    6
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "H/V-Pos Adj",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    16,
+    16
+   ],
+   "core_flags": [],
+   "key": "Video Settings/H/V-Pos Adj",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "H-Pos",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "-14",
+    "-13",
+    "-12",
+    "-11",
+    "-10",
+    "-9",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    20,
+    24
+   ],
+   "core_flags": [
+    "h2"
+   ],
+   "key": "Video Settings/H-Pos",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "V-Pos",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "-14",
+    "-13",
+    "-12",
+    "-11",
+    "-10",
+    "-9",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    25,
+    29
+   ],
+   "core_flags": [
+    "h2"
+   ],
+   "key": "Video Settings/V-Pos",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "H/V-Sync Adj",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    17,
+    17
+   ],
+   "core_flags": [],
+   "key": "Video Settings/H/V-Sync Adj",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "H-Sync",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "-14",
+    "-13",
+    "-12",
+    "-11",
+    "-10",
+    "-9",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    30,
+    34
+   ],
+   "core_flags": [
+    "h3"
+   ],
+   "key": "Video Settings/H-Sync",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "V-Sync",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "-14",
+    "-13",
+    "-12",
+    "-11",
+    "-10",
+    "-9",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    35,
+    39
+   ],
+   "core_flags": [
+    "h3"
+   ],
+   "key": "Video Settings/V-Sync",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Settings",
+   "name": "OPM Audio",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    40,
+    40
+   ],
+   "core_flags": [],
+   "key": "Audio Settings/OPM Audio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Settings",
+   "name": "MSM6295 PCM Audio",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    41,
+    41
+   ],
+   "core_flags": [],
+   "key": "Audio Settings/MSM6295 PCM Audio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Settings",
+   "name": "Audio Filter",
+   "values": [
+    "89626A",
+    "88617A",
+    "Off"
+   ],
+   "default": "89626A",
+   "bits": [
+    54,
+    55
+   ],
+   "core_flags": [],
+   "key": "Audio Settings/Audio Filter",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Settings",
+   "name": "OPM Volume",
+   "values": [
+    "100%",
+    "125%",
+    "150%",
+    "175%"
+   ],
+   "default": "100%",
+   "bits": [
+    43,
+    44
+   ],
+   "core_flags": [],
+   "key": "Audio Settings/OPM Volume",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Settings",
+   "name": "MSM6295 PCM Volume",
+   "values": [
+    "100%",
+    "125%",
+    "150%",
+    "175%"
+   ],
+   "default": "100%",
+   "bits": [
+    45,
+    46
+   ],
+   "core_flags": [],
+   "key": "Audio Settings/MSM6295 PCM Volume",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P1 Mapping",
+   "values": [
+    "Player 1",
+    "Player 2"
+   ],
+   "default": "Player 1",
+   "bits": [
+    62,
+    62
+   ],
+   "core_flags": [],
+   "key": "Game Settings/P1 Mapping",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "Synced Mapping",
+   "values": [
+    "Off",
+    "Mirror P1"
+   ],
+   "default": "Off",
+   "bits": [
+    61,
+    61
+   ],
+   "core_flags": [
+    "hE"
+   ],
+   "key": "Game Settings/Synced Mapping",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P1 Auto-Fire",
+   "values": [
+    "Off",
+    "A",
+    "B",
+    "All"
+   ],
+   "default": "Off",
+   "bits": [
+    89,
+    90
+   ],
+   "core_flags": [],
+   "key": "Game Settings/P1 Auto-Fire",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P1 Auto-Fire Rate",
+   "values": [
+    "Fastest",
+    "Fast",
+    "Medium",
+    "Slow"
+   ],
+   "default": "Fastest",
+   "bits": [
+    91,
+    92
+   ],
+   "core_flags": [
+    "hA"
+   ],
+   "key": "Game Settings/P1 Auto-Fire Rate",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P2 Auto-Fire",
+   "values": [
+    "Off",
+    "A",
+    "B",
+    "All"
+   ],
+   "default": "Off",
+   "bits": [
+    93,
+    94
+   ],
+   "core_flags": [],
+   "key": "Game Settings/P2 Auto-Fire",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P2 Auto-Fire Rate",
+   "values": [
+    "Fastest",
+    "Fast",
+    "Medium",
+    "Slow"
+   ],
+   "default": "Fastest",
+   "bits": [
+    95,
+    96
+   ],
+   "core_flags": [
+    "hB"
+   ],
+   "key": "Game Settings/P2 Auto-Fire Rate",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "Cheats",
+   "values": [
+    "Off",
+    "Midnight Wanderers",
+    "Chariot",
+    "Don't Pull"
+   ],
+   "default": "Off",
+   "bits": [
+    63,
+    64
+   ],
+   "core_flags": [],
+   "key": "Game Settings/Cheats",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "Select Stage",
+   "values": [
+    "Off",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "default": "Off",
+   "bits": [
+    65,
+    67
+   ],
+   "core_flags": [
+    "hC"
+   ],
+   "key": "Game Settings/Select Stage",
+   "mgl_ok": false
+  },
+  {
+   "page": "Game Settings",
+   "name": "Infinite Credits",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    68,
+    68
+   ],
+   "core_flags": [
+    "hC"
+   ],
+   "key": "Game Settings/Infinite Credits",
+   "mgl_ok": false
+  },
+  {
+   "page": "Game Settings",
+   "name": "Infinite Time",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    69,
+    69
+   ],
+   "core_flags": [
+    "hC"
+   ],
+   "key": "Game Settings/Infinite Time",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "Invincibility",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    70,
+    70
+   ],
+   "core_flags": [
+    "hC"
+   ],
+   "key": "Game Settings/Invincibility",
+   "mgl_ok": false
+  },
+  {
+   "page": "Game Settings",
+   "name": "P1 Infinite Lives",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    71,
+    71
+   ],
+   "core_flags": [
+    "hC"
+   ],
+   "key": "Game Settings/P1 Infinite Lives",
+   "mgl_ok": false
+  },
+  {
+   "page": "Game Settings",
+   "name": "P1 Infinite Ammo",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    73,
+    73
+   ],
+   "core_flags": [
+    "hC"
+   ],
+   "key": "Game Settings/P1 Infinite Ammo",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P1 Select Weapon",
+   "values": [
+    "Off",
+    "Normal",
+    "Hyper Shot",
+    "Tail Shot",
+    "Bound Shot",
+    "Super Bomb"
+   ],
+   "default": "Off",
+   "bits": [
+    74,
+    76
+   ],
+   "core_flags": [
+    "hC"
+   ],
+   "key": "Game Settings/P1 Select Weapon",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P1 Select Option",
+   "values": [
+    "Off",
+    "Flames",
+    "Circular"
+   ],
+   "default": "Off",
+   "bits": [
+    77,
+    78
+   ],
+   "core_flags": [
+    "hC"
+   ],
+   "key": "Game Settings/P1 Select Option",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P1 Select Option Power",
+   "values": [
+    "Off",
+    "Normal",
+    "Double"
+   ],
+   "default": "Off",
+   "bits": [
+    79,
+    80
+   ],
+   "core_flags": [
+    "hC"
+   ],
+   "key": "Game Settings/P1 Select Option Power",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P1 Select Character",
+   "values": [
+    "Off",
+    "Roo",
+    "Siva"
+   ],
+   "default": "Off",
+   "bits": [
+    81,
+    82
+   ],
+   "core_flags": [
+    "hC"
+   ],
+   "key": "Game Settings/P1 Select Character",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P2 Infinite Lives",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    72,
+    72
+   ],
+   "core_flags": [
+    "hC"
+   ],
+   "key": "Game Settings/P2 Infinite Lives",
+   "mgl_ok": false
+  },
+  {
+   "page": "Game Settings",
+   "name": "P2 Infinite Ammo",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    83,
+    83
+   ],
+   "core_flags": [
+    "hC"
+   ],
+   "key": "Game Settings/P2 Infinite Ammo",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P2 Select Weapon",
+   "values": [
+    "Off",
+    "Normal",
+    "Hyper Shot",
+    "Tail Shot",
+    "Bound Shot",
+    "Super Bomb"
+   ],
+   "default": "Off",
+   "bits": [
+    84,
+    86
+   ],
+   "core_flags": [
+    "hC"
+   ],
+   "key": "Game Settings/P2 Select Weapon",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P2 Select Option",
+   "values": [
+    "Off",
+    "Flames",
+    "Circular"
+   ],
+   "default": "Off",
+   "bits": [
+    87,
+    88
+   ],
+   "core_flags": [
+    "hC"
+   ],
+   "key": "Game Settings/P2 Select Option",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P2 Select Option Power",
+   "values": [
+    "Off",
+    "Normal",
+    "Double"
+   ],
+   "default": "Off",
+   "bits": [
+    97,
+    98
+   ],
+   "core_flags": [
+    "hC"
+   ],
+   "key": "Game Settings/P2 Select Option Power",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P2 Select Character",
+   "values": [
+    "Off",
+    "Roo",
+    "Siva"
+   ],
+   "default": "Off",
+   "bits": [
+    99,
+    100
+   ],
+   "core_flags": [
+    "hC"
+   ],
+   "key": "Game Settings/P2 Select Character",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "Select Stage",
+   "values": [
+    "Off",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "default": "Off",
+   "bits": [
+    65,
+    67
+   ],
+   "core_flags": [
+    "hD"
+   ],
+   "key": "Game Settings/Select Stage #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "Game Settings",
+   "name": "Infinite Credits",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    68,
+    68
+   ],
+   "core_flags": [
+    "hD"
+   ],
+   "key": "Game Settings/Infinite Credits #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "Game Settings",
+   "name": "Infinite Boss Time",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    69,
+    69
+   ],
+   "core_flags": [
+    "hD"
+   ],
+   "key": "Game Settings/Infinite Boss Time",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "Invincibility",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    70,
+    70
+   ],
+   "core_flags": [
+    "hD"
+   ],
+   "key": "Game Settings/Invincibility #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "Game Settings",
+   "name": "P1 Infinite Lives",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    71,
+    71
+   ],
+   "core_flags": [
+    "hD"
+   ],
+   "key": "Game Settings/P1 Infinite Lives #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "Game Settings",
+   "name": "P1 Maximum Options",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    73,
+    73
+   ],
+   "core_flags": [
+    "hD"
+   ],
+   "key": "Game Settings/P1 Maximum Options",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P1 Maximum Bomb Power",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    74,
+    74
+   ],
+   "core_flags": [
+    "hD"
+   ],
+   "key": "Game Settings/P1 Maximum Bomb Power",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P1 Select Shot Type",
+   "values": [
+    "Off",
+    "Rapid",
+    "Wide"
+   ],
+   "default": "Off",
+   "bits": [
+    75,
+    76
+   ],
+   "core_flags": [
+    "hD"
+   ],
+   "key": "Game Settings/P1 Select Shot Type",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P1 Fire Power (Wide)",
+   "values": [
+    "Normal",
+    "Max"
+   ],
+   "default": "Normal",
+   "bits": [
+    77,
+    77
+   ],
+   "core_flags": [
+    "hD"
+   ],
+   "key": "Game Settings/P1 Fire Power (Wide)",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P1 Fire Power (Rapid)",
+   "values": [
+    "Normal",
+    "Max"
+   ],
+   "default": "Normal",
+   "bits": [
+    78,
+    78
+   ],
+   "core_flags": [
+    "hD"
+   ],
+   "key": "Game Settings/P1 Fire Power (Rapid)",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P1 Select Protection",
+   "values": [
+    "Off",
+    "Always",
+    "Never"
+   ],
+   "default": "Off",
+   "bits": [
+    79,
+    80
+   ],
+   "core_flags": [
+    "hD"
+   ],
+   "key": "Game Settings/P1 Select Protection",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P1 Fire Rate",
+   "values": [
+    "Normal",
+    "Max"
+   ],
+   "default": "Normal",
+   "bits": [
+    81,
+    81
+   ],
+   "core_flags": [
+    "hD"
+   ],
+   "key": "Game Settings/P1 Fire Rate",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P2 Infinite Lives",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    72,
+    72
+   ],
+   "core_flags": [
+    "hD"
+   ],
+   "key": "Game Settings/P2 Infinite Lives #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "Game Settings",
+   "name": "P2 Maximum Options",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    82,
+    82
+   ],
+   "core_flags": [
+    "hD"
+   ],
+   "key": "Game Settings/P2 Maximum Options",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P2 Maximum Bomb Power",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    83,
+    83
+   ],
+   "core_flags": [
+    "hD"
+   ],
+   "key": "Game Settings/P2 Maximum Bomb Power",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P2 Select Shot Type",
+   "values": [
+    "Off",
+    "Rapid",
+    "Wide"
+   ],
+   "default": "Off",
+   "bits": [
+    84,
+    85
+   ],
+   "core_flags": [
+    "hD"
+   ],
+   "key": "Game Settings/P2 Select Shot Type",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P2 Fire Power (Wide)",
+   "values": [
+    "Normal",
+    "Max"
+   ],
+   "default": "Normal",
+   "bits": [
+    86,
+    86
+   ],
+   "core_flags": [
+    "hD"
+   ],
+   "key": "Game Settings/P2 Fire Power (Wide)",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P2 Fire Power (Rapid)",
+   "values": [
+    "Normal",
+    "Max"
+   ],
+   "default": "Normal",
+   "bits": [
+    87,
+    87
+   ],
+   "core_flags": [
+    "hD"
+   ],
+   "key": "Game Settings/P2 Fire Power (Rapid)",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P2 Select Protection",
+   "values": [
+    "Off",
+    "Always",
+    "Never"
+   ],
+   "default": "Off",
+   "bits": [
+    97,
+    98
+   ],
+   "core_flags": [
+    "hD"
+   ],
+   "key": "Game Settings/P2 Select Protection",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P2 Fire Rate",
+   "values": [
+    "Normal",
+    "Max"
+   ],
+   "default": "Normal",
+   "bits": [
+    88,
+    88
+   ],
+   "core_flags": [
+    "hD"
+   ],
+   "key": "Game Settings/P2 Fire Rate",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "Select Level",
+   "values": [
+    "Off",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "default": "Off",
+   "bits": [
+    65,
+    67
+   ],
+   "core_flags": [
+    "hF"
+   ],
+   "key": "Game Settings/Select Level",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "Infinite Credits",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    68,
+    68
+   ],
+   "core_flags": [
+    "hF"
+   ],
+   "key": "Game Settings/Infinite Credits #3",
+   "mgl_ok": false
+  },
+  {
+   "page": "Game Settings",
+   "name": "Select Mode",
+   "values": [
+    "Off",
+    "Professional",
+    "Escape"
+   ],
+   "default": "Off",
+   "bits": [
+    69,
+    70
+   ],
+   "core_flags": [
+    "hF"
+   ],
+   "key": "Game Settings/Select Mode",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "Select Enemy Speed",
+   "values": [
+    "Off",
+    "Slow",
+    "Fast"
+   ],
+   "default": "Off",
+   "bits": [
+    73,
+    74
+   ],
+   "core_flags": [
+    "hF"
+   ],
+   "key": "Game Settings/Select Enemy Speed",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P1 Infinite Lives",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    71,
+    71
+   ],
+   "core_flags": [
+    "hF"
+   ],
+   "key": "Game Settings/P1 Infinite Lives #3",
+   "mgl_ok": false
+  },
+  {
+   "page": "Game Settings",
+   "name": "P1 Invincibility",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    75,
+    75
+   ],
+   "core_flags": [
+    "hF"
+   ],
+   "key": "Game Settings/P1 Invincibility",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Settings",
+   "name": "P2 Infinite Lives",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    72,
+    72
+   ],
+   "core_flags": [
+    "hF"
+   ],
+   "key": "Game Settings/P2 Infinite Lives #3",
+   "mgl_ok": false
+  },
+  {
+   "page": "Game Settings",
+   "name": "P2 Invincibility",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    76,
+    76
+   ],
+   "core_flags": [
+    "hF"
+   ],
+   "key": "Game Settings/P2 Invincibility",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "3wonders_mister_20261031.rbf",
+  "rbf_md5": "ac6db81d543e6360adc783f344496549",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T06:53:26",
+  "confstr_sha1": "a96ac3837ed0ef1b326ac33a0308851d7c2c1c64"
+ },
+ "dips": true
+}

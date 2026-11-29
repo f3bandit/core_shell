@@ -1,0 +1,140 @@
+{
+ "coreshell_profile": 1,
+ "system": "cityconnection",
+ "variant": "arcade",
+ "name": "CityConnection",
+ "rbf": "_Arcade/cores/CityConnection",
+ "setname": null,
+ "core_name": "CityConnection",
+ "config_file": "CityConnection.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/CityConnection",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "toggle",
+   "page": 0,
+   "flags": []
+  },
+  {
+   "name": "Reset and close OSD",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "Video",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    121,
+    122
+   ],
+   "core_flags": [],
+   "key": "Video/Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video",
+   "name": "Scale",
+   "values": [
+    "Normal",
+    "V-Integer",
+    "Narrower HV-Integer",
+    "Wider HV-Integer",
+    "HV-Integer"
+   ],
+   "default": "Normal",
+   "bits": [
+    5,
+    7
+   ],
+   "core_flags": [],
+   "key": "Video/Scale",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Clean Pause",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    18,
+    18
+   ],
+   "core_flags": [],
+   "key": "Clean Pause",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio",
+   "name": "Volume",
+   "values": [
+    "100%",
+    "125%",
+    "150%",
+    "175%",
+    "200%"
+   ],
+   "default": "100%",
+   "bits": [
+    86,
+    88
+   ],
+   "core_flags": [],
+   "key": "Audio/Volume",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "CityConnection_20260503.rbf",
+  "rbf_md5": "7aa629a3a0de7db3398b6ff759d1c7ea",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:26:08",
+  "confstr_sha1": "a3e99edc96c0e592fb7a59c8dec7fbf12cebbe6b"
+ },
+ "buttons": {
+  "names": [
+   "Fire",
+   "Jump",
+   "Start 1P",
+   "Start 2P",
+   "Coin"
+  ],
+  "pad": [
+   "A",
+   "B",
+   "Start",
+   "Select",
+   "R"
+  ],
+  "pos": []
+ },
+ "dips": true
+}

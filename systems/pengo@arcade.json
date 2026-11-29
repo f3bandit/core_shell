@@ -1,0 +1,324 @@
+{
+ "coreshell_profile": 1,
+ "system": "pengo",
+ "variant": "arcade",
+ "name": "Pengo",
+ "rbf": "_Arcade/cores/Pengo",
+ "setname": null,
+ "core_name": "A.PENGO",
+ "config_file": "A.PENGO.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/A.PENGO",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    19,
+    20
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Orientation",
+   "values": [
+    "Vert",
+    "Horz"
+   ],
+   "default": "Vert",
+   "bits": [
+    2,
+    2
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Orientation",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    3,
+    5
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Flip Screen",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    7,
+    7
+   ],
+   "core_flags": [],
+   "key": "Flip Screen",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "CRT Hsync Adjust",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "default": "0",
+   "bits": [
+    26,
+    28
+   ],
+   "core_flags": [],
+   "key": "CRT Hsync Adjust",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "CRT Vsync Adjust",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "default": "0",
+   "bits": [
+    29,
+    31
+   ],
+   "core_flags": [],
+   "key": "CRT Vsync Adjust",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Lives",
+   "values": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "default": "2",
+   "bits": [
+    8,
+    9
+   ],
+   "core_flags": [],
+   "key": "Lives",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Bonus",
+   "values": [
+    "30000",
+    "50000"
+   ],
+   "default": "30000",
+   "bits": [
+    10,
+    10
+   ],
+   "core_flags": [],
+   "key": "Bonus",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Cabinet",
+   "values": [
+    "Upright",
+    "Cocktail"
+   ],
+   "default": "Upright",
+   "bits": [
+    12,
+    12
+   ],
+   "core_flags": [],
+   "key": "Cabinet",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Demo Sounds",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    13,
+    13
+   ],
+   "core_flags": [],
+   "key": "Demo Sounds",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Test",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    14,
+    14
+   ],
+   "core_flags": [],
+   "key": "Test",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Difficulty",
+   "values": [
+    "Easy",
+    "Medium",
+    "Hard",
+    "Hardest"
+   ],
+   "default": "Easy",
+   "bits": [
+    15,
+    16
+   ],
+   "core_flags": [],
+   "key": "Difficulty",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Autosave Hiscores",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    25,
+    25
+   ],
+   "core_flags": [
+    "H2"
+   ],
+   "key": "Autosave Hiscores",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause options",
+   "name": "Pause when OSD is open",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    23,
+    23
+   ],
+   "core_flags": [],
+   "key": "Pause options/Pause when OSD is open",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause options",
+   "name": "Dim video after 10s",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    24,
+    24
+   ],
+   "core_flags": [],
+   "key": "Pause options/Dim video after 10s",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "Pengo_20240530.rbf",
+  "rbf_md5": "ce703ac9a6bfda03b0000b79a28d2743",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:33:22",
+  "confstr_sha1": "3b16a3b3a471187a75e05c332052f167418b9268"
+ },
+ "buttons": {
+  "names": [
+   "Kick",
+   "Start 1P",
+   "Start 2P",
+   "Coin",
+   "Pause"
+  ],
+  "pad": [
+   "A",
+   "Start",
+   "Select",
+   "R",
+   "L"
+  ],
+  "pos": []
+ }
+}

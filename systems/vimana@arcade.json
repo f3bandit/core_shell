@@ -1,0 +1,377 @@
+{
+ "coreshell_profile": 1,
+ "system": "vimana",
+ "variant": "arcade",
+ "name": "vimana",
+ "rbf": "_Arcade/cores/vimana",
+ "setname": null,
+ "core_name": "Toaplan V1",
+ "config_file": "Toaplan V1.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/Toaplan V1",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "Video Settings",
+   "name": "Aspect Ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    8,
+    9
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Aspect Ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Orientation",
+   "values": [
+    "Horz",
+    "Vert"
+   ],
+   "default": "Horz",
+   "bits": [
+    3,
+    3
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Orientation",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%",
+    "CRT 100%"
+   ],
+   "default": "None",
+   "bits": [
+    4,
+    6
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Force Scandoubler",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    10,
+    10
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Force Scandoubler",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Video Mode",
+   "values": [
+    "NTSC",
+    "PAL"
+   ],
+   "default": "NTSC",
+   "bits": [
+    7,
+    7
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Video Mode",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Video Signal",
+   "values": [
+    "RGBS/YPbPr",
+    "Y/C"
+   ],
+   "default": "RGBS/YPbPr",
+   "bits": [
+    22,
+    22
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Video Signal",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Refresh Rate",
+   "values": [
+    "Native",
+    "NTSC"
+   ],
+   "default": "Native",
+   "bits": [
+    19,
+    19
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Refresh Rate",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "H-sync Pos Adj",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    24,
+    27
+   ],
+   "core_flags": [],
+   "key": "Video Settings/H-sync Pos Adj",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "V-sync Pos Adj",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    28,
+    31
+   ],
+   "core_flags": [],
+   "key": "Video Settings/V-sync Pos Adj",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "H-sync Width Adj",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    56,
+    59
+   ],
+   "core_flags": [],
+   "key": "Video Settings/H-sync Width Adj",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "V-sync Width Adj",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    60,
+    63
+   ],
+   "core_flags": [],
+   "key": "Video Settings/V-sync Width Adj",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Settings",
+   "name": "OPL2 Volume",
+   "values": [
+    "Default",
+    "50%",
+    "25%",
+    "0%"
+   ],
+   "default": "Default",
+   "bits": [
+    43,
+    44
+   ],
+   "core_flags": [],
+   "key": "Audio Settings/OPL2 Volume",
+   "mgl_ok": true
+  },
+  {
+   "page": "Core Options",
+   "name": "Swap P1/P2 Joystick",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    38,
+    38
+   ],
+   "core_flags": [],
+   "key": "Core Options/Swap P1/P2 Joystick",
+   "mgl_ok": true
+  },
+  {
+   "page": "Core Options",
+   "name": "68k Freq.",
+   "values": [
+    "10Mhz",
+    "17.5MHz"
+   ],
+   "default": "10Mhz",
+   "bits": [
+    15,
+    15
+   ],
+   "core_flags": [],
+   "key": "Core Options/68k Freq.",
+   "mgl_ok": true
+  },
+  {
+   "page": "Core Options",
+   "name": "Scroll Debug",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    32,
+    32
+   ],
+   "core_flags": [],
+   "key": "Core Options/Scroll Debug",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Pause OSD",
+   "values": [
+    "Off",
+    "When Open"
+   ],
+   "default": "Off",
+   "bits": [
+    20,
+    20
+   ],
+   "core_flags": [],
+   "key": "Pause OSD",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Dim Video",
+   "values": [
+    "Off",
+    "10s"
+   ],
+   "default": "Off",
+   "bits": [
+    21,
+    21
+   ],
+   "core_flags": [],
+   "key": "Dim Video",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "vimana_20240404.rbf",
+  "rbf_md5": "737fc2aefd0f3bcf453cf55fb45e579d",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:18:00",
+  "confstr_sha1": "3f79d4c4ce38ed37e5522b120a7f8dd37c66ed73"
+ },
+ "dips": true
+}

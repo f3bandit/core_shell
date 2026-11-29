@@ -1,0 +1,179 @@
+{
+ "coreshell_profile": 1,
+ "system": "mcr1",
+ "variant": "arcade",
+ "name": "MCR1",
+ "rbf": "_Arcade/cores/MCR1",
+ "setname": null,
+ "core_name": "A.MCR1",
+ "config_file": "A.MCR1.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/A.MCR1",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    16,
+    17
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Orientation",
+   "values": [
+    "Vert",
+    "Horz"
+   ],
+   "default": "Vert",
+   "bits": [
+    2,
+    2
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Orientation",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Flip Screen",
+   "values": [
+    "Off",
+    "On",
+    "O35",
+    "Scandoubler Fx",
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "Off",
+   "bits": [
+    6,
+    6
+   ],
+   "core_flags": [],
+   "key": "Flip Screen",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Deinterlacer Hi-Res",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    13,
+    13
+   ],
+   "core_flags": [
+    "D2"
+   ],
+   "key": "Deinterlacer Hi-Res",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause options",
+   "name": "Pause when OSD is open",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    25,
+    25
+   ],
+   "core_flags": [],
+   "key": "Pause options/Pause when OSD is open",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause options",
+   "name": "Dim video after 10s",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    26,
+    26
+   ],
+   "core_flags": [],
+   "key": "Pause options/Dim video after 10s",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "MCR1_20260418.rbf",
+  "rbf_md5": "54ab02152569b7284db0ec40b39731ba",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:31:40",
+  "confstr_sha1": "28b7f1ac65228b649e03e6756d1174811176cf24"
+ },
+ "buttons": {
+  "names": [
+   "Fire A",
+   "Fire B",
+   "Fire C",
+   "Fire D",
+   "Fire E",
+   "Fire F",
+   "Start 1P",
+   " Start 2P",
+   "Coin",
+   "Pause"
+  ],
+  "pad": [
+   "A",
+   "B",
+   "X",
+   "Y",
+   "",
+   "",
+   "Start",
+   "Select",
+   "R",
+   "L"
+  ],
+  "pos": []
+ },
+ "dips": true
+}

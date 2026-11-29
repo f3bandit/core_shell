@@ -1,0 +1,128 @@
+{
+ "coreshell_profile": 1,
+ "system": "tiamc1",
+ "variant": "arcade",
+ "name": "TIAMC1",
+ "rbf": "_Arcade/cores/TIAMC1",
+ "setname": null,
+ "core_name": "TIA-MC1",
+ "config_file": "TIA-MC1.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/TIA-MC1",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "toggle",
+   "page": 0,
+   "flags": []
+  },
+  {
+   "name": "Reset and close OSD",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    1,
+    2
+   ],
+   "core_flags": [],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Stereo Mix",
+   "values": [
+    "None",
+    "25%",
+    "50%",
+    "100%"
+   ],
+   "default": "None",
+   "bits": [
+    3,
+    4
+   ],
+   "core_flags": [],
+   "key": "Stereo Mix",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Analog Input",
+   "values": [
+    "Joystick",
+    "Paddle",
+    "Spinner"
+   ],
+   "default": "Joystick",
+   "bits": [
+    5,
+    6
+   ],
+   "core_flags": [],
+   "key": "Analog Input",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Invert Axis",
+   "values": [
+    "Yes",
+    "No"
+   ],
+   "default": "Yes",
+   "bits": [
+    7,
+    7
+   ],
+   "core_flags": [],
+   "key": "Invert Axis",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "TIAMC1_20240525.rbf",
+  "rbf_md5": "b1150c49682117c1bdefffe961238b9b",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:40:53",
+  "confstr_sha1": "4aec3ef0eb9a64386e93c8c8811631c639e0b3c2"
+ },
+ "buttons": {
+  "names": [
+   "Button 1",
+   "Button 2",
+   "Coin/Start"
+  ],
+  "pad": [],
+  "pos": []
+ }
+}

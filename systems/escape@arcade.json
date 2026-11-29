@@ -1,0 +1,341 @@
+{
+ "coreshell_profile": 1,
+ "system": "escape",
+ "variant": "arcade",
+ "name": "Escape",
+ "rbf": "_Arcade/cores/Escape",
+ "setname": null,
+ "core_name": "ESCAPE",
+ "config_file": "ESCAPE.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/ESCAPE",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Save NVRAM",
+   "bits": [
+    33,
+    33
+   ],
+   "kind": "toggle",
+   "page": 0,
+   "flags": []
+  },
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "Video",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    121,
+    122
+   ],
+   "core_flags": [],
+   "key": "Video/Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video",
+   "name": "Rotate",
+   "values": [
+    "No",
+    "CCW",
+    "CW"
+   ],
+   "default": "No",
+   "bits": [
+    15,
+    16
+   ],
+   "core_flags": [],
+   "key": "Video/Rotate",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video",
+   "name": "Flip 180",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    17,
+    17
+   ],
+   "core_flags": [],
+   "key": "Video/Flip 180",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    3,
+    5
+   ],
+   "core_flags": [],
+   "key": "Video/Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video",
+   "name": "CRT H Adjust",
+   "values": [
+    "0",
+    "+1",
+    "+2",
+    "+3",
+    "+4",
+    "+5",
+    "+6",
+    "+7",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    24,
+    27
+   ],
+   "core_flags": [],
+   "key": "Video/CRT H Adjust",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video",
+   "name": "CRT V Adjust",
+   "values": [
+    "0",
+    "+1",
+    "+2",
+    "+3",
+    "+4",
+    "+5",
+    "+6",
+    "+7",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    28,
+    31
+   ],
+   "core_flags": [],
+   "key": "Video/CRT V Adjust",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio",
+   "name": "Music Volume",
+   "values": [
+    "7",
+    "6",
+    "5",
+    "4",
+    "3",
+    "2",
+    "1",
+    "0"
+   ],
+   "default": "7",
+   "bits": [
+    9,
+    11
+   ],
+   "core_flags": [],
+   "key": "Audio/Music Volume",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio",
+   "name": "Speech Volume",
+   "values": [
+    "7",
+    "6",
+    "5",
+    "4",
+    "3",
+    "2",
+    "1",
+    "0"
+   ],
+   "default": "7",
+   "bits": [
+    12,
+    14
+   ],
+   "core_flags": [],
+   "key": "Audio/Speech Volume",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause options",
+   "name": "Pause when OSD is open",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    18,
+    18
+   ],
+   "core_flags": [],
+   "key": "Pause options/Pause when OSD is open",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause options",
+   "name": "Dim video after 10s",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    20,
+    20
+   ],
+   "core_flags": [],
+   "key": "Pause options/Dim video after 10s",
+   "mgl_ok": true
+  },
+  {
+   "page": "Debug",
+   "name": "ROM Shadow 0x54000",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    8,
+    8
+   ],
+   "core_flags": [],
+   "key": "Debug/ROM Shadow 0x54000",
+   "mgl_ok": true
+  },
+  {
+   "page": "Debug",
+   "name": "Skip Self-Test",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    7,
+    7
+   ],
+   "core_flags": [],
+   "key": "Debug/Skip Self-Test",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Autosave NVRAM",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    32,
+    32
+   ],
+   "core_flags": [],
+   "key": "Autosave NVRAM",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Service Mode",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    6,
+    6
+   ],
+   "core_flags": [],
+   "key": "Service Mode",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "Escape_20261019.rbf",
+  "rbf_md5": "89ee9e2ef8d2a92fc6cd7a6babc6972f",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:28:16",
+  "confstr_sha1": "570932b931c101a86a9b7e6a3ffe3234ff1a8faa"
+ },
+ "buttons": {
+  "names": [
+   "Jump",
+   "Fire",
+   "Duck",
+   "Bomb",
+   "Start",
+   "Coin",
+   "Pause"
+  ],
+  "pad": [
+   "Y",
+   "B",
+   "A",
+   "X",
+   "Start",
+   "Select",
+   "L"
+  ],
+  "pos": []
+ }
+}

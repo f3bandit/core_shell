@@ -1,0 +1,327 @@
+{
+ "coreshell_profile": 1,
+ "system": "championbaseball",
+ "variant": "arcade",
+ "name": "ChampionBaseball",
+ "rbf": "_Arcade/cores/ChampionBaseball",
+ "setname": null,
+ "core_name": "CHAMPIONBASEBALL",
+ "config_file": "CHAMPIONBASEBALL.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/CHAMPIONBASEBALL",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "Video Options",
+   "name": "Aspect Ratio",
+   "values": [
+    "Original",
+    "Full screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    13,
+    14
+   ],
+   "core_flags": [],
+   "key": "Video Options/Aspect Ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Options",
+   "name": "Orientation",
+   "values": [
+    "Vert",
+    "Horz"
+   ],
+   "default": "Vert",
+   "bits": [
+    12,
+    12
+   ],
+   "core_flags": [],
+   "key": "Video Options/Orientation",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Options",
+   "name": "HDMI Flip",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    11,
+    11
+   ],
+   "core_flags": [],
+   "key": "Video Options/HDMI Flip",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Options",
+   "name": "CRT Flip",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    22,
+    22
+   ],
+   "core_flags": [],
+   "key": "Video Options/CRT Flip",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Options",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    15,
+    17
+   ],
+   "core_flags": [],
+   "key": "Video Options/Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause Options",
+   "name": "Pause when OSD is open",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    25,
+    25
+   ],
+   "core_flags": [],
+   "key": "Pause Options/Pause when OSD is open",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause Options",
+   "name": "Dim video after 10s",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    26,
+    26
+   ],
+   "core_flags": [],
+   "key": "Pause Options/Dim video after 10s",
+   "mgl_ok": true
+  },
+  {
+   "page": "High Score Options",
+   "name": "Autosave Hiscores",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    27,
+    27
+   ],
+   "core_flags": [],
+   "key": "High Score Options/Autosave Hiscores",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Options",
+   "name": "View",
+   "values": [
+    "Off",
+    "View 1",
+    "View 2",
+    "View 3",
+    "View 4",
+    "View 5",
+    "View 6",
+    "View 7"
+   ],
+   "default": "Off",
+   "bits": [
+    48,
+    50
+   ],
+   "core_flags": [
+    "H1"
+   ],
+   "key": "Game Options/View",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Options",
+   "name": "Backdrop",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    51,
+    51
+   ],
+   "core_flags": [
+    "H1"
+   ],
+   "key": "Game Options/Backdrop",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Options",
+   "name": "Overlay",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    52,
+    52
+   ],
+   "core_flags": [
+    "H1"
+   ],
+   "key": "Game Options/Overlay",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Options",
+   "name": "Bezel",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    53,
+    53
+   ],
+   "core_flags": [
+    "H1"
+   ],
+   "key": "Game Options/Bezel",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Options",
+   "name": "Control Panel",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    56,
+    56
+   ],
+   "core_flags": [
+    "H1"
+   ],
+   "key": "Game Options/Control Panel",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Options",
+   "name": "Side Art",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    54,
+    54
+   ],
+   "core_flags": [
+    "H1"
+   ],
+   "key": "Game Options/Side Art",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Options",
+   "name": "Zoom to Screen",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    55,
+    55
+   ],
+   "core_flags": [
+    "H1"
+   ],
+   "key": "Game Options/Zoom to Screen",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "ChampionBaseball_20261114.rbf",
+  "rbf_md5": "a8929f35d235c644517c53448d754c56",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:25:58",
+  "confstr_sha1": "9b1a148dea9988504c26d49502c30652d803bf30"
+ },
+ "buttons": {
+  "names": [
+   "Throw",
+   "Steal",
+   "Changes",
+   "Coin",
+   "Start 1P",
+   "Start 2P",
+   "Pause"
+  ],
+  "pad": [
+   "A",
+   "B",
+   "X",
+   "Select",
+   "Start",
+   "R",
+   "L"
+  ],
+  "pos": []
+ },
+ "dips": true
+}

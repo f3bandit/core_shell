@@ -1,0 +1,713 @@
+{
+ "coreshell_profile": 1,
+ "system": "blackwidow",
+ "variant": "arcade",
+ "name": "BlackWidow",
+ "rbf": "_Arcade/cores/BlackWidow",
+ "setname": null,
+ "core_name": "Black Widow",
+ "config_file": "Black Widow.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/Black Widow",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "Video Options",
+   "name": "Aspect ratio",
+   "values": [
+    "Optimized",
+    "Stretched",
+    "Pixel Perfect"
+   ],
+   "default": "Optimized",
+   "bits": [
+    14,
+    15
+   ],
+   "core_flags": [],
+   "key": "Video Options/Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Options",
+   "name": "120Hz (720p only)",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    25,
+    25
+   ],
+   "core_flags": [
+    "D3"
+   ],
+   "key": "Video Options/120Hz (720p only)",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Options",
+   "name": "Direct Video Scan Rate",
+   "values": [
+    "15 kHz",
+    "31 kHz"
+   ],
+   "default": "15 kHz",
+   "bits": [
+    115,
+    115
+   ],
+   "core_flags": [
+    "h0"
+   ],
+   "key": "Video Options/Direct Video Scan Rate",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Options",
+   "name": "Buffer Mode",
+   "values": [
+    "EOF + VBL",
+    "VBL",
+    "EOF"
+   ],
+   "default": "EOF + VBL",
+   "bits": [
+    39,
+    40
+   ],
+   "core_flags": [],
+   "key": "Video Options/Buffer Mode",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Options",
+   "name": "Profile",
+   "values": [
+    "80s Cruise Control",
+    "80s Overdrive",
+    "Neon Fever Dream",
+    "Pinktoe Tarantula",
+    "Custom 1",
+    "Custom 2",
+    "Off",
+    "A Touch of CRT"
+   ],
+   "default": "80s Cruise Control",
+   "bits": [
+    66,
+    68
+   ],
+   "core_flags": [],
+   "key": "Video Options/Profile",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Options",
+   "name": "Dot Scale",
+   "values": [
+    "Auto",
+    "Pixel",
+    "2x",
+    "2.5x"
+   ],
+   "default": "Auto",
+   "bits": [
+    28,
+    30
+   ],
+   "core_flags": [
+    "h7"
+   ],
+   "key": "Video Options/Dot Scale",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Options",
+   "name": "Tone Mapping",
+   "values": [
+    "Linear 2",
+    "Bright",
+    "Off",
+    "Linear 1"
+   ],
+   "default": "Linear 2",
+   "bits": [
+    37,
+    38
+   ],
+   "core_flags": [
+    "h7"
+   ],
+   "key": "Video Options/Tone Mapping",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Options",
+   "name": "Phosphor Decay",
+   "values": [
+    "Off",
+    "LUT A",
+    "LUT B",
+    "LUT C"
+   ],
+   "default": "Off",
+   "bits": [
+    55,
+    56
+   ],
+   "core_flags": [
+    "h7"
+   ],
+   "key": "Video Options/Phosphor Decay",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Options",
+   "name": "> Dot Scale",
+   "values": [
+    "Auto",
+    "Pixel",
+    "2x",
+    "2.5x"
+   ],
+   "default": "Auto",
+   "bits": [
+    69,
+    71
+   ],
+   "core_flags": [
+    "hD"
+   ],
+   "key": "Video Options/> Dot Scale",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Options",
+   "name": "> Tone Mapping",
+   "values": [
+    "Linear 2",
+    "Bright",
+    "Off",
+    "Linear 1"
+   ],
+   "default": "Linear 2",
+   "bits": [
+    72,
+    73
+   ],
+   "core_flags": [
+    "hD"
+   ],
+   "key": "Video Options/> Tone Mapping",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Options",
+   "name": "> Bloom Width",
+   "values": [
+    "Off",
+    "Thin",
+    "Tight",
+    "Soft",
+    "Normal",
+    "Broad",
+    "Wide-",
+    "Wide"
+   ],
+   "default": "Off",
+   "bits": [
+    74,
+    76
+   ],
+   "core_flags": [
+    "hD"
+   ],
+   "key": "Video Options/> Bloom Width",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Options",
+   "name": "> Bloom Curve",
+   "values": [
+    "Minimal",
+    "Min+",
+    "Mild",
+    "Mild+",
+    "Moderate",
+    "Mod+",
+    "Strong-",
+    "Strong"
+   ],
+   "default": "Minimal",
+   "bits": [
+    77,
+    79
+   ],
+   "core_flags": [
+    "hD",
+    "D5"
+   ],
+   "key": "Video Options/> Bloom Curve",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Options",
+   "name": "> Halo",
+   "values": [
+    "Off",
+    "0.25x",
+    "0.33x",
+    "0.5x",
+    "0.75x",
+    "1.0x",
+    "1.25x",
+    "1.5x"
+   ],
+   "default": "Off",
+   "bits": [
+    80,
+    82
+   ],
+   "core_flags": [
+    "hD"
+   ],
+   "key": "Video Options/> Halo",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Options",
+   "name": "> Halo Spread",
+   "values": [
+    "Original",
+    "Wide 1",
+    "Wide 2",
+    "Wide 3"
+   ],
+   "default": "Original",
+   "bits": [
+    83,
+    84
+   ],
+   "core_flags": [
+    "hD",
+    "D6"
+   ],
+   "key": "Video Options/> Halo Spread",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Options",
+   "name": "> Phosphor Decay",
+   "values": [
+    "Off",
+    "LUT A",
+    "LUT B",
+    "LUT C"
+   ],
+   "default": "Off",
+   "bits": [
+    85,
+    86
+   ],
+   "core_flags": [
+    "hD"
+   ],
+   "key": "Video Options/> Phosphor Decay",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Options",
+   "name": "> Color Space",
+   "values": [
+    "Off",
+    "Amp709"
+   ],
+   "default": "Off",
+   "bits": [
+    87,
+    87
+   ],
+   "core_flags": [
+    "hD"
+   ],
+   "key": "Video Options/> Color Space",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Options",
+   "name": "> Color Channels",
+   "values": [
+    "RGB",
+    "RBG",
+    "GRB",
+    "GBR",
+    "BRG",
+    "BGR",
+    "B/W",
+    "Toe"
+   ],
+   "default": "RGB",
+   "bits": [
+    88,
+    90
+   ],
+   "core_flags": [
+    "hD"
+   ],
+   "key": "Video Options/> Color Channels",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Options",
+   "name": "> Slot Mask",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    91,
+    91
+   ],
+   "core_flags": [
+    "hD"
+   ],
+   "key": "Video Options/> Slot Mask",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Options",
+   "name": "> Dot Scale",
+   "values": [
+    "Auto",
+    "Pixel",
+    "2x",
+    "2.5x"
+   ],
+   "default": "Auto",
+   "bits": [
+    92,
+    94
+   ],
+   "core_flags": [
+    "hE"
+   ],
+   "key": "Video Options/> Dot Scale #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Options",
+   "name": "> Tone Mapping",
+   "values": [
+    "Linear 2",
+    "Bright",
+    "Off",
+    "Linear 1"
+   ],
+   "default": "Linear 2",
+   "bits": [
+    95,
+    96
+   ],
+   "core_flags": [
+    "hE"
+   ],
+   "key": "Video Options/> Tone Mapping #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Options",
+   "name": "> Bloom Width",
+   "values": [
+    "Off",
+    "Thin",
+    "Tight",
+    "Soft",
+    "Normal",
+    "Broad",
+    "Wide-",
+    "Wide"
+   ],
+   "default": "Off",
+   "bits": [
+    97,
+    99
+   ],
+   "core_flags": [
+    "hE"
+   ],
+   "key": "Video Options/> Bloom Width #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Options",
+   "name": "> Bloom Curve",
+   "values": [
+    "Minimal",
+    "Min+",
+    "Mild",
+    "Mild+",
+    "Moderate",
+    "Mod+",
+    "Strong-",
+    "Strong"
+   ],
+   "default": "Minimal",
+   "bits": [
+    100,
+    102
+   ],
+   "core_flags": [
+    "hE",
+    "D5"
+   ],
+   "key": "Video Options/> Bloom Curve #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Options",
+   "name": "> Halo",
+   "values": [
+    "Off",
+    "0.25x",
+    "0.33x",
+    "0.5x",
+    "0.75x",
+    "1.0x",
+    "1.25x",
+    "1.5x"
+   ],
+   "default": "Off",
+   "bits": [
+    103,
+    105
+   ],
+   "core_flags": [
+    "hE"
+   ],
+   "key": "Video Options/> Halo #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Options",
+   "name": "> Halo Spread",
+   "values": [
+    "Original",
+    "Wide 1",
+    "Wide 2",
+    "Wide 3"
+   ],
+   "default": "Original",
+   "bits": [
+    106,
+    107
+   ],
+   "core_flags": [
+    "hE",
+    "D6"
+   ],
+   "key": "Video Options/> Halo Spread #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Options",
+   "name": "> Phosphor Decay",
+   "values": [
+    "Off",
+    "LUT A",
+    "LUT B",
+    "LUT C"
+   ],
+   "default": "Off",
+   "bits": [
+    108,
+    109
+   ],
+   "core_flags": [
+    "hE"
+   ],
+   "key": "Video Options/> Phosphor Decay #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Options",
+   "name": "> Color Space",
+   "values": [
+    "Off",
+    "Amp709"
+   ],
+   "default": "Off",
+   "bits": [
+    110,
+    110
+   ],
+   "core_flags": [
+    "hE"
+   ],
+   "key": "Video Options/> Color Space #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Options",
+   "name": "> Color Channels",
+   "values": [
+    "RGB",
+    "RBG",
+    "GRB",
+    "GBR",
+    "BRG",
+    "BGR",
+    "B/W",
+    "Toe"
+   ],
+   "default": "RGB",
+   "bits": [
+    111,
+    113
+   ],
+   "core_flags": [
+    "hE"
+   ],
+   "key": "Video Options/> Color Channels #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Options",
+   "name": "> Slot Mask",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    114,
+    114
+   ],
+   "core_flags": [
+    "hE"
+   ],
+   "key": "Video Options/> Slot Mask #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "",
+   "name": "Fire Controls",
+   "values": [
+    "Normal",
+    "P2 Controller"
+   ],
+   "default": "Normal",
+   "bits": [
+    6,
+    6
+   ],
+   "core_flags": [
+    "h2"
+   ],
+   "key": "Fire Controls",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Autosave Hiscores",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    27,
+    27
+   ],
+   "core_flags": [
+    "H1"
+   ],
+   "key": "Autosave Hiscores",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause options",
+   "name": "Pause when OSD is open",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    116,
+    116
+   ],
+   "core_flags": [],
+   "key": "Pause options/Pause when OSD is open",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause options",
+   "name": "Dim video after 10s",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    117,
+    117
+   ],
+   "core_flags": [],
+   "key": "Pause options/Dim video after 10s",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "BlackWidow_20260717.rbf",
+  "rbf_md5": "02802b10faeffb431917a3f29f2af970",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:24:17",
+  "confstr_sha1": "0affb1b8bcc97c1ea99746aec8d0cc8c357226d9"
+ },
+ "buttons": {
+  "names": [
+   "Fire Right",
+   "Fire Left",
+   "Fire Up",
+   "Fire Down",
+   "Start 1",
+   "Start 2",
+   "Coin",
+   "Pause",
+   "Aux Coin"
+  ],
+  "pad": [
+   "A",
+   "Y",
+   "X",
+   "B",
+   "Start",
+   "Select",
+   "R",
+   "L"
+  ],
+  "pos": []
+ },
+ "dips": true
+}

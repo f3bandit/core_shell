@@ -1,0 +1,334 @@
+{
+ "coreshell_profile": 1,
+ "system": "tnkiii",
+ "variant": "arcade",
+ "name": "TNKIII",
+ "rbf": "_Arcade/cores/TNKIII",
+ "setname": null,
+ "core_name": "SNK_TripleZ80",
+ "config_file": "SNK_TripleZ80.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/SNK_TripleZ80",
+ "rom": {
+  "index": 0,
+  "type": "f",
+  "exts": [
+   "TNK",
+   "III",
+   ".mr",
+   "a"
+  ]
+ },
+ "slots": [
+  {
+   "index": 0,
+   "type": "f",
+   "exts": [
+    "TNK",
+    "III",
+    ".mr",
+    "a"
+   ],
+   "label": ""
+  }
+ ],
+ "files": [
+  {
+   "index": 0,
+   "type": "f",
+   "exts": [
+    "TNK",
+    "III",
+    ".mr",
+    "a"
+   ],
+   "label": "",
+   "page": 0,
+   "flags": [
+    "DE"
+   ],
+   "remember_dir": false
+  }
+ ],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "toggle",
+   "page": 0,
+   "flags": []
+  },
+  {
+   "name": "Reset and close OSD",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "Screen Settings",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    8,
+    9
+   ],
+   "core_flags": [],
+   "key": "Screen Settings/Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Screen Settings",
+   "name": "Orientation",
+   "values": [
+    "Horz.",
+    "Vert."
+   ],
+   "default": "Horz.",
+   "bits": [
+    10,
+    10
+   ],
+   "core_flags": [],
+   "key": "Screen Settings/Orientation",
+   "mgl_ok": true
+  },
+  {
+   "page": "Screen Settings",
+   "name": "Rotate CCW",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    11,
+    11
+   ],
+   "core_flags": [],
+   "key": "Screen Settings/Rotate CCW",
+   "mgl_ok": true
+  },
+  {
+   "page": "Screen Settings",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    4,
+    6
+   ],
+   "core_flags": [],
+   "key": "Screen Settings/Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "Other Settings",
+   "name": "VGA Scaler",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    14,
+    14
+   ],
+   "core_flags": [],
+   "key": "Other Settings/VGA Scaler",
+   "mgl_ok": true
+  },
+  {
+   "page": "Other Settings",
+   "name": "Flip",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    15,
+    15
+   ],
+   "core_flags": [],
+   "key": "Other Settings/Flip",
+   "mgl_ok": true
+  },
+  {
+   "page": "Other Settings",
+   "name": "Side Layer",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    16,
+    16
+   ],
+   "core_flags": [],
+   "key": "Other Settings/Side Layer",
+   "mgl_ok": true
+  },
+  {
+   "page": "Other Settings",
+   "name": "Back Layer",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    17,
+    17
+   ],
+   "core_flags": [],
+   "key": "Other Settings/Back Layer",
+   "mgl_ok": true
+  },
+  {
+   "page": "Other Settings",
+   "name": "Front Layer",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    18,
+    18
+   ],
+   "core_flags": [],
+   "key": "Other Settings/Front Layer",
+   "mgl_ok": true
+  },
+  {
+   "page": "SNAC & GRS Super JoyStick",
+   "name": "DB15 Devices",
+   "values": [
+    "Off",
+    "OnlyP1",
+    "OnlyP2",
+    "P1&P2"
+   ],
+   "default": "Off",
+   "bits": [
+    20,
+    21
+   ],
+   "core_flags": [],
+   "key": "SNAC & GRS Super JoyStick/DB15 Devices",
+   "mgl_ok": true
+  },
+  {
+   "page": "SNAC & GRS Super JoyStick",
+   "name": "Native LS-30 Adapter",
+   "values": [
+    "Off",
+    "OnlyP1",
+    "OnlyP2",
+    "P1&P2"
+   ],
+   "default": "Off",
+   "bits": [
+    22,
+    23
+   ],
+   "core_flags": [],
+   "key": "SNAC & GRS Super JoyStick/Native LS-30 Adapter",
+   "mgl_ok": true
+  },
+  {
+   "page": "SNAC & GRS Super JoyStick",
+   "name": "Use GRS Super JoyStick (Keystroke Mode)",
+   "values": [
+    " Off",
+    " On"
+   ],
+   "default": " Off",
+   "bits": [
+    24,
+    24
+   ],
+   "core_flags": [],
+   "key": "SNAC & GRS Super JoyStick/Use GRS Super JoyStick (Keystroke Mode)",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Rotary Speed",
+   "values": [
+    "Normal",
+    "Slow",
+    "Fast",
+    "Very Fast"
+   ],
+   "default": "Normal",
+   "bits": [
+    29,
+    30
+   ],
+   "core_flags": [
+    "H1"
+   ],
+   "key": "Rotary Speed",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "TNKIII_20240615.rbf",
+  "rbf_md5": "9db7b796d4191006b2532be3fa861fdb",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:40:58",
+  "confstr_sha1": "1370ea3be31ce1e40b2bbfaff017774547488065"
+ },
+ "buttons": {
+  "names": [
+   "PUSH1",
+   "PUSH2",
+   "Start1",
+   "Coin",
+   "Rotate Left",
+   "Rotate Right",
+   "Service",
+   "Pause"
+  ],
+  "pad": [
+   "A",
+   "B",
+   "Start",
+   "C",
+   "L",
+   "R",
+   "X",
+   "Y",
+   "Z"
+  ],
+  "pos": []
+ },
+ "dips": true
+}

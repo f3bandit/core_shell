@@ -1,0 +1,161 @@
+{
+ "coreshell_profile": 1,
+ "system": "starforce",
+ "variant": "arcade",
+ "name": "Starforce",
+ "rbf": "_Arcade/cores/Starforce",
+ "setname": null,
+ "core_name": "StarForce",
+ "config_file": "StarForce_v6.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/StarForce",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset and close OSD",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect Ratio",
+   "values": [
+    "Original",
+    "Wide"
+   ],
+   "default": "Original",
+   "bits": [
+    1,
+    1
+   ],
+   "core_flags": [
+    "HF"
+   ],
+   "key": "Aspect Ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Orientation",
+   "values": [
+    "Vert",
+    "Horz"
+   ],
+   "default": "Vert",
+   "bits": [
+    2,
+    2
+   ],
+   "core_flags": [
+    "HF"
+   ],
+   "key": "Orientation",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Flip Screen",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    7,
+    7
+   ],
+   "core_flags": [],
+   "key": "Flip Screen",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Pause",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    8,
+    8
+   ],
+   "core_flags": [],
+   "key": "Pause",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    3,
+    5
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Invincibility",
+   "values": [
+    "OFF",
+    "ON"
+   ],
+   "default": "OFF",
+   "bits": [
+    6,
+    6
+   ],
+   "core_flags": [],
+   "key": "Invincibility",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "Starforce_20260418.rbf",
+  "rbf_md5": "6e220f3b23fc4aa26aa52d41fc0cea17",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:40:35",
+  "confstr_sha1": "0ac6940067eda7f8e618bc28992a4c0068612bf0"
+ },
+ "buttons": {
+  "names": [
+   "Fire",
+   "Start 1P",
+   "Coin",
+   "Pause",
+   "Start 2P"
+  ],
+  "pad": [
+   "A",
+   "Start",
+   "Select",
+   "L",
+   "R"
+  ],
+  "pos": []
+ },
+ "dips": true
+}

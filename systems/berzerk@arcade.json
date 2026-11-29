@@ -1,0 +1,260 @@
+{
+ "coreshell_profile": 1,
+ "system": "berzerk",
+ "variant": "arcade",
+ "name": "Berzerk",
+ "rbf": "_Arcade/cores/Berzerk",
+ "setname": null,
+ "core_name": "A.BERZERK",
+ "config_file": "A.BERZERK.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/A.BERZERK",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    14,
+    15
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    3,
+    5
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Bonus Life",
+   "values": [
+    "None",
+    "5000",
+    "10000",
+    "5000 and 10000"
+   ],
+   "default": "None",
+   "bits": [
+    8,
+    9
+   ],
+   "core_flags": [],
+   "key": "Bonus Life",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Language",
+   "values": [
+    "English",
+    "German",
+    "French",
+    "Spanish"
+   ],
+   "default": "English",
+   "bits": [
+    10,
+    11
+   ],
+   "core_flags": [],
+   "key": "Language",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Cabinet",
+   "values": [
+    "Upright",
+    "Cocktail"
+   ],
+   "default": "Upright",
+   "bits": [
+    12,
+    12
+   ],
+   "core_flags": [],
+   "key": "Cabinet",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Color Test",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    13,
+    13
+   ],
+   "core_flags": [],
+   "key": "Color Test",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Input Test",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    17,
+    17
+   ],
+   "core_flags": [],
+   "key": "Input Test",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Crosshair Pattern",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    18,
+    18
+   ],
+   "core_flags": [],
+   "key": "Crosshair Pattern",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Color Mode",
+   "values": [
+    "Bright",
+    "Dark"
+   ],
+   "default": "Bright",
+   "bits": [
+    16,
+    16
+   ],
+   "core_flags": [],
+   "key": "Color Mode",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Autosave Hiscores",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    27,
+    27
+   ],
+   "core_flags": [],
+   "key": "Autosave Hiscores",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause options",
+   "name": "Pause when OSD is open",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    25,
+    25
+   ],
+   "core_flags": [],
+   "key": "Pause options/Pause when OSD is open",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause options",
+   "name": "Dim video after 10s",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    26,
+    26
+   ],
+   "core_flags": [],
+   "key": "Pause options/Dim video after 10s",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "Berzerk_20240714.rbf",
+  "rbf_md5": "589a0cf0c9854e935c5ad2f608cea6da",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:24:13",
+  "confstr_sha1": "734689b4801c5ee9e8f821b766ba885ef75f639e"
+ },
+ "buttons": {
+  "names": [
+   "Fire",
+   "Start 1P",
+   "Start 2P",
+   "Coin",
+   "Pause"
+  ],
+  "pad": [
+   "A",
+   "Start",
+   "Select",
+   "R",
+   "L"
+  ],
+  "pos": []
+ }
+}

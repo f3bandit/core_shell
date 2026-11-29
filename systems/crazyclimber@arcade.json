@@ -1,0 +1,119 @@
+{
+ "coreshell_profile": 1,
+ "system": "crazyclimber",
+ "variant": "arcade",
+ "name": "CrazyClimber",
+ "rbf": "_Arcade/cores/CrazyClimber",
+ "setname": null,
+ "core_name": "A.CCLIMB",
+ "config_file": "A.CCLIMB.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/A.CCLIMB",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    19,
+    20
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    3,
+    5
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Right Hand",
+   "values": [
+    "Buttons",
+    "Second Joystick"
+   ],
+   "default": "Buttons",
+   "bits": [
+    6,
+    6
+   ],
+   "core_flags": [],
+   "key": "Right Hand",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "CrazyClimber_20260520.rbf",
+  "rbf_md5": "7c8011a94008da875fb0ef0803a7a3fa",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:26:36",
+  "confstr_sha1": "1be6df337106b13bf0b0215c1f9645b105f7c932"
+ },
+ "buttons": {
+  "names": [
+   "R Right",
+   "R Left",
+   "R Down",
+   "R Up",
+   "Start 1P",
+   "Start 2P",
+   "Coin"
+  ],
+  "pad": [
+   "A",
+   "Y",
+   "B",
+   "X",
+   "Start",
+   "Select",
+   "R"
+  ],
+  "pos": []
+ },
+ "dips": true
+}

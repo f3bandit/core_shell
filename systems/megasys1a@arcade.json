@@ -1,0 +1,589 @@
+{
+ "coreshell_profile": 1,
+ "system": "megasys1a",
+ "variant": "arcade",
+ "name": "MegaSys1_A",
+ "rbf": "_Arcade/cores/MegaSys1_A",
+ "setname": null,
+ "core_name": "MegaSys1_A",
+ "config_file": "MegaSys1_A.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/MegaSys1_A",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "Video Settings",
+   "name": "Aspect Ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    8,
+    9
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Aspect Ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Orientation",
+   "values": [
+    "Horz",
+    "Vert"
+   ],
+   "default": "Horz",
+   "bits": [
+    3,
+    3
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Orientation",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%",
+    "CRT 100%"
+   ],
+   "default": "None",
+   "bits": [
+    4,
+    6
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Force Scandoubler",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    10,
+    10
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Force Scandoubler",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Video Mode",
+   "values": [
+    "NTSC",
+    "PAL"
+   ],
+   "default": "NTSC",
+   "bits": [
+    7,
+    7
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Video Mode",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Video Signal",
+   "values": [
+    "RGBS/YPbPr",
+    "Y/C"
+   ],
+   "default": "RGBS/YPbPr",
+   "bits": [
+    22,
+    22
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Video Signal",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Refresh Rate",
+   "values": [
+    "Native",
+    "NTSC"
+   ],
+   "default": "Native",
+   "bits": [
+    19,
+    19
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Refresh Rate",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "H-sync Pos Adj",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    24,
+    27
+   ],
+   "core_flags": [],
+   "key": "Video Settings/H-sync Pos Adj",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "V-sync Pos Adj",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    28,
+    31
+   ],
+   "core_flags": [],
+   "key": "Video Settings/V-sync Pos Adj",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "H-sync Width Adj",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    56,
+    59
+   ],
+   "core_flags": [],
+   "key": "Video Settings/H-sync Width Adj",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "V-sync Width Adj",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    60,
+    63
+   ],
+   "core_flags": [],
+   "key": "Video Settings/V-sync Width Adj",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Settings",
+   "name": "Audio Mix",
+   "values": [
+    "Mono",
+    "Stereo"
+   ],
+   "default": "Mono",
+   "bits": [
+    12,
+    12
+   ],
+   "core_flags": [],
+   "key": "Audio Settings/Audio Mix",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Settings",
+   "name": "ADPCM-0 Volume",
+   "values": [
+    "Default",
+    "50%",
+    "75%",
+    "Off"
+   ],
+   "default": "Default",
+   "bits": [
+    43,
+    44
+   ],
+   "core_flags": [],
+   "key": "Audio Settings/ADPCM-0 Volume",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Settings",
+   "name": "ADPCM-1 Volume",
+   "values": [
+    "Default",
+    "50%",
+    "75%",
+    "Off"
+   ],
+   "default": "Default",
+   "bits": [
+    45,
+    46
+   ],
+   "core_flags": [],
+   "key": "Audio Settings/ADPCM-1 Volume",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Settings",
+   "name": "OPM Volume",
+   "values": [
+    "Default",
+    "50%",
+    "25%",
+    "Off"
+   ],
+   "default": "Default",
+   "bits": [
+    47,
+    48
+   ],
+   "core_flags": [],
+   "key": "Audio Settings/OPM Volume",
+   "mgl_ok": true
+  },
+  {
+   "page": "Core Options",
+   "name": "Swap P1/P2 Joystick",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    49,
+    49
+   ],
+   "core_flags": [],
+   "key": "Core Options/Swap P1/P2 Joystick",
+   "mgl_ok": true
+  },
+  {
+   "page": "Core Options",
+   "name": "68k Freq.",
+   "values": [
+    "6Mhz",
+    "7.2MHz"
+   ],
+   "default": "6Mhz",
+   "bits": [
+    15,
+    15
+   ],
+   "core_flags": [],
+   "key": "Core Options/68k Freq.",
+   "mgl_ok": true
+  },
+  {
+   "page": "Core Options",
+   "name": "P1 Reserve 1",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    32,
+    32
+   ],
+   "core_flags": [],
+   "key": "Core Options/P1 Reserve 1",
+   "mgl_ok": true
+  },
+  {
+   "page": "Core Options",
+   "name": "P1 Reserve 2",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    33,
+    33
+   ],
+   "core_flags": [],
+   "key": "Core Options/P1 Reserve 2",
+   "mgl_ok": true
+  },
+  {
+   "page": "Core Options",
+   "name": "P1 Reserve 3",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    34,
+    34
+   ],
+   "core_flags": [],
+   "key": "Core Options/P1 Reserve 3",
+   "mgl_ok": true
+  },
+  {
+   "page": "Core Options",
+   "name": "P1 Reserve 4",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    35,
+    35
+   ],
+   "core_flags": [],
+   "key": "Core Options/P1 Reserve 4",
+   "mgl_ok": true
+  },
+  {
+   "page": "Core Options",
+   "name": "P2 Reserve 1",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    36,
+    36
+   ],
+   "core_flags": [],
+   "key": "Core Options/P2 Reserve 1",
+   "mgl_ok": true
+  },
+  {
+   "page": "Core Options",
+   "name": "P2 Reserve 2",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    37,
+    37
+   ],
+   "core_flags": [],
+   "key": "Core Options/P2 Reserve 2",
+   "mgl_ok": true
+  },
+  {
+   "page": "Core Options",
+   "name": "P2 Reserve 3",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    38,
+    38
+   ],
+   "core_flags": [],
+   "key": "Core Options/P2 Reserve 3",
+   "mgl_ok": true
+  },
+  {
+   "page": "Core Options",
+   "name": "P2 Reserve 4",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    39,
+    39
+   ],
+   "core_flags": [],
+   "key": "Core Options/P2 Reserve 4",
+   "mgl_ok": true
+  },
+  {
+   "page": "Core Options",
+   "name": "Unknown",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    40,
+    40
+   ],
+   "core_flags": [],
+   "key": "Core Options/Unknown",
+   "mgl_ok": false
+  },
+  {
+   "page": "Core Options",
+   "name": "Unknown",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    41,
+    41
+   ],
+   "core_flags": [],
+   "key": "Core Options/Unknown #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "Core Options",
+   "name": "Unknown",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    42,
+    42
+   ],
+   "core_flags": [],
+   "key": "Core Options/Unknown #3",
+   "mgl_ok": false
+  },
+  {
+   "page": "",
+   "name": "Pause OSD",
+   "values": [
+    "Off",
+    "When Open"
+   ],
+   "default": "Off",
+   "bits": [
+    20,
+    20
+   ],
+   "core_flags": [],
+   "key": "Pause OSD",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Dim Video",
+   "values": [
+    "Off",
+    "10s"
+   ],
+   "default": "Off",
+   "bits": [
+    21,
+    21
+   ],
+   "core_flags": [],
+   "key": "Dim Video",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "MegaSys1_A_20240106.rbf",
+  "rbf_md5": "629a8904f9159d832e336980411c892f",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T06:53:36",
+  "confstr_sha1": "56063cb9c6f01c0ae99eb75bfbbcdbeb83f0de6e"
+ },
+ "dips": true
+}

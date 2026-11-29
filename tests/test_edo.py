@@ -40,6 +40,25 @@ class ProfileSources(unittest.TestCase):
             self.db.trace_source('_Console/SNES_20260823.rbf', {'url': url, 'md5': 'x'})
         self.assertEqual(tried, [('f3bandit', 'EdoTensei_SNES_MiSTer')])
 
+    def test_arcade_cores_from_their_forks(self):
+        with tempfile.TemporaryDirectory() as d:
+            lst = os.path.join(d, 'edo_forks.txt')
+            with open(lst, 'w') as f:
+                f.write('EdoTensei_NES_MiSTer master\nEdoTensei_Arcade-Defender_MiSTer master\n'
+                        'EdoTensei_Arcade-Alpha68k_MiSTer master\nEdoTensei_Arcade-Arkanoid_MISTer master\n'
+                        'EdoTensei_Arcade-CV1k main\n')
+            repos = self.db.arcade_repos(lst)
+        self.assertEqual(repos, {'defender': 'EdoTensei_Arcade-Defender_MiSTer', 'alpha68k': 'EdoTensei_Arcade-Alpha68k_MiSTer',
+                                 'arkanoid': 'EdoTensei_Arcade-Arkanoid_MISTer', 'cv1k': 'EdoTensei_Arcade-CV1k'})
+        self.assertEqual(self.db.arcade_candidates('Defender_20260714.rbf', repos), [('f3bandit', 'EdoTensei_Arcade-Defender_MiSTer')])
+        self.assertEqual(self.db.arcade_candidates('Alpha68kMD_20261125.rbf', repos), [('f3bandit', 'EdoTensei_Arcade-Alpha68k_MiSTer')])
+        self.assertEqual(self.db.arcade_candidates('jtcps1_20261101.rbf', repos), [])
+        tried = []
+        with mock.patch.object(self.db, 'arcade_repos', return_value=repos), \
+             mock.patch.object(self.db, 'clone', side_effect=lambda o, r: tried.append((o, r))):
+            self.db.trace_source('_Arcade/cores/Defender_20260714.rbf', {'url': None, 'md5': 'x'})
+        self.assertEqual(tried, [('f3bandit', 'EdoTensei_Arcade-Defender_MiSTer')])    # (never Defender_MiSTer)
+
 
 class Sync(unittest.TestCase):
     def setUp(self):

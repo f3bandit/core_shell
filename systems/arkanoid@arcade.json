@@ -1,0 +1,315 @@
+{
+ "coreshell_profile": 1,
+ "system": "arkanoid",
+ "variant": "arcade",
+ "name": "Arkanoid",
+ "rbf": "_Arcade/cores/Arkanoid",
+ "setname": null,
+ "core_name": "A.ARKANOID",
+ "config_file": "A.ARKANOID.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/A.ARKANOID",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Pad Control",
+   "values": [
+    "Kbd/Joy/Mouse",
+    "Spinner"
+   ],
+   "default": "Kbd/Joy/Mouse",
+   "bits": [
+    20,
+    20
+   ],
+   "core_flags": [
+    "D1"
+   ],
+   "key": "Pad Control",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Spinner Resolution",
+   "values": [
+    "High",
+    "Medium",
+    "Low"
+   ],
+   "default": "High",
+   "bits": [
+    18,
+    19
+   ],
+   "core_flags": [
+    "D1"
+   ],
+   "key": "Spinner Resolution",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "SNAC Spinner",
+   "values": [
+    "Disable",
+    "Enable"
+   ],
+   "default": "Disable",
+   "bits": [
+    1,
+    1
+   ],
+   "core_flags": [],
+   "key": "SNAC Spinner",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Autosave Hiscores",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    27,
+    27
+   ],
+   "core_flags": [
+    "H2"
+   ],
+   "key": "Autosave Hiscores",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Game Speed",
+   "values": [
+    "Native",
+    "60Hz Adjust"
+   ],
+   "default": "Native",
+   "bits": [
+    21,
+    21
+   ],
+   "core_flags": [],
+   "key": "Game Speed",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Options",
+   "name": "Aspect Ratio",
+   "values": [
+    "Original",
+    "Full screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    13,
+    14
+   ],
+   "core_flags": [],
+   "key": "Video Options/Aspect Ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Options",
+   "name": "Orientation",
+   "values": [
+    "Vert",
+    "Horz"
+   ],
+   "default": "Vert",
+   "bits": [
+    12,
+    12
+   ],
+   "core_flags": [],
+   "key": "Video Options/Orientation",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Options",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    15,
+    17
+   ],
+   "core_flags": [],
+   "key": "Video Options/Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "Sound Options",
+   "name": "Sound chip",
+   "values": [
+    "YM2149",
+    "AY-3-8910"
+   ],
+   "default": "YM2149",
+   "bits": [
+    11,
+    11
+   ],
+   "core_flags": [],
+   "key": "Sound Options/Sound chip",
+   "mgl_ok": true
+  },
+  {
+   "page": "Sound Options",
+   "name": "Volume boost",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    10,
+    10
+   ],
+   "core_flags": [],
+   "key": "Sound Options/Volume boost",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause Options",
+   "name": "Pause when OSD is open",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    25,
+    25
+   ],
+   "core_flags": [],
+   "key": "Pause Options/Pause when OSD is open",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause Options",
+   "name": "Dim video after 10s",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    26,
+    26
+   ],
+   "core_flags": [],
+   "key": "Pause Options/Dim video after 10s",
+   "mgl_ok": true
+  },
+  {
+   "page": "Screen Centering",
+   "name": "H Center",
+   "values": [
+    "0",
+    "-1",
+    "-2",
+    "-3",
+    "-4",
+    "-5",
+    "-6",
+    "-7",
+    "+7",
+    "+6",
+    "+5",
+    "+4",
+    "+3",
+    "+2",
+    "+1"
+   ],
+   "default": "0",
+   "bits": [
+    3,
+    6
+   ],
+   "core_flags": [],
+   "key": "Screen Centering/H Center",
+   "mgl_ok": true
+  },
+  {
+   "page": "Screen Centering",
+   "name": "V Center",
+   "values": [
+    "0",
+    "-1",
+    "-2",
+    "-3",
+    "-4",
+    "-5",
+    "-6",
+    "-7"
+   ],
+   "default": "0",
+   "bits": [
+    7,
+    9
+   ],
+   "core_flags": [],
+   "key": "Screen Centering/V Center",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "Arkanoid_20240525.rbf",
+  "rbf_md5": "2f9b66c2274e95ea96dca26cbf6c0a0a",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:23:18",
+  "confstr_sha1": "fb683da748abbed84e128aa0748a4506e96b0163"
+ },
+ "buttons": {
+  "names": [
+   "Fire",
+   "Fast",
+   "Start P1",
+   "Coin",
+   "Start P2",
+   "Pause"
+  ],
+  "pad": [
+   "A",
+   "B",
+   "Start",
+   "R",
+   "Select",
+   "L"
+  ],
+  "pos": []
+ },
+ "dips": true
+}

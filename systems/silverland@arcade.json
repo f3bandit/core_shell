@@ -1,0 +1,112 @@
+{
+ "coreshell_profile": 1,
+ "system": "silverland",
+ "variant": "arcade",
+ "name": "SilverLand",
+ "rbf": "_Arcade/cores/SilverLand",
+ "setname": null,
+ "core_name": "A.SILVLAND",
+ "config_file": "A.SILVLAND.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/A.SILVLAND",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    14,
+    15
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    3,
+    5
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Lives",
+   "values": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "default": "3",
+   "bits": [
+    8,
+    9
+   ],
+   "core_flags": [],
+   "key": "Lives",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "SilverLand_20240602.rbf",
+  "rbf_md5": "1fee17bbbf93f87282d5eceb0140692f",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:39:36",
+  "confstr_sha1": "8eb8849cfb90a51e251cea315796e8f05898be99"
+ },
+ "buttons": {
+  "names": [
+   "Fire",
+   "Start 1P",
+   "Start 2P",
+   "Coin"
+  ],
+  "pad": [
+   "A",
+   "Start",
+   "Select",
+   "R"
+  ],
+  "pos": []
+ }
+}

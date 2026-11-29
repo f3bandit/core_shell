@@ -1,0 +1,173 @@
+{
+ "coreshell_profile": 1,
+ "system": "mcr2",
+ "variant": "arcade",
+ "name": "MCR2",
+ "rbf": "_Arcade/cores/MCR2",
+ "setname": null,
+ "core_name": "A.MCR2",
+ "config_file": "A.MCR2.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/A.MCR2",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    16,
+    17
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Orientation",
+   "values": [
+    "Vert",
+    "Horz"
+   ],
+   "default": "Vert",
+   "bits": [
+    2,
+    2
+   ],
+   "core_flags": [
+    "H1",
+    "H0"
+   ],
+   "key": "Orientation",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    3,
+    5
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Flip Screen",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    6,
+    6
+   ],
+   "core_flags": [],
+   "key": "Flip Screen",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Deinterlacer Hi-Res",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    13,
+    13
+   ],
+   "core_flags": [
+    "D4"
+   ],
+   "key": "Deinterlacer Hi-Res",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Background Graphic",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    10,
+    10
+   ],
+   "core_flags": [],
+   "key": "Background Graphic",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "MCR2_20260418.rbf",
+  "rbf_md5": "0bb70c89796a237a187d9f5b1056b08e",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:31:45",
+  "confstr_sha1": "56bfbc25e6d0e18422b403a8cc976193e183b139"
+ },
+ "buttons": {
+  "names": [
+   "Fire A",
+   "Fire B",
+   "Fire C",
+   "Fire D",
+   "Rotate CW",
+   "Rotate CCW",
+   "Start 1P",
+   "Start 2P",
+   "Coin"
+  ],
+  "pad": [
+   "A",
+   "B",
+   "X",
+   "Y",
+   "R",
+   "L",
+   "Start",
+   "Select"
+  ],
+  "pos": []
+ },
+ "dips": true
+}

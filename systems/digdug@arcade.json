@@ -1,0 +1,286 @@
+{
+ "coreshell_profile": 1,
+ "system": "digdug",
+ "variant": "arcade",
+ "name": "DigDug",
+ "rbf": "_Arcade/cores/DigDug",
+ "setname": null,
+ "core_name": "A.DIGDUG",
+ "config_file": "A.DIGDUG.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/A.DIGDUG",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    19,
+    20
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Orientation",
+   "values": [
+    "Vert",
+    "Horz"
+   ],
+   "default": "Vert",
+   "bits": [
+    2,
+    2
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Orientation",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    3,
+    5
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Difficulty",
+   "values": [
+    "Medium",
+    "Hardest",
+    "Easy",
+    "Hard"
+   ],
+   "default": "Medium",
+   "bits": [
+    8,
+    9
+   ],
+   "core_flags": [],
+   "key": "Difficulty",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Life",
+   "values": [
+    "3",
+    "5",
+    "1",
+    "2"
+   ],
+   "default": "3",
+   "bits": [
+    10,
+    11
+   ],
+   "core_flags": [],
+   "key": "Life",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Bonus Life",
+   "values": [
+    "M3",
+    "M4",
+    "M5",
+    "M6",
+    "M7",
+    "Nothing",
+    "M1",
+    "M2"
+   ],
+   "default": "M3",
+   "bits": [
+    12,
+    14
+   ],
+   "core_flags": [],
+   "key": "Bonus Life",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Allow Continue",
+   "values": [
+    "No",
+    "Yes"
+   ],
+   "default": "No",
+   "bits": [
+    15,
+    15
+   ],
+   "core_flags": [],
+   "key": "Allow Continue",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Demo Sound",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    16,
+    16
+   ],
+   "core_flags": [],
+   "key": "Demo Sound",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Service Mode",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    17,
+    17
+   ],
+   "core_flags": [],
+   "key": "Service Mode",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Vertical flip",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    18,
+    18
+   ],
+   "core_flags": [],
+   "key": "Vertical flip",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Autosave Hiscores",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    27,
+    27
+   ],
+   "core_flags": [
+    "H1"
+   ],
+   "key": "Autosave Hiscores",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause options",
+   "name": "Pause when OSD is open",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    25,
+    25
+   ],
+   "core_flags": [],
+   "key": "Pause options/Pause when OSD is open",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause options",
+   "name": "Dim video after 10s",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    26,
+    26
+   ],
+   "core_flags": [],
+   "key": "Pause options/Dim video after 10s",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "DigDug_20240526.rbf",
+  "rbf_md5": "ce7de9e76ce2c7b0e3640450d155ec6a",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:27:44",
+  "confstr_sha1": "9040c36d10a943a8ee2a241a7624d40456f2bfa3"
+ },
+ "buttons": {
+  "names": [
+   "Pump",
+   "Start 1P",
+   "Start 2P",
+   "Coin",
+   "Pause"
+  ],
+  "pad": [
+   "A",
+   "Start",
+   "Select",
+   "R",
+   "L"
+  ],
+  "pos": []
+ }
+}

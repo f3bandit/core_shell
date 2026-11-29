@@ -66,7 +66,10 @@ def parse(confstr):
         'mounts': [],             # S entries: disk / CD / memcard images
         'triggers': [],           # R / r / T / t entries (reset, save RAM...)
         'cheats': False,
-        'joystick': [],
+        'dips': False,            # DIP: an arcade core's DIP switches (the .mra's <switches>)
+        'joystick': [],           # J: the core's button names (an .mra's <buttons names> stands in for them)
+        'joy_pad': [],            # jn: their default buttons on a pad (A, B, X...)
+        'joy_pos': [],            # jp: the same by position
     }
 
     # items[1] is the core-wide field (savestate RAM, UART modes), not a menu
@@ -78,7 +81,7 @@ def parse(confstr):
         p = raw
         flags = []
         # H/h/D/d prefixes: hide/disable while a core-driven mask bit is set
-        while p[:1] in ('H', 'h', 'D', 'd') and len(p) > 2:
+        while p[:1] in ('H', 'h', 'D', 'd') and len(p) > 2 and p[:3] != 'DIP':   # (Main's menu.cpp: "DIP" is a line)
             flags.append(p[:2])
             p = p[2:]
 
@@ -90,6 +93,9 @@ def parse(confstr):
             page = int(p[1])
             p = p[2:]
 
+        if p[:3] == 'DIP':
+            core['dips'] = True
+            continue
         kind = p[:1]
         if kind in ('O', 'o'):
             spec = p[1:].split(',', 1)[0]
@@ -145,6 +151,10 @@ def parse(confstr):
             core['cheats'] = True
         elif kind == 'J':
             core['joystick'] = _split_fields(p)[1:]
+        elif p[:2] == 'jn':
+            core['joy_pad'] = _split_fields(p)[1:]
+        elif p[:2] == 'jp':
+            core['joy_pos'] = _split_fields(p)[1:]
         elif kind == 'V':
             core['version'] = _split_fields(p)[1] if ',' in p else ''
         elif kind == 'v':

@@ -1,0 +1,444 @@
+{
+ "coreshell_profile": 1,
+ "system": "cavebanpresto",
+ "variant": "arcade",
+ "name": "CaveBanpresto",
+ "rbf": "_Arcade/cores/CaveBanpresto",
+ "setname": null,
+ "core_name": "cavebanpresto",
+ "config_file": "cavebanpresto_v1.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/cavebanpresto",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Save state (Alt-F1)",
+   "bits": [
+    47,
+    47
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  },
+  {
+   "name": "Restore state (F1)",
+   "bits": [
+    48,
+    48
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  },
+  {
+   "name": "Save NVRAM",
+   "bits": [
+    73,
+    73
+   ],
+   "kind": "toggle",
+   "page": 0,
+   "flags": []
+  },
+  {
+   "name": "Service Mode",
+   "bits": [
+    9,
+    9
+   ],
+   "kind": "toggle",
+   "page": 0,
+   "flags": []
+  },
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "Video Options",
+   "name": "Aspect Ratio",
+   "values": [
+    "Original",
+    "Fullscreen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    1,
+    2
+   ],
+   "core_flags": [
+    "D0"
+   ],
+   "key": "Video Options/Aspect Ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Options",
+   "name": "Flip Screen",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    4,
+    4
+   ],
+   "core_flags": [
+    "D0"
+   ],
+   "key": "Video Options/Flip Screen",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Options",
+   "name": "Rotate Screen",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    3,
+    3
+   ],
+   "core_flags": [
+    "h1"
+   ],
+   "key": "Video Options/Rotate Screen",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Options",
+   "name": "Rotate Screen",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    3,
+    3
+   ],
+   "core_flags": [
+    "H1"
+   ],
+   "key": "Video Options/Rotate Screen #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Options",
+   "name": "Refresh Rate",
+   "values": [
+    "57Hz",
+    "60Hz"
+   ],
+   "default": "57Hz",
+   "bits": [
+    8,
+    8
+   ],
+   "core_flags": [],
+   "key": "Video Options/Refresh Rate",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Options",
+   "name": "CRT H Adjust",
+   "values": [
+    "0",
+    "+1",
+    "+2",
+    "+3",
+    "+4",
+    "+5",
+    "+6",
+    "+7",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    24,
+    27
+   ],
+   "core_flags": [],
+   "key": "Video Options/CRT H Adjust",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Options",
+   "name": "CRT V Adjust",
+   "values": [
+    "0",
+    "+1",
+    "+2",
+    "+3",
+    "+4",
+    "+5",
+    "+6",
+    "+7",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    28,
+    31
+   ],
+   "core_flags": [],
+   "key": "Video Options/CRT V Adjust",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Options",
+   "name": "H-Scaler (Analog Out)",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    49,
+    49
+   ],
+   "core_flags": [],
+   "key": "Video Options/H-Scaler (Analog Out)",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Options",
+   "name": "H-Scale",
+   "values": [
+    "100%",
+    "101.25%",
+    "102.5%",
+    "103.75%",
+    "105%",
+    "106.25%",
+    "107.5%",
+    "108.75%",
+    "110%",
+    "111.25%",
+    "112.5%",
+    "113.75%",
+    "115%",
+    "116.25%",
+    "117.5%",
+    "118.75%",
+    "80%",
+    "81.25%",
+    "82.5%",
+    "83.75%",
+    "85%",
+    "86.25%",
+    "87.5%",
+    "88.75%",
+    "90%",
+    "91.25%",
+    "92.5%",
+    "93.75%",
+    "95%",
+    "96.25%",
+    "97.5%",
+    "98.75%"
+   ],
+   "default": "100%",
+   "bits": [
+    50,
+    54
+   ],
+   "core_flags": [],
+   "key": "Video Options/H-Scale",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Options",
+   "name": "Scandoubler",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    5,
+    7
+   ],
+   "core_flags": [],
+   "key": "Video Options/Scandoubler",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Settings",
+   "name": "FM Volume",
+   "values": [
+    "100%",
+    "125%",
+    "150%",
+    "175%",
+    "200%",
+    "0%",
+    "25%",
+    "50%",
+    "75%"
+   ],
+   "default": "100%",
+   "bits": [
+    32,
+    35
+   ],
+   "core_flags": [],
+   "key": "Audio Settings/FM Volume",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Settings",
+   "name": "BGM Volume",
+   "values": [
+    "100%",
+    "125%",
+    "150%",
+    "175%",
+    "200%",
+    "0%",
+    "25%",
+    "50%",
+    "75%"
+   ],
+   "default": "100%",
+   "bits": [
+    36,
+    39
+   ],
+   "core_flags": [],
+   "key": "Audio Settings/BGM Volume",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Settings",
+   "name": "SFX Volume",
+   "values": [
+    "100%",
+    "125%",
+    "150%",
+    "175%",
+    "200%",
+    "0%",
+    "25%",
+    "50%",
+    "75%"
+   ],
+   "default": "100%",
+   "bits": [
+    40,
+    43
+   ],
+   "core_flags": [],
+   "key": "Audio Settings/SFX Volume",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Savestate Slot",
+   "values": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "default": "1",
+   "bits": [
+    44,
+    45
+   ],
+   "core_flags": [],
+   "key": "Savestate Slot",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Autoincrement Slot",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    46,
+    46
+   ],
+   "core_flags": [],
+   "key": "Autoincrement Slot",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Autosave NVRAM",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    72,
+    72
+   ],
+   "core_flags": [],
+   "key": "Autosave NVRAM",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "CaveBanpresto_20260825.rbf",
+  "rbf_md5": "fd1f9ae9698331031d5038f20e2fe0de",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:25:45",
+  "confstr_sha1": "aed5a7e2270a3fe5de98acbf5ecb408042ee317c"
+ },
+ "buttons": {
+  "names": [
+   "B0",
+   "B1",
+   "B2",
+   "B3",
+   "Start",
+   "Coin",
+   "Pause"
+  ],
+  "pad": [],
+  "pos": []
+ },
+ "dips": true
+}

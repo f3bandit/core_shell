@@ -1,0 +1,250 @@
+{
+ "coreshell_profile": 1,
+ "system": "gaplus",
+ "variant": "arcade",
+ "name": "Gaplus",
+ "rbf": "_Arcade/cores/Gaplus",
+ "setname": null,
+ "core_name": "A.GAPLUS",
+ "config_file": "A.GAPLUS.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/A.GAPLUS",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    19,
+    20
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Orientation",
+   "values": [
+    "Vert",
+    "Horz"
+   ],
+   "default": "Vert",
+   "bits": [
+    2,
+    2
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Orientation",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    3,
+    5
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Difficulty",
+   "values": [
+    "Standard",
+    "1-Easiest",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7-Hardest"
+   ],
+   "default": "Standard",
+   "bits": [
+    8,
+    10
+   ],
+   "core_flags": [],
+   "key": "Difficulty",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Life",
+   "values": [
+    "3",
+    "2",
+    "4",
+    "5"
+   ],
+   "default": "3",
+   "bits": [
+    11,
+    12
+   ],
+   "core_flags": [],
+   "key": "Life",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Bonus Life",
+   "values": [
+    "M0",
+    "M1",
+    "M2",
+    "M3",
+    "M4",
+    "M5",
+    "M6",
+    "M7"
+   ],
+   "default": "M0",
+   "bits": [
+    13,
+    15
+   ],
+   "core_flags": [],
+   "key": "Bonus Life",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Round Advance",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    16,
+    16
+   ],
+   "core_flags": [],
+   "key": "Round Advance",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Demo Sound",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    17,
+    17
+   ],
+   "core_flags": [],
+   "key": "Demo Sound",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Flip",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    21,
+    21
+   ],
+   "core_flags": [],
+   "key": "Flip",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause options",
+   "name": "Pause when OSD is open",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    25,
+    25
+   ],
+   "core_flags": [],
+   "key": "Pause options/Pause when OSD is open",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Service Mode",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    18,
+    18
+   ],
+   "core_flags": [],
+   "key": "Service Mode",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "Gaplus_20260807.rbf",
+  "rbf_md5": "14592673331437aba283883bb6bcb88a",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:29:26",
+  "confstr_sha1": "38b61426d09a0a5b6873867b8d1c0a868096550c"
+ },
+ "buttons": {
+  "names": [
+   "Fire",
+   "Start 1P",
+   "Start 2P",
+   "Coin",
+   "Pause"
+  ],
+  "pad": [],
+  "pos": []
+ }
+}

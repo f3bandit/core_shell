@@ -1,0 +1,128 @@
+{
+ "coreshell_profile": 1,
+ "system": "canyonbomber",
+ "variant": "arcade",
+ "name": "CanyonBomber",
+ "rbf": "_Arcade/cores/CanyonBomber",
+ "setname": null,
+ "core_name": "A.CANYON",
+ "config_file": "A.CANYON.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/A.CANYON",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    14,
+    15
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    3,
+    5
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Misses",
+   "values": [
+    "Three",
+    "Four",
+    "Five",
+    "Six"
+   ],
+   "default": "Three",
+   "bits": [
+    8,
+    9
+   ],
+   "core_flags": [],
+   "key": "Misses",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Test",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    10,
+    10
+   ],
+   "core_flags": [],
+   "key": "Test",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "CanyonBomber_20240525.rbf",
+  "rbf_md5": "e62e2892c1a39e1924949c6fa45cbb60",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:25:36",
+  "confstr_sha1": "03eb11a25f9118bc781eec69af8b53621cb92c5c"
+ },
+ "buttons": {
+  "names": [
+   "Fire",
+   "Start 1P",
+   "Start 2P",
+   "Coin"
+  ],
+  "pad": [
+   "A",
+   "Start",
+   "Select",
+   "R"
+  ],
+  "pos": []
+ }
+}

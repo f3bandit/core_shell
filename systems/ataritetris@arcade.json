@@ -1,0 +1,250 @@
+{
+ "coreshell_profile": 1,
+ "system": "ataritetris",
+ "variant": "arcade",
+ "name": "AtariTetris",
+ "rbf": "_Arcade/cores/AtariTetris",
+ "setname": null,
+ "core_name": "A.ATetris",
+ "config_file": "A.ATetris.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/A.ATetris",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    19,
+    20
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Orientation",
+   "values": [
+    "Horz",
+    "Vert"
+   ],
+   "default": "Horz",
+   "bits": [
+    2,
+    2
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Orientation",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Flip Screen",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    7,
+    7
+   ],
+   "core_flags": [],
+   "key": "Flip Screen",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    3,
+    5
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Diagonal",
+   "values": [
+    "Default",
+    "Change Direction",
+    "Keep Direction",
+    "Vertical",
+    "Horizontal",
+    "Stop"
+   ],
+   "default": "Default",
+   "bits": [
+    13,
+    16
+   ],
+   "core_flags": [],
+   "key": "Diagonal",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Self-Test",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    17,
+    17
+   ],
+   "core_flags": [],
+   "key": "Self-Test",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Analog Video H-Pos",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31"
+   ],
+   "default": "0",
+   "bits": [
+    8,
+    12
+   ],
+   "core_flags": [],
+   "key": "Analog Video H-Pos",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Analog Video V-Pos",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "default": "0",
+   "bits": [
+    18,
+    20
+   ],
+   "core_flags": [],
+   "key": "Analog Video V-Pos",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Pause when OSD is open",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    6,
+    6
+   ],
+   "core_flags": [],
+   "key": "Pause when OSD is open",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "AtariTetris_20240525.rbf",
+  "rbf_md5": "5a245f0c7450c6c884277861a3058c1a",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:23:36",
+  "confstr_sha1": "ec01988fde8f6c9be29a3d908da1c8310fb4c030"
+ },
+ "buttons": {
+  "names": [
+   "Rotate",
+   "Start 1P",
+   "Start 2P",
+   "Coin",
+   "Pause"
+  ],
+  "pad": [
+   "A",
+   "Start",
+   "Select",
+   "R",
+   "L"
+  ],
+  "pos": []
+ }
+}

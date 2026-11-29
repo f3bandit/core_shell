@@ -1,0 +1,272 @@
+{
+ "coreshell_profile": 1,
+ "system": "frenzy",
+ "variant": "arcade",
+ "name": "Frenzy",
+ "rbf": "_Arcade/cores/Frenzy",
+ "setname": null,
+ "core_name": "A.FRENZY",
+ "config_file": "A.FRENZY.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/A.FRENZY",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    19,
+    20
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    3,
+    5
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Bonus Life",
+   "values": [
+    "None",
+    "1k",
+    "2k",
+    "3k",
+    "4k",
+    "5k",
+    "6k",
+    "7k",
+    "8k",
+    "9k",
+    "10k",
+    "11k",
+    "12k",
+    "13k",
+    "14k",
+    "15k"
+   ],
+   "default": "None",
+   "bits": [
+    8,
+    11
+   ],
+   "core_flags": [],
+   "key": "Bonus Life",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Language",
+   "values": [
+    "English",
+    "German",
+    "French",
+    "Spanish"
+   ],
+   "default": "English",
+   "bits": [
+    17,
+    18
+   ],
+   "core_flags": [],
+   "key": "Language",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Cabinet",
+   "values": [
+    "Upright",
+    "Cocktail"
+   ],
+   "default": "Upright",
+   "bits": [
+    12,
+    12
+   ],
+   "core_flags": [],
+   "key": "Cabinet",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Color Test",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    13,
+    13
+   ],
+   "core_flags": [],
+   "key": "Color Test",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Input Test",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    14,
+    14
+   ],
+   "core_flags": [],
+   "key": "Input Test",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Crosshair Pattern",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    15,
+    15
+   ],
+   "core_flags": [],
+   "key": "Crosshair Pattern",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Color Mode",
+   "values": [
+    "Bright",
+    "Dark"
+   ],
+   "default": "Bright",
+   "bits": [
+    16,
+    16
+   ],
+   "core_flags": [],
+   "key": "Color Mode",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Autosave Hiscores",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    27,
+    27
+   ],
+   "core_flags": [],
+   "key": "Autosave Hiscores",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause options",
+   "name": "Pause when OSD is open",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    25,
+    25
+   ],
+   "core_flags": [],
+   "key": "Pause options/Pause when OSD is open",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause options",
+   "name": "Dim video after 10s",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    26,
+    26
+   ],
+   "core_flags": [],
+   "key": "Pause options/Dim video after 10s",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "Frenzy_20240526.rbf",
+  "rbf_md5": "c3ba11748d0642bda3d12cc9b43131aa",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:29:02",
+  "confstr_sha1": "19e914351031a4d210f4d17e37823c1ba67744a4"
+ },
+ "buttons": {
+  "names": [
+   "Fire",
+   "Start 1P",
+   "Start 2P",
+   "Coin",
+   "Pause"
+  ],
+  "pad": [
+   "A",
+   "Start",
+   "Select",
+   "R",
+   "L"
+  ],
+  "pos": []
+ }
+}

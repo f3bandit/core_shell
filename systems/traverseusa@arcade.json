@@ -1,0 +1,115 @@
+{
+ "coreshell_profile": 1,
+ "system": "traverseusa",
+ "variant": "arcade",
+ "name": "TraverseUSA",
+ "rbf": "_Arcade/cores/TraverseUSA",
+ "setname": null,
+ "core_name": "A.TRAVRUSA",
+ "config_file": "A.TRAVRUSA.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/A.TRAVRUSA",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    16,
+    17
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Orientation",
+   "values": [
+    "Vert",
+    "Horz"
+   ],
+   "default": "Vert",
+   "bits": [
+    2,
+    2
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Orientation",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    3,
+    5
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "TraverseUSA_20240525.rbf",
+  "rbf_md5": "330b7d776f11a211ad6b6e543986cce1",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:42:35",
+  "confstr_sha1": "c1ed92b2cc55eb179e1479ca975e791ab5e4ef60"
+ },
+ "buttons": {
+  "names": [
+   "Gas",
+   "Brake",
+   "Start 1P",
+   "Start 2P",
+   "Coin"
+  ],
+  "pad": [
+   "A",
+   "B",
+   "Start",
+   "Select",
+   "R"
+  ],
+  "pos": []
+ },
+ "dips": true
+}

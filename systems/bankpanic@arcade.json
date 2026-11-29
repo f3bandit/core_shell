@@ -1,0 +1,175 @@
+{
+ "coreshell_profile": 1,
+ "system": "bankpanic",
+ "variant": "arcade",
+ "name": "BankPanic",
+ "rbf": "_Arcade/cores/BankPanic",
+ "setname": null,
+ "core_name": "BankPanic",
+ "config_file": "BankPanic.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/BankPanic",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "toggle",
+   "page": 0,
+   "flags": []
+  },
+  {
+   "name": "Reset and close OSD",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    121,
+    122
+   ],
+   "core_flags": [],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "TV Mode",
+   "values": [
+    "NTSC",
+    "PAL"
+   ],
+   "default": "NTSC",
+   "bits": [
+    2,
+    2
+   ],
+   "core_flags": [],
+   "key": "TV Mode",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Noise",
+   "values": [
+    "White",
+    "Red",
+    "Green",
+    "Blue"
+   ],
+   "default": "White",
+   "bits": [
+    3,
+    4
+   ],
+   "core_flags": [],
+   "key": "Noise",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Orientation",
+   "values": [
+    "Vertical",
+    "Horizontal"
+   ],
+   "default": "Vertical",
+   "bits": [
+    5,
+    5
+   ],
+   "core_flags": [],
+   "key": "Orientation",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Analog Video H-Pos",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31"
+   ],
+   "default": "0",
+   "bits": [
+    24,
+    28
+   ],
+   "core_flags": [],
+   "key": "Analog Video H-Pos",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "BankPanic_20240525.rbf",
+  "rbf_md5": "eba5c6a1fa1238cfc4191ff20d3aa6a7",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:23:59",
+  "confstr_sha1": "1b632e7dbf5e0695da9b79efd9cb89357a3de246"
+ },
+ "buttons": {
+  "names": [
+   "Fire1",
+   "Fire2",
+   "Fire3",
+   "P2"
+  ],
+  "pad": [],
+  "pos": []
+ },
+ "dips": true
+}

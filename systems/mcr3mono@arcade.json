@@ -1,0 +1,263 @@
+{
+ "coreshell_profile": 1,
+ "system": "mcr3mono",
+ "variant": "arcade",
+ "name": "MCR3Mono",
+ "rbf": "_Arcade/cores/MCR3Mono",
+ "setname": null,
+ "core_name": "A.MCR3MONO",
+ "config_file": "A.MCR3MONO.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/A.MCR3MONO",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    19,
+    20
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    3,
+    5
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Deinterlacer Hi-Res",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    13,
+    13
+   ],
+   "core_flags": [
+    "D5"
+   ],
+   "key": "Deinterlacer Hi-Res",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Control",
+   "values": [
+    "Mode 1",
+    "Mode 2"
+   ],
+   "default": "Mode 1",
+   "bits": [
+    6,
+    6
+   ],
+   "core_flags": [
+    "h1"
+   ],
+   "key": "Control",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Gas 1P",
+   "values": [
+    "Buttons",
+    "Analog Y"
+   ],
+   "default": "Buttons",
+   "bits": [
+    6,
+    6
+   ],
+   "core_flags": [
+    "h3"
+   ],
+   "key": "Gas 1P",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Steering 1P",
+   "values": [
+    "Buttons",
+    "Analog X",
+    "Paddle"
+   ],
+   "default": "Buttons",
+   "bits": [
+    7,
+    8
+   ],
+   "core_flags": [
+    "h3"
+   ],
+   "key": "Steering 1P",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Gas 2P",
+   "values": [
+    "Buttons",
+    "Analog Y"
+   ],
+   "default": "Buttons",
+   "bits": [
+    9,
+    9
+   ],
+   "core_flags": [
+    "h3"
+   ],
+   "key": "Gas 2P",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Steering 2P",
+   "values": [
+    "Buttons",
+    "Analog X",
+    "Paddle"
+   ],
+   "default": "Buttons",
+   "bits": [
+    10,
+    11
+   ],
+   "core_flags": [
+    "h3"
+   ],
+   "key": "Steering 2P",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Fire 1P",
+   "values": [
+    "4Way",
+    "Fly+Fire"
+   ],
+   "default": "4Way",
+   "bits": [
+    6,
+    6
+   ],
+   "core_flags": [
+    "h4"
+   ],
+   "key": "Fire 1P",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Fire 2P",
+   "values": [
+    "4Way",
+    "Fly+Fire"
+   ],
+   "default": "4Way",
+   "bits": [
+    7,
+    7
+   ],
+   "core_flags": [
+    "h4"
+   ],
+   "key": "Fire 2P",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Fire 3P",
+   "values": [
+    "4Way",
+    "Fly+Fire"
+   ],
+   "default": "4Way",
+   "bits": [
+    8,
+    8
+   ],
+   "core_flags": [
+    "h4"
+   ],
+   "key": "Fire 3P",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "MCR3Mono_20240525.rbf",
+  "rbf_md5": "f32cca9da6db30f7a09f9f734b81ef72",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:31:54",
+  "confstr_sha1": "460399ccacc33ec6b8ae1dc183b05ab53fab5f1d"
+ },
+ "buttons": {
+  "names": [
+   "Fire A",
+   "Fire B",
+   "Fire C",
+   "Fire D",
+   "Start",
+   "Coin"
+  ],
+  "pad": [
+   "A",
+   "B",
+   "X",
+   "Y",
+   "Start",
+   "R"
+  ],
+  "pos": []
+ },
+ "dips": true
+}

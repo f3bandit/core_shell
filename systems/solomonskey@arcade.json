@@ -1,0 +1,272 @@
+{
+ "coreshell_profile": 1,
+ "system": "solomonskey",
+ "variant": "arcade",
+ "name": "SolomonsKey",
+ "rbf": "_Arcade/cores/SolomonsKey",
+ "setname": null,
+ "core_name": "A.SolmnsKey",
+ "config_file": "A.SolmnsKey.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/A.SolmnsKey",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    1,
+    2
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    3,
+    5
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Difficulty",
+   "values": [
+    "Normal",
+    "Middle",
+    "Easy",
+    "Hard"
+   ],
+   "default": "Normal",
+   "bits": [
+    8,
+    9
+   ],
+   "core_flags": [],
+   "key": "Difficulty",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Lives",
+   "values": [
+    "3",
+    "5",
+    "4",
+    "2"
+   ],
+   "default": "3",
+   "bits": [
+    10,
+    11
+   ],
+   "core_flags": [],
+   "key": "Lives",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Timer Speed",
+   "values": [
+    "Normal",
+    "Faster",
+    "Slow",
+    "Fastest"
+   ],
+   "default": "Normal",
+   "bits": [
+    12,
+    13
+   ],
+   "core_flags": [],
+   "key": "Timer Speed",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Extra",
+   "values": [
+    "Normal",
+    "Difficult"
+   ],
+   "default": "Normal",
+   "bits": [
+    14,
+    14
+   ],
+   "core_flags": [],
+   "key": "Extra",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Bonus Life",
+   "values": [
+    "30k 200k 500k",
+    "30k",
+    "30k 200k",
+    "200k",
+    "100k 300k 800k",
+    "100k",
+    "100k 300k",
+    "None"
+   ],
+   "default": "30k 200k 500k",
+   "bits": [
+    16,
+    18
+   ],
+   "core_flags": [],
+   "key": "Bonus Life",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Demo Sound",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    15,
+    15
+   ],
+   "core_flags": [],
+   "key": "Demo Sound",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Analog Video H-Pos",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31"
+   ],
+   "default": "0",
+   "bits": [
+    24,
+    28
+   ],
+   "core_flags": [],
+   "key": "Analog Video H-Pos",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Analog Video V-Pos",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "default": "0",
+   "bits": [
+    29,
+    31
+   ],
+   "core_flags": [],
+   "key": "Analog Video V-Pos",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "SolomonsKey_20240527.rbf",
+  "rbf_md5": "69f13d2b522c02459fa4995c99b8e135",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:39:53",
+  "confstr_sha1": "99a856282fdc8f23d6d3d3c6b173eb933f025f83"
+ },
+ "buttons": {
+  "names": [
+   "Trig1",
+   "Trig2",
+   "Start 1P",
+   "Start 2P",
+   "Coin"
+  ],
+  "pad": [
+   "A",
+   "B",
+   "Start",
+   "Select",
+   "R"
+  ],
+  "pos": []
+ }
+}

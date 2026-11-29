@@ -1,0 +1,214 @@
+{
+ "coreshell_profile": 1,
+ "system": "qbert",
+ "variant": "arcade",
+ "name": "QBert",
+ "rbf": "_Arcade/cores/QBert",
+ "setname": null,
+ "core_name": "QBert",
+ "config_file": "QBert.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/QBert",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset and close OSD",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    8,
+    9
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Orientation",
+   "values": [
+    "Vert",
+    "Horz"
+   ],
+   "default": "Vert",
+   "bits": [
+    5,
+    5
+   ],
+   "core_flags": [],
+   "key": "Orientation",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    15,
+    17
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Flip Screen",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    11,
+    11
+   ],
+   "core_flags": [],
+   "key": "Flip Screen",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Test mode",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    6,
+    6
+   ],
+   "core_flags": [],
+   "key": "Test mode",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Original column bug",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    7,
+    7
+   ],
+   "core_flags": [],
+   "key": "Original column bug",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Diagonal joystick",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    10,
+    10
+   ],
+   "core_flags": [],
+   "key": "Diagonal joystick",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Pause",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    14,
+    14
+   ],
+   "core_flags": [],
+   "key": "Pause",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Trackball speed",
+   "values": [
+    "25%",
+    "50%",
+    "100%"
+   ],
+   "default": "25%",
+   "bits": [
+    12,
+    13
+   ],
+   "core_flags": [],
+   "key": "Trackball speed",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "QBert_20260715.rbf",
+  "rbf_md5": "ec73113251d7892f170efef5bf0f6146",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:34:31",
+  "confstr_sha1": "e64577009f01d2a3c9dd9a5458c223989aaeef91"
+ },
+ "buttons": {
+  "names": [
+   "Service Select",
+   "Start 1P",
+   "Start 2P",
+   "Coin",
+   "Pause"
+  ],
+  "pad": [
+   "A",
+   "Start",
+   "Select",
+   "R"
+  ],
+  "pos": [
+   "B",
+   "Start",
+   "",
+   "Select"
+  ]
+ },
+ "dips": true
+}

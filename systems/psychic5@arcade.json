@@ -1,0 +1,234 @@
+{
+ "coreshell_profile": 1,
+ "system": "psychic5",
+ "variant": "arcade",
+ "name": "Psychic5",
+ "rbf": "_Arcade/cores/Psychic5",
+ "setname": null,
+ "core_name": "ikacore_Psychic5",
+ "config_file": "ikacore_Psychic5.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/ikacore_Psychic5",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset and close OSD",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "Scaler Settings",
+   "name": "Aspect ratio",
+   "values": [
+    "original",
+    "full screen"
+   ],
+   "default": "original",
+   "bits": [
+    7,
+    7
+   ],
+   "core_flags": [],
+   "key": "Scaler Settings/Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Scaler Settings",
+   "name": "Orientation",
+   "values": [
+    "vertial",
+    "horizontal"
+   ],
+   "default": "vertial",
+   "bits": [
+    8,
+    8
+   ],
+   "core_flags": [],
+   "key": "Scaler Settings/Orientation",
+   "mgl_ok": true
+  },
+  {
+   "page": "Scaler Settings",
+   "name": "VGA Scaler",
+   "values": [
+    "off",
+    "on"
+   ],
+   "default": "off",
+   "bits": [
+    10,
+    10
+   ],
+   "core_flags": [],
+   "key": "Scaler Settings/VGA Scaler",
+   "mgl_ok": true
+  },
+  {
+   "page": "Scaler Settings",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    3,
+    5
+   ],
+   "core_flags": [],
+   "key": "Scaler Settings/Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Flip",
+   "values": [
+    "normal",
+    "flip"
+   ],
+   "default": "normal",
+   "bits": [
+    23,
+    23
+   ],
+   "core_flags": [],
+   "key": "Flip",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Refresh rate",
+   "values": [
+    "original",
+    "NTSC-friendly",
+    "custom"
+   ],
+   "default": "original",
+   "bits": [
+    12,
+    13
+   ],
+   "core_flags": [],
+   "key": "Refresh rate",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "H refresh rate adj",
+   "values": [
+    "0",
+    "2",
+    "4",
+    "6"
+   ],
+   "default": "0",
+   "bits": [
+    15,
+    16
+   ],
+   "core_flags": [
+    "h0"
+   ],
+   "key": "H refresh rate adj",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "V refresh rate adj",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "default": "0",
+   "bits": [
+    19,
+    21
+   ],
+   "core_flags": [
+    "h0"
+   ],
+   "key": "V refresh rate adj",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "V position",
+   "values": [
+    "original",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1",
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "default": "original",
+   "bits": [
+    25,
+    28
+   ],
+   "core_flags": [],
+   "key": "V position",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "Psychic5_20240827.rbf",
+  "rbf_md5": "d467efdf24490ef5fa5b41d66016086e",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:34:27",
+  "confstr_sha1": "e016a7e90d232a4ec03afa0327f3aa6d2d5881a4"
+ },
+ "buttons": {
+  "names": [
+   "Attack",
+   "Jump",
+   "Test",
+   "Service",
+   "Coin",
+   "Start"
+  ],
+  "pad": [
+   "A",
+   "B",
+   "Start",
+   "Select",
+   "R",
+   "L"
+  ],
+  "pos": []
+ },
+ "dips": true
+}

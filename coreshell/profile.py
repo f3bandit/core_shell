@@ -119,6 +119,12 @@ def build(confstr_text, system, name, rbf, games_dir=None, saves_dir=None,
         'source': dict(source or {}, confstr_sha1=hashlib.sha1(
             confstr_text.encode('utf-8')).hexdigest()),
     }
+    if core['joystick']:
+        # the core's buttons (Coin, Start, Service, Test...) and where they sit on a pad by default: the in-game
+        # menu's controls and Service menu (an arcade game's .mra can rename them: Main reads that at the launch)
+        prof['buttons'] = {'names': core['joystick'], 'pad': core['joy_pad'], 'pos': core['joy_pos']}
+    if core['dips']:
+        prof['dips'] = True
     if overrides:
         apply_overrides(prof, overrides)
     return prof

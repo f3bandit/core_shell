@@ -1,0 +1,94 @@
+{
+ "coreshell_profile": 1,
+ "system": "popeye",
+ "variant": "arcade",
+ "name": "Popeye",
+ "rbf": "_Arcade/cores/Popeye",
+ "setname": null,
+ "core_name": "A.POPEYE",
+ "config_file": "A.POPEYE.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/A.POPEYE",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    14,
+    15
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    3,
+    3
+   ],
+   "core_flags": [],
+   "key": "Scandoubler",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "Popeye_20240601.rbf",
+  "rbf_md5": "f1c74d41d15731debef461aeff1ec958",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:34:07",
+  "confstr_sha1": "4d7c2897b8e3b17e76ba84a6fdb3d56dec90632c"
+ },
+ "buttons": {
+  "names": [
+   "Fire1",
+   "Fire2",
+   "Start 1P",
+   "Start 2P",
+   "Coin"
+  ],
+  "pad": [
+   "A",
+   "B",
+   "Start",
+   "Select",
+   "R"
+  ],
+  "pos": []
+ },
+ "dips": true
+}

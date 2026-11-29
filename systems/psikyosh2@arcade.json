@@ -1,0 +1,272 @@
+{
+ "coreshell_profile": 1,
+ "system": "psikyosh2",
+ "variant": "arcade",
+ "name": "PsikyoSH2",
+ "rbf": "_Arcade/cores/PsikyoSH2",
+ "setname": null,
+ "core_name": "Arcade-PsikyoSH2",
+ "config_file": "Arcade-PsikyoSH2.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/Arcade-PsikyoSH2",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Save NVRAM",
+   "bits": [
+    17,
+    17
+   ],
+   "kind": "toggle",
+   "page": 0,
+   "flags": [
+    "D0"
+   ]
+  },
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Autosave NVRAM",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    16,
+    16
+   ],
+   "core_flags": [],
+   "key": "Autosave NVRAM",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Pause",
+   "values": [
+    "Off",
+    "OSD",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    18,
+    19
+   ],
+   "core_flags": [],
+   "key": "Pause",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio & Video",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    1,
+    2
+   ],
+   "core_flags": [],
+   "key": "Audio & Video/Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio & Video",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    11,
+    13
+   ],
+   "core_flags": [],
+   "key": "Audio & Video/Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio & Video",
+   "name": "Rotate",
+   "values": [
+    "No",
+    "CCW",
+    "CW"
+   ],
+   "default": "No",
+   "bits": [
+    3,
+    4
+   ],
+   "core_flags": [
+    "D1"
+   ],
+   "key": "Audio & Video/Rotate",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio & Video",
+   "name": "Flip 180",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    5,
+    5
+   ],
+   "core_flags": [
+    "D1"
+   ],
+   "key": "Audio & Video/Flip 180",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio & Video",
+   "name": "Two screen",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    10,
+    10
+   ],
+   "core_flags": [
+    "D2"
+   ],
+   "key": "Audio & Video/Two screen",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio & Video",
+   "name": "Scale",
+   "values": [
+    "Normal",
+    "V-Integer",
+    "Narrower HV-Integer",
+    "Wider HV-Integer",
+    "HV-Integer"
+   ],
+   "default": "Normal",
+   "bits": [
+    6,
+    8
+   ],
+   "core_flags": [],
+   "key": "Audio & Video/Scale",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio & Video",
+   "name": "Audio",
+   "values": [
+    "Mono",
+    "Stereo"
+   ],
+   "default": "Mono",
+   "bits": [
+    9,
+    9
+   ],
+   "core_flags": [],
+   "key": "Audio & Video/Audio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Debug",
+   "name": "Hsync offs",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "-16",
+    "-15",
+    "-14",
+    "-13",
+    "-12",
+    "-11",
+    "-10",
+    "-9",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    33,
+    37
+   ],
+   "core_flags": [],
+   "key": "Debug/Hsync offs",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "PsikyoSH2_20260817.rbf",
+  "rbf_md5": "04a46dd54f7c93152f5bc37eb2c1ff76",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:34:22",
+  "confstr_sha1": "3e9166e4dd578d812b990f905a87a17181ee8fa2"
+ },
+ "buttons": {
+  "names": [
+   "B1",
+   "B2",
+   "B3",
+   "Start",
+   "Coin",
+   "Test",
+   "Service"
+  ],
+  "pad": [],
+  "pos": []
+ },
+ "dips": true
+}

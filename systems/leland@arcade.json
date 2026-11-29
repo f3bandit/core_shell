@@ -1,0 +1,173 @@
+{
+ "coreshell_profile": 1,
+ "system": "leland",
+ "variant": "arcade",
+ "name": "Leland",
+ "rbf": "_Arcade/cores/Leland",
+ "setname": null,
+ "core_name": "Leland",
+ "config_file": "Leland.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/Leland",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Service Menu",
+   "bits": [
+    4,
+    4
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  },
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "toggle",
+   "page": 0,
+   "flags": []
+  },
+  {
+   "name": "Reset and close OSD",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "Video Settings",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    121,
+    122
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Video Timing",
+   "values": [
+    "CRT 60Hz",
+    "Native 66Hz"
+   ],
+   "default": "CRT 60Hz",
+   "bits": [
+    12,
+    12
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Video Timing",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "CRT V Position",
+   "values": [
+    "0",
+    "Up 1",
+    "Up 2",
+    "Up 3",
+    "Up 4",
+    "Up 5",
+    "Up 6",
+    "Up 7",
+    "Up 8",
+    "Up 9",
+    "Up 10",
+    "Up 11",
+    "Up 12",
+    "Down 1",
+    "Down 2",
+    "Down 3"
+   ],
+   "default": "0",
+   "bits": [
+    13,
+    16
+   ],
+   "core_flags": [],
+   "key": "Video Settings/CRT V Position",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "CRT V Size",
+   "values": [
+    "240 (native)",
+    "236",
+    "232",
+    "228",
+    "224",
+    "220",
+    "216",
+    "208"
+   ],
+   "default": "240 (native)",
+   "bits": [
+    17,
+    19
+   ],
+   "core_flags": [],
+   "key": "Video Settings/CRT V Size",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "D-Pad Steering",
+   "values": [
+    "Velocity",
+    "Position"
+   ],
+   "default": "Velocity",
+   "bits": [
+    10,
+    10
+   ],
+   "core_flags": [],
+   "key": "D-Pad Steering",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "Leland_20261003.rbf",
+  "rbf_md5": "0daa913ac5952914c45a0052d9515954",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:31:36",
+  "confstr_sha1": "ae949073bf9bf0fe30f2c7b9241399a5d7375a40"
+ },
+ "buttons": {
+  "names": [
+   "Gas",
+   "Nitro",
+   "Menu Enter",
+   "Coin",
+   "Start"
+  ],
+  "pad": [],
+  "pos": []
+ }
+}

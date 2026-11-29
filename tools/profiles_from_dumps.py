@@ -34,6 +34,7 @@ VARIANT_BY_FOLDER = {
     '_RA_Cores': 'ra',
     '_Console (Dual SDRAM)': 'dualram',
     '_Physical Disc Cores': 'physicalcd',
+    '_Arcade': 'arcade',             # _Arcade/cores: an arcade game's .mra names its core (and renames its buttons)
 }
 
 # disc systems load their game through a mount (S) slot, not a file (F) slot
@@ -61,12 +62,17 @@ def from_dump(d, setnames):
     rbf = re.sub(r'(_\d{8})?\.rbf$', '', rel)        # _Console/NES
     core = d['confstr'].split(';', 1)[0]
     system = re.sub(r'[^a-z0-9]+', '', core.lower()) or os.path.basename(rbf).lower()
-    if variant == 'other':
+    if variant in ('other', 'arcade'):
         system = re.sub(r'[^a-z0-9]+', '', os.path.basename(rbf).lower())
+    title = core
+    if variant == 'arcade':                          # (Coin-Op Collection's cores end in _mister: sf2_mister)
+        title = re.sub(r'_mister$', '', os.path.basename(rbf), flags=re.I)
+        system = re.sub(r'[^a-z0-9]+', '', title.lower())
     setname = setnames.get(rbf)
     if not setname and variant == 'ra':
         setname = 'RA_' + os.path.basename(rbf)      # Update All's RA MGLs all do this
-    prof = pf.build(d['confstr'], system, core, rbf,
+    prof = pf.build(d['confstr'], system, title, rbf,
+                    games_dir='games/mame' if variant == 'arcade' else None,   # (the .mra's ROM zips, as Main finds them)
                     rom_slot=DISC_SLOT.get(core), setname=setname, variant=variant,
                     source={'from': 'dump', 'rbf': os.path.basename(rel),
                             'rbf_md5': d['rbf_md5'], 'main': d.get('main'),

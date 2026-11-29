@@ -1,0 +1,264 @@
+{
+ "coreshell_profile": 1,
+ "system": "missilecommand",
+ "variant": "arcade",
+ "name": "MissileCommand",
+ "rbf": "_Arcade/cores/MissileCommand",
+ "setname": null,
+ "core_name": "A.MISSILE",
+ "config_file": "A.MISSILE.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/A.MISSILE",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    3,
+    5
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Analog Video H-Pos",
+   "values": [
+    "0",
+    "-1",
+    "-2",
+    "-3",
+    "-4",
+    "-5",
+    "-6",
+    "-7",
+    "8",
+    "7",
+    "6",
+    "5",
+    "4",
+    "3",
+    "2",
+    "1"
+   ],
+   "default": "0",
+   "bits": [
+    16,
+    19
+   ],
+   "core_flags": [],
+   "key": "Analog Video H-Pos",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Analog Video V-Pos",
+   "values": [
+    "0",
+    "-1",
+    "-2",
+    "-3",
+    "-4",
+    "-5",
+    "-6",
+    "-7",
+    "4",
+    "3",
+    "2",
+    "1"
+   ],
+   "default": "0",
+   "bits": [
+    20,
+    23
+   ],
+   "core_flags": [],
+   "key": "Analog Video V-Pos",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Mouse/trackball speed",
+   "values": [
+    "25%",
+    "50%",
+    "100%",
+    "200%"
+   ],
+   "default": "25%",
+   "bits": [
+    14,
+    15
+   ],
+   "core_flags": [],
+   "key": "Mouse/trackball speed",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Button order",
+   "values": [
+    "LMR",
+    "LRM",
+    "MRL",
+    "MLR"
+   ],
+   "default": "LMR",
+   "bits": [
+    11,
+    12
+   ],
+   "core_flags": [],
+   "key": "Button order",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Joystick mode",
+   "values": [
+    "Digital",
+    "Analog"
+   ],
+   "default": "Digital",
+   "bits": [
+    27,
+    27
+   ],
+   "core_flags": [],
+   "key": "Joystick mode",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Joystick speed",
+   "values": [
+    "Low",
+    "High"
+   ],
+   "default": "Low",
+   "bits": [
+    13,
+    13
+   ],
+   "core_flags": [],
+   "key": "Joystick speed",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Autosave Hiscores",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    26,
+    26
+   ],
+   "core_flags": [
+    "H2"
+   ],
+   "key": "Autosave Hiscores",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause options",
+   "name": "Pause when OSD is open",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    24,
+    24
+   ],
+   "core_flags": [],
+   "key": "Pause options/Pause when OSD is open",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause options",
+   "name": "Dim video after 10s",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    25,
+    25
+   ],
+   "core_flags": [],
+   "key": "Pause options/Dim video after 10s",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Test mode",
+   "values": [
+    "No",
+    "Yes"
+   ],
+   "default": "No",
+   "bits": [
+    10,
+    10
+   ],
+   "core_flags": [],
+   "key": "Test mode",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "MissileCommand_20240530.rbf",
+  "rbf_md5": "8d36ed30311f183eb7bed106dae35c42",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:32:17",
+  "confstr_sha1": "989942573b9b5e6fa878f04f28b5864576f18e07"
+ },
+ "buttons": {
+  "names": [
+   "A",
+   "B",
+   "C",
+   "Start",
+   "Select",
+   "R",
+   "L",
+   "Z"
+  ],
+  "pad": [],
+  "pos": []
+ },
+ "dips": true
+}

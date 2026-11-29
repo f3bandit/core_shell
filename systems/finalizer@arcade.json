@@ -1,0 +1,237 @@
+{
+ "coreshell_profile": 1,
+ "system": "finalizer",
+ "variant": "arcade",
+ "name": "Finalizer",
+ "rbf": "_Arcade/cores/Finalizer",
+ "setname": null,
+ "core_name": "A.FINALIZR",
+ "config_file": "A.FINALIZR.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/A.FINALIZR",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect Ratio",
+   "values": [
+    "Original",
+    "Full screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    13,
+    14
+   ],
+   "core_flags": [],
+   "key": "Aspect Ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Orientation",
+   "values": [
+    "Vert",
+    "Horz"
+   ],
+   "default": "Vert",
+   "bits": [
+    12,
+    12
+   ],
+   "core_flags": [],
+   "key": "Orientation",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    15,
+    17
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Game Speed",
+   "values": [
+    "Native",
+    "60Hz Adjust"
+   ],
+   "default": "Native",
+   "bits": [
+    21,
+    21
+   ],
+   "core_flags": [
+    "H1"
+   ],
+   "key": "Game Speed",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Autosave Hiscores",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    27,
+    27
+   ],
+   "core_flags": [
+    "H2"
+   ],
+   "key": "Autosave Hiscores",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause options",
+   "name": "Pause when OSD is open",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    25,
+    25
+   ],
+   "core_flags": [],
+   "key": "Pause options/Pause when OSD is open",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause options",
+   "name": "Dim video after 10s",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    26,
+    26
+   ],
+   "core_flags": [],
+   "key": "Pause options/Dim video after 10s",
+   "mgl_ok": true
+  },
+  {
+   "page": "Screen Centering",
+   "name": "H Center",
+   "values": [
+    "0",
+    "-1",
+    "-2",
+    "-3",
+    "-4",
+    "-5",
+    "-6",
+    "-7",
+    "+7",
+    "+6",
+    "+5",
+    "+4",
+    "+3",
+    "+2",
+    "+1"
+   ],
+   "default": "0",
+   "bits": [
+    3,
+    6
+   ],
+   "core_flags": [],
+   "key": "Screen Centering/H Center",
+   "mgl_ok": true
+  },
+  {
+   "page": "Screen Centering",
+   "name": "V Center",
+   "values": [
+    "0",
+    "-1",
+    "-2",
+    "-3",
+    "-4",
+    "-5",
+    "-6",
+    "-7",
+    "-8",
+    "-9",
+    "-10",
+    "-11",
+    "-12"
+   ],
+   "default": "0",
+   "bits": [
+    7,
+    10
+   ],
+   "core_flags": [],
+   "key": "Screen Centering/V Center",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "Finalizer_20240526.rbf",
+  "rbf_md5": "a72d1742da98a4e2640b1922b378edef",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:28:53",
+  "confstr_sha1": "5f46dbc3e459df09ac62015ebd9c6f94624d1f26"
+ },
+ "buttons": {
+  "names": [
+   "Fire 1",
+   "Fire 2",
+   "Start P1",
+   "Coin",
+   "Start P2",
+   "Pause"
+  ],
+  "pad": [
+   "B",
+   "A",
+   "Start",
+   "R",
+   "Select",
+   "L"
+  ],
+  "pos": []
+ },
+ "dips": true
+}

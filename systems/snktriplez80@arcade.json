@@ -1,0 +1,239 @@
+{
+ "coreshell_profile": 1,
+ "system": "snktriplez80",
+ "variant": "arcade",
+ "name": "SNK_TripleZ80",
+ "rbf": "_Arcade/cores/SNK_TripleZ80",
+ "setname": null,
+ "core_name": "SNK_TripleZ80",
+ "config_file": "SNK_TripleZ80.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/SNK_TripleZ80",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "toggle",
+   "page": 0,
+   "flags": []
+  },
+  {
+   "name": "Reset and close OSD",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "Screen Settings",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    8,
+    9
+   ],
+   "core_flags": [],
+   "key": "Screen Settings/Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Screen Settings",
+   "name": "Orientation",
+   "values": [
+    "Horz.",
+    "Vert."
+   ],
+   "default": "Horz.",
+   "bits": [
+    10,
+    10
+   ],
+   "core_flags": [],
+   "key": "Screen Settings/Orientation",
+   "mgl_ok": true
+  },
+  {
+   "page": "Screen Settings",
+   "name": "Rotate CW",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    11,
+    11
+   ],
+   "core_flags": [],
+   "key": "Screen Settings/Rotate CW",
+   "mgl_ok": true
+  },
+  {
+   "page": "Screen Settings",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    4,
+    6
+   ],
+   "core_flags": [],
+   "key": "Screen Settings/Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "Other Settings",
+   "name": "VGA Scaler",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    14,
+    14
+   ],
+   "core_flags": [],
+   "key": "Other Settings/VGA Scaler",
+   "mgl_ok": true
+  },
+  {
+   "page": "Other Settings",
+   "name": "Flip",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    15,
+    15
+   ],
+   "core_flags": [],
+   "key": "Other Settings/Flip",
+   "mgl_ok": true
+  },
+  {
+   "page": "Other Settings",
+   "name": "Side Layer",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    16,
+    16
+   ],
+   "core_flags": [],
+   "key": "Other Settings/Side Layer",
+   "mgl_ok": true
+  },
+  {
+   "page": "Other Settings",
+   "name": "Back Layer",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    17,
+    17
+   ],
+   "core_flags": [],
+   "key": "Other Settings/Back Layer",
+   "mgl_ok": true
+  },
+  {
+   "page": "Other Settings",
+   "name": "Front Layer",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    18,
+    18
+   ],
+   "core_flags": [],
+   "key": "Other Settings/Front Layer",
+   "mgl_ok": true
+  },
+  {
+   "page": "SNAC",
+   "name": "DB15 Devices",
+   "values": [
+    "Off",
+    "OnlyP1",
+    "OnlyP2",
+    "P1&P2"
+   ],
+   "default": "Off",
+   "bits": [
+    20,
+    21
+   ],
+   "core_flags": [],
+   "key": "SNAC/DB15 Devices",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "SNK_TripleZ80_20260109.rbf",
+  "rbf_md5": "3c56beee05457d3f89f00d0070699e4d",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:38:44",
+  "confstr_sha1": "9d764eca25a252a8e8d1cdf18279fd1b1b273dd6"
+ },
+ "buttons": {
+  "names": [
+   "Fire",
+   "Missile",
+   "Armor",
+   "Start",
+   "Coin",
+   "Pause",
+   "Service"
+  ],
+  "pad": [
+   "A",
+   "B",
+   "C",
+   "Start",
+   "X",
+   "Y",
+   "Z"
+  ],
+  "pos": []
+ },
+ "dips": true
+}

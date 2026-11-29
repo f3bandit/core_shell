@@ -1,0 +1,421 @@
+{
+ "coreshell_profile": 1,
+ "system": "snk6502",
+ "variant": "arcade",
+ "name": "SNK6502",
+ "rbf": "_Arcade/cores/SNK6502",
+ "setname": null,
+ "core_name": "SNK6502",
+ "config_file": "SNK6502.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/SNK6502",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "Video Options",
+   "name": "Aspect Ratio",
+   "values": [
+    "Original",
+    "Full screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    8,
+    9
+   ],
+   "core_flags": [],
+   "key": "Video Options/Aspect Ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Options",
+   "name": "Orientation",
+   "values": [
+    "Vert",
+    "Horz"
+   ],
+   "default": "Vert",
+   "bits": [
+    12,
+    12
+   ],
+   "core_flags": [],
+   "key": "Video Options/Orientation",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Options",
+   "name": "Flip Screen",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    22,
+    22
+   ],
+   "core_flags": [],
+   "key": "Video Options/Flip Screen",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Options",
+   "name": "H Position (CRT)",
+   "values": [
+    "0",
+    "+1",
+    "+2",
+    "+3",
+    "+4",
+    "+5",
+    "+6",
+    "+7",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    37,
+    40
+   ],
+   "core_flags": [],
+   "key": "Video Options/H Position (CRT)",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Options",
+   "name": "V Position (CRT)",
+   "values": [
+    "0",
+    "+1",
+    "+2",
+    "+3",
+    "+4",
+    "+5",
+    "+6",
+    "+7",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    41,
+    44
+   ],
+   "core_flags": [],
+   "key": "Video Options/V Position (CRT)",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Options",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    16,
+    18
+   ],
+   "core_flags": [],
+   "key": "Video Options/Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause Options",
+   "name": "Pause when OSD is open",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    19,
+    19
+   ],
+   "core_flags": [],
+   "key": "Pause Options/Pause when OSD is open",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause Options",
+   "name": "Dim video after 10s",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    20,
+    20
+   ],
+   "core_flags": [],
+   "key": "Pause Options/Dim video after 10s",
+   "mgl_ok": true
+  },
+  {
+   "page": "High Score Options",
+   "name": "Autosave Hiscores",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    21,
+    21
+   ],
+   "core_flags": [],
+   "key": "High Score Options/Autosave Hiscores",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Audio",
+   "name": "Music Volume",
+   "values": [
+    "Default",
+    "+1",
+    "+2",
+    "+3",
+    "+4",
+    "+5",
+    "+6",
+    "+7",
+    "Off",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "Default",
+   "bits": [
+    115,
+    118
+   ],
+   "core_flags": [],
+   "key": "Game Audio/Music Volume",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Audio",
+   "name": "Effects Volume",
+   "values": [
+    "Default",
+    "+1",
+    "+2",
+    "+3",
+    "+4",
+    "+5",
+    "+6",
+    "+7",
+    "Off",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "Default",
+   "bits": [
+    119,
+    122
+   ],
+   "core_flags": [],
+   "key": "Game Audio/Effects Volume",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Audio",
+   "name": "Speech Volume",
+   "values": [
+    "Default",
+    "+1",
+    "+2",
+    "+3",
+    "+4",
+    "+5",
+    "+6",
+    "+7",
+    "Off",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "Default",
+   "bits": [
+    123,
+    126
+   ],
+   "core_flags": [],
+   "key": "Game Audio/Speech Volume",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Audio",
+   "name": "Timing Caps",
+   "values": [
+    "Factory",
+    "-10%",
+    "-20%",
+    "-30%",
+    "+10%",
+    "+20%",
+    "+30%"
+   ],
+   "default": "Factory",
+   "bits": [
+    104,
+    106
+   ],
+   "core_flags": [
+    "H2"
+   ],
+   "key": "Game Audio/Timing Caps",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Audio",
+   "name": "Filter Caps",
+   "values": [
+    "Factory",
+    "-10%",
+    "-20%",
+    "-30%",
+    "+10%",
+    "+20%",
+    "+30%"
+   ],
+   "default": "Factory",
+   "bits": [
+    107,
+    109
+   ],
+   "core_flags": [
+    "H2"
+   ],
+   "key": "Game Audio/Filter Caps",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Audio",
+   "name": "Oscillator Caps",
+   "values": [
+    "Factory",
+    "-10%",
+    "-20%",
+    "-30%",
+    "+10%",
+    "+20%",
+    "+30%"
+   ],
+   "default": "Factory",
+   "bits": [
+    110,
+    112
+   ],
+   "core_flags": [
+    "H2"
+   ],
+   "key": "Game Audio/Oscillator Caps",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Audio",
+   "name": "Aged Caps",
+   "values": [
+    "Off",
+    "Light",
+    "Heavy"
+   ],
+   "default": "Off",
+   "bits": [
+    113,
+    114
+   ],
+   "core_flags": [
+    "H2"
+   ],
+   "key": "Game Audio/Aged Caps",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "SNK6502_20261114.rbf",
+  "rbf_md5": "bbc407a3aefc781cfd7b21eab4b145dd",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:38:40",
+  "confstr_sha1": "b6d790461e96ce79843744d7aeeb46da4e761eba"
+ },
+ "buttons": {
+  "names": [
+   "Button 1",
+   "Button 2",
+   "Button 3",
+   "Button 4",
+   "Coin",
+   "Start 1P",
+   "Start 2P",
+   "Pause",
+   "Button 5",
+   "Button 6"
+  ],
+  "pad": [
+   "A",
+   "B",
+   "X",
+   "Y",
+   "Select",
+   "Start",
+   "R",
+   "L"
+  ],
+  "pos": []
+ },
+ "dips": true
+}

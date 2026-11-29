@@ -1,0 +1,285 @@
+{
+ "coreshell_profile": 1,
+ "system": "deco16",
+ "variant": "arcade",
+ "name": "Deco16",
+ "rbf": "_Arcade/cores/Deco16",
+ "setname": null,
+ "core_name": "Arcade-Deco16",
+ "config_file": "Arcade-Deco16.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/Arcade-Deco16",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "toggle",
+   "page": 0,
+   "flags": []
+  },
+  {
+   "name": "Reset and close OSD",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "Video Settings",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    13,
+    14
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Vertical rotation",
+   "values": [
+    "Off",
+    "CW",
+    "CCW",
+    "Off"
+   ],
+   "default": "Off",
+   "bits": [
+    1,
+    2
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Vertical rotation",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    3,
+    5
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "CRT Adjust",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    32,
+    32
+   ],
+   "core_flags": [],
+   "key": "Video Settings/CRT Adjust",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "CRT H-Size",
+   "values": [
+    "0",
+    "+1",
+    "+2",
+    "+3",
+    "+4",
+    "+5",
+    "+6",
+    "+7",
+    "+8",
+    "+9",
+    "+10",
+    "+11",
+    "+12",
+    "+13",
+    "+14",
+    "+15",
+    "-16",
+    "-15",
+    "-14",
+    "-13",
+    "-12",
+    "-11",
+    "-10",
+    "-9",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    33,
+    37
+   ],
+   "core_flags": [
+    "H1"
+   ],
+   "key": "Video Settings/CRT H-Size",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "CRT H-Position",
+   "values": [
+    "0",
+    "+1",
+    "+2",
+    "+3",
+    "+4",
+    "+5",
+    "+6",
+    "+7",
+    "+8",
+    "+9",
+    "+10",
+    "+11",
+    "+12",
+    "+13",
+    "+14",
+    "+15",
+    "-16",
+    "-15",
+    "-14",
+    "-13",
+    "-12",
+    "-11",
+    "-10",
+    "-9",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    38,
+    42
+   ],
+   "core_flags": [
+    "H1"
+   ],
+   "key": "Video Settings/CRT H-Position",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "CRT V-Shift",
+   "values": [
+    "0",
+    "+1",
+    "+2",
+    "+3",
+    "+4",
+    "+5",
+    "+6",
+    "+7",
+    "+8",
+    "+9",
+    "+10",
+    "+11",
+    "+12",
+    "+13",
+    "+14",
+    "+15",
+    "-16",
+    "-15",
+    "-14",
+    "-13",
+    "-12",
+    "-11",
+    "-10",
+    "-9",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    43,
+    47
+   ],
+   "core_flags": [
+    "H1"
+   ],
+   "key": "Video Settings/CRT V-Shift",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "Deco16_20260826.rbf",
+  "rbf_md5": "be80024b6c84c1b2987db278e0389d94",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:27:30",
+  "confstr_sha1": "bb0e54988c2d020bd95cf402a3d3f195f365d837"
+ },
+ "buttons": {
+  "names": [
+   "Attack",
+   "Jump",
+   "Special",
+   "Start",
+   "Coin",
+   "Pause"
+  ],
+  "pad": [
+   "A",
+   "B",
+   "X",
+   "Start",
+   "Select",
+   "R"
+  ],
+  "pos": []
+ },
+ "dips": true
+}

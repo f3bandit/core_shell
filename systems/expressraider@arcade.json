@@ -1,0 +1,98 @@
+{
+ "coreshell_profile": 1,
+ "system": "expressraider",
+ "variant": "arcade",
+ "name": "ExpressRaider",
+ "rbf": "_Arcade/cores/ExpressRaider",
+ "setname": null,
+ "core_name": "ExpressRaider",
+ "config_file": "ExpressRaider.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/ExpressRaider",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "toggle",
+   "page": 0,
+   "flags": []
+  },
+  {
+   "name": "Reset and close OSD",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    121,
+    122
+   ],
+   "core_flags": [],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    15,
+    17
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "ExpressRaider_20240526.rbf",
+  "rbf_md5": "02a092f8f62f7d8c61416075739fbad6",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:28:48",
+  "confstr_sha1": "ce852f1b38d6db43a2d2d988f088eb9a4dafc9c7"
+ },
+ "buttons": {
+  "names": [
+   "Button1",
+   "Button2",
+   "Coin1",
+   "Coin2"
+  ],
+  "pad": [],
+  "pos": []
+ },
+ "dips": true
+}

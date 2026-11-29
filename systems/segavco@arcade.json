@@ -1,0 +1,144 @@
+{
+ "coreshell_profile": 1,
+ "system": "segavco",
+ "variant": "arcade",
+ "name": "SegaVCO",
+ "rbf": "_Arcade/cores/SegaVCO",
+ "setname": null,
+ "core_name": "SegaVCO",
+ "config_file": "SegaVCO.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/SegaVCO",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "toggle",
+   "page": 0,
+   "flags": []
+  },
+  {
+   "name": "Reset and close OSD",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    121,
+    122
+   ],
+   "core_flags": [],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Rotate HDMI (Turbo)",
+   "values": [
+    "Auto",
+    "Off"
+   ],
+   "default": "Auto",
+   "bits": [
+    6,
+    6
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Rotate HDMI (Turbo)",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Gear Overlay (Turbo)",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    7,
+    7
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Gear Overlay (Turbo)",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "D-Pad Steering (Turbo)",
+   "values": [
+    "Velocity",
+    "Position"
+   ],
+   "default": "Velocity",
+   "bits": [
+    10,
+    10
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "D-Pad Steering (Turbo)",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "SegaVCO_20261002.rbf",
+  "rbf_md5": "9ff733ceefbfe704cfe89049084a8029",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:39:12",
+  "confstr_sha1": "2aef3bda8226e5cc7c17fb5ad7c0bcd30707fa67"
+ },
+ "buttons": {
+  "names": [
+   "Fire",
+   "Accel Fast",
+   "Accel Slow",
+   "Start",
+   "Coin",
+   "Gear Shift",
+   "Pedal"
+  ],
+  "pad": [
+   "A",
+   "B",
+   "X",
+   "Start",
+   "Select",
+   "Y",
+   "R"
+  ],
+  "pos": []
+ },
+ "dips": true
+}

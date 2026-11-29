@@ -1,0 +1,255 @@
+{
+ "coreshell_profile": 1,
+ "system": "vastar",
+ "variant": "arcade",
+ "name": "Vastar",
+ "rbf": "_Arcade/cores/Vastar",
+ "setname": null,
+ "core_name": "VASTAR",
+ "config_file": "VASTAR.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/VASTAR",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "Video Options",
+   "name": "Aspect Ratio",
+   "values": [
+    "Original",
+    "Full screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    13,
+    14
+   ],
+   "core_flags": [],
+   "key": "Video Options/Aspect Ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Options",
+   "name": "Orientation",
+   "values": [
+    "Vert",
+    "Horz"
+   ],
+   "default": "Vert",
+   "bits": [
+    12,
+    12
+   ],
+   "core_flags": [],
+   "key": "Video Options/Orientation",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Options",
+   "name": "HDMI Flip",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    11,
+    11
+   ],
+   "core_flags": [],
+   "key": "Video Options/HDMI Flip",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Options",
+   "name": "CRT Flip",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    22,
+    22
+   ],
+   "core_flags": [],
+   "key": "Video Options/CRT Flip",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Options",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    15,
+    17
+   ],
+   "core_flags": [],
+   "key": "Video Options/Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Autosave Hiscores",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    27,
+    27
+   ],
+   "core_flags": [
+    "H1"
+   ],
+   "key": "Autosave Hiscores",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause Options",
+   "name": "Pause when OSD is open",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    25,
+    25
+   ],
+   "core_flags": [],
+   "key": "Pause Options/Pause when OSD is open",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause Options",
+   "name": "Dim video after 10s",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    26,
+    26
+   ],
+   "core_flags": [],
+   "key": "Pause Options/Dim video after 10s",
+   "mgl_ok": true
+  },
+  {
+   "page": "Screen Centering",
+   "name": "H Center",
+   "values": [
+    "0",
+    "+1",
+    "+2",
+    "+3",
+    "+4",
+    "+5",
+    "+6",
+    "+7",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    3,
+    6
+   ],
+   "core_flags": [],
+   "key": "Screen Centering/H Center",
+   "mgl_ok": true
+  },
+  {
+   "page": "Screen Centering",
+   "name": "V Center",
+   "values": [
+    "0",
+    "+1",
+    "+2",
+    "+3",
+    "+4",
+    "+5",
+    "+6",
+    "+7",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    7,
+    10
+   ],
+   "core_flags": [],
+   "key": "Screen Centering/V Center",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "Vastar_20261114.rbf",
+  "rbf_md5": "eba5f71e5ee71c8ed4686c3ad83d70ff",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:43:12",
+  "confstr_sha1": "65f84a456ed088889240083b068f4287972b97d1"
+ },
+ "buttons": {
+  "names": [
+   "Fire",
+   "Fire2",
+   "Start P1",
+   "Start P2",
+   "Coin",
+   "Pause"
+  ],
+  "pad": [
+   "A",
+   "B",
+   "Start",
+   "R",
+   "Select",
+   "L"
+  ],
+  "pos": []
+ },
+ "dips": true
+}

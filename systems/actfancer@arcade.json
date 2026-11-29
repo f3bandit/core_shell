@@ -1,0 +1,381 @@
+{
+ "coreshell_profile": 1,
+ "system": "actfancer",
+ "variant": "arcade",
+ "name": "ActFancer",
+ "rbf": "_Arcade/cores/ActFancer",
+ "setname": null,
+ "core_name": "ActFancer",
+ "config_file": "ActFancer.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/ActFancer",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "toggle",
+   "page": 0,
+   "flags": []
+  },
+  {
+   "name": "Reset and close OSD",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "Video",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    121,
+    122
+   ],
+   "core_flags": [],
+   "key": "Video/Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video",
+   "name": "Scale",
+   "values": [
+    "Normal",
+    "V-Integer",
+    "Narrower HV-Integer",
+    "Wider HV-Integer",
+    "HV-Integer"
+   ],
+   "default": "Normal",
+   "bits": [
+    5,
+    7
+   ],
+   "core_flags": [],
+   "key": "Video/Scale",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video",
+   "name": "Analog VGA H-Shift",
+   "values": [
+    "0",
+    "+1",
+    "+2",
+    "+3",
+    "+4",
+    "+5",
+    "+6",
+    "+7",
+    "+8",
+    "+9",
+    "+10",
+    "+11",
+    "+12",
+    "+13",
+    "+14",
+    "+15",
+    "+16",
+    "+17",
+    "+18",
+    "+19",
+    "+20",
+    "+21",
+    "+22",
+    "+23",
+    "+24",
+    "+25",
+    "+26",
+    "+27",
+    "+28",
+    "+29",
+    "+30",
+    "+31",
+    "+32",
+    "+33",
+    "+34",
+    "+35",
+    "+36",
+    "+37",
+    "+38",
+    "+39",
+    "+40",
+    "+41",
+    "+42",
+    "+43",
+    "+44",
+    "+45",
+    "+46",
+    "+47",
+    "+48",
+    "-15",
+    "-14",
+    "-13",
+    "-12",
+    "-11",
+    "-10",
+    "-9",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    92,
+    97
+   ],
+   "core_flags": [],
+   "key": "Video/Analog VGA H-Shift",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video",
+   "name": "Analog VGA V-Shift",
+   "values": [
+    "0",
+    "+1",
+    "+2",
+    "+3",
+    "+4",
+    "+5",
+    "+6",
+    "+7",
+    "+8",
+    "+9",
+    "+10",
+    "+11",
+    "+12",
+    "+13",
+    "+14",
+    "+15",
+    "+16",
+    "+17",
+    "+18",
+    "+19",
+    "+20",
+    "+21",
+    "+22",
+    "+23",
+    "+24",
+    "+25",
+    "+26",
+    "+27",
+    "+28",
+    "+29",
+    "+30",
+    "+31",
+    "-32",
+    "-31",
+    "-30",
+    "-29",
+    "-28",
+    "-27",
+    "-26",
+    "-25",
+    "-24",
+    "-23",
+    "-22",
+    "-21",
+    "-20",
+    "-19",
+    "-18",
+    "-17",
+    "-16",
+    "-15",
+    "-14",
+    "-13",
+    "-12",
+    "-11",
+    "-10",
+    "-9",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    23,
+    28
+   ],
+   "core_flags": [],
+   "key": "Video/Analog VGA V-Shift",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video",
+   "name": "CRT Stretch",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    101,
+    101
+   ],
+   "core_flags": [],
+   "key": "Video/CRT Stretch",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video",
+   "name": "CRT Stretch Amount",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "default": "0",
+   "bits": [
+    98,
+    100
+   ],
+   "core_flags": [
+    "H1"
+   ],
+   "key": "Video/CRT Stretch Amount",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video",
+   "name": "Clean Pause",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    18,
+    18
+   ],
+   "core_flags": [],
+   "key": "Video/Clean Pause",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Mixer",
+   "name": "YM2203 (OPN) volume",
+   "values": [
+    "100%",
+    "12%",
+    "25%",
+    "50%",
+    "75%",
+    "150%",
+    "200%",
+    "Mute"
+   ],
+   "default": "100%",
+   "bits": [
+    104,
+    106
+   ],
+   "core_flags": [],
+   "key": "Audio Mixer/YM2203 (OPN) volume",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Mixer",
+   "name": "YM3812 (OPL) volume",
+   "values": [
+    "100%",
+    "12%",
+    "25%",
+    "50%",
+    "75%",
+    "150%",
+    "200%",
+    "Mute"
+   ],
+   "default": "100%",
+   "bits": [
+    107,
+    109
+   ],
+   "core_flags": [],
+   "key": "Audio Mixer/YM3812 (OPL) volume",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Mixer",
+   "name": "OKI ADPCM volume",
+   "values": [
+    "100%",
+    "12%",
+    "25%",
+    "50%",
+    "75%",
+    "150%",
+    "200%",
+    "Mute"
+   ],
+   "default": "100%",
+   "bits": [
+    110,
+    112
+   ],
+   "core_flags": [],
+   "key": "Audio Mixer/OKI ADPCM volume",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "ActFancer_20260708.rbf",
+  "rbf_md5": "cbf83337687f168e4a3dbdc3a251932c",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:23:04",
+  "confstr_sha1": "8b4e9e88e433a51652f558114f4af4e20933d84c"
+ },
+ "buttons": {
+  "names": [
+   "Attack",
+   "Jump",
+   "Start",
+   "Coin",
+   "Pause"
+  ],
+  "pad": [
+   "A",
+   "B",
+   "Start",
+   "R",
+   "L"
+  ],
+  "pos": []
+ },
+ "dips": true
+}

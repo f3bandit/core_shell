@@ -1,0 +1,234 @@
+{
+ "coreshell_profile": 1,
+ "system": "superbreakout",
+ "variant": "arcade",
+ "name": "SuperBreakout",
+ "rbf": "_Arcade/cores/SuperBreakout",
+ "setname": null,
+ "core_name": "A.SBRKOUT",
+ "config_file": "A.SBRKOUT.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/A.SBRKOUT",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    14,
+    15
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Orientation",
+   "values": [
+    "Vert",
+    "Horz"
+   ],
+   "default": "Vert",
+   "bits": [
+    2,
+    2
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Orientation",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    3,
+    5
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Control",
+   "values": [
+    "Buttons",
+    "Analog Stick",
+    "Paddle"
+   ],
+   "default": "Buttons",
+   "bits": [
+    17,
+    18
+   ],
+   "core_flags": [],
+   "key": "Control",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Language",
+   "values": [
+    "English",
+    "German",
+    "French",
+    "Spanish"
+   ],
+   "default": "English",
+   "bits": [
+    10,
+    11
+   ],
+   "core_flags": [],
+   "key": "Language",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Balls",
+   "values": [
+    "3",
+    "5"
+   ],
+   "default": "3",
+   "bits": [
+    12,
+    12
+   ],
+   "core_flags": [],
+   "key": "Balls",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Bonus",
+   "values": [
+    "200",
+    "400",
+    "600",
+    "900",
+    "1200",
+    "1600",
+    "2000",
+    "None"
+   ],
+   "default": "200",
+   "bits": [
+    6,
+    8
+   ],
+   "core_flags": [],
+   "key": "Bonus",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Level",
+   "values": [
+    "Progresive",
+    "Cavity",
+    "Double"
+   ],
+   "default": "Progresive",
+   "bits": [
+    19,
+    20
+   ],
+   "core_flags": [],
+   "key": "Level",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Test",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    21,
+    21
+   ],
+   "core_flags": [],
+   "key": "Test",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Color",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    16,
+    16
+   ],
+   "core_flags": [],
+   "key": "Color",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "SuperBreakout_20240525.rbf",
+  "rbf_md5": "833231bef455cc41e479dae056d8b450",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:40:44",
+  "confstr_sha1": "d08b111b3ed56cf0e590010b43506b9db27713d5"
+ },
+ "buttons": {
+  "names": [
+   "Serve",
+   "Start 1P",
+   "Start 2P",
+   "Coin"
+  ],
+  "pad": [
+   "A",
+   "Start",
+   "Select",
+   "R"
+  ],
+  "pos": []
+ }
+}

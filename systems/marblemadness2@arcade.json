@@ -1,0 +1,216 @@
+{
+ "coreshell_profile": 1,
+ "system": "marblemadness2",
+ "variant": "arcade",
+ "name": "MarbleMadness2",
+ "rbf": "_Arcade/cores/MarbleMadness2",
+ "setname": null,
+ "core_name": "MarbleMadness2",
+ "config_file": "MarbleMadness2.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/MarbleMadness2",
+ "rom": {
+  "index": 2,
+  "type": "f",
+  "exts": [
+   "EEP"
+  ]
+ },
+ "slots": [
+  {
+   "index": 2,
+   "type": "f",
+   "exts": [
+    "EEP"
+   ],
+   "label": "Load EEPROM"
+  }
+ ],
+ "files": [
+  {
+   "index": 2,
+   "type": "f",
+   "exts": [
+    "EEP"
+   ],
+   "label": "Load EEPROM",
+   "page": 0,
+   "flags": [],
+   "remember_dir": false
+  }
+ ],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Save EEPROM",
+   "bits": [
+    5,
+    5
+   ],
+   "kind": "toggle",
+   "page": 0,
+   "flags": []
+  },
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "toggle",
+   "page": 0,
+   "flags": []
+  },
+  {
+   "name": "Reset and close OSD",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "Video",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    1,
+    2
+   ],
+   "core_flags": [],
+   "key": "Video/Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video",
+   "name": "CRT H-Sync Adjust",
+   "values": [
+    "0",
+    "+1",
+    "+2",
+    "+3",
+    "+4",
+    "+5",
+    "+6",
+    "+7",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    8,
+    11
+   ],
+   "core_flags": [],
+   "key": "Video/CRT H-Sync Adjust",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video",
+   "name": "CRT V-Sync Adjust",
+   "values": [
+    "0",
+    "+1",
+    "+2",
+    "+3",
+    "+4",
+    "+5",
+    "+6",
+    "+7",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    12,
+    15
+   ],
+   "core_flags": [],
+   "key": "Video/CRT V-Sync Adjust",
+   "mgl_ok": true
+  },
+  {
+   "page": "Controls",
+   "name": "Trackball/Mouse",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    3,
+    3
+   ],
+   "core_flags": [],
+   "key": "Controls/Trackball/Mouse",
+   "mgl_ok": true
+  },
+  {
+   "page": "Controls",
+   "name": "Trackball sensitivity",
+   "values": [
+    "100%",
+    "50%",
+    "25%",
+    "200%"
+   ],
+   "default": "100%",
+   "bits": [
+    6,
+    7
+   ],
+   "core_flags": [],
+   "key": "Controls/Trackball sensitivity",
+   "mgl_ok": true
+  },
+  {
+   "page": "Controls",
+   "name": "Service/Test mode",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    4,
+    4
+   ],
+   "core_flags": [],
+   "key": "Controls/Service/Test mode",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "MarbleMadness2_20260904.rbf",
+  "rbf_md5": "f174c5be1960eef1cb6cc331de81828e",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:32:08",
+  "confstr_sha1": "2100a47b1aa728a029fadf88431d604d89e1dd7e"
+ },
+ "dips": true
+}

@@ -1,0 +1,311 @@
+{
+ "coreshell_profile": 1,
+ "system": "spaceinvaders",
+ "variant": "arcade",
+ "name": "SpaceInvaders",
+ "rbf": "_Arcade/cores/SpaceInvaders",
+ "setname": null,
+ "core_name": "A.INVADERS",
+ "config_file": "A.INVADERS.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/A.INVADERS",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    25,
+    26
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Orientation",
+   "values": [
+    "Vert",
+    "Horz"
+   ],
+   "default": "Vert",
+   "bits": [
+    2,
+    2
+   ],
+   "core_flags": [
+    "H1",
+    "H0"
+   ],
+   "key": "Orientation",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    3,
+    5
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Flip Screen (Vert only)",
+   "values": [
+    "No",
+    "Yes"
+   ],
+   "default": "No",
+   "bits": [
+    6,
+    6
+   ],
+   "core_flags": [],
+   "key": "Flip Screen (Vert only)",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "CRT H-Sync Adjust",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    16,
+    19
+   ],
+   "core_flags": [],
+   "key": "CRT H-Sync Adjust",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "CRT V-Sync Adjust",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    20,
+    23
+   ],
+   "core_flags": [],
+   "key": "CRT V-Sync Adjust",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Autosave Hiscores",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    27,
+    27
+   ],
+   "core_flags": [
+    "H4"
+   ],
+   "key": "Autosave Hiscores",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause options",
+   "name": "Pause when OSD is open",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    28,
+    28
+   ],
+   "core_flags": [],
+   "key": "Pause options/Pause when OSD is open",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause options",
+   "name": "Dim video after 10s",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    29,
+    29
+   ],
+   "core_flags": [],
+   "key": "Pause options/Dim video after 10s",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Overlay",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    8,
+    8
+   ],
+   "core_flags": [],
+   "key": "Overlay",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Background Graphic",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    10,
+    10
+   ],
+   "core_flags": [],
+   "key": "Background Graphic",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Gun Control",
+   "values": [
+    "Joy1",
+    "Joy2",
+    "Mouse",
+    "Disabled"
+   ],
+   "default": "Joy1",
+   "bits": [
+    12,
+    13
+   ],
+   "core_flags": [
+    "H2"
+   ],
+   "key": "Gun Control",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Crosshair",
+   "values": [
+    "Small",
+    "Medium",
+    "Big",
+    "None"
+   ],
+   "default": "Small",
+   "bits": [
+    14,
+    15
+   ],
+   "core_flags": [
+    "H3"
+   ],
+   "key": "Crosshair",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "SpaceInvaders_20260622.rbf",
+  "rbf_md5": "4660f18cfa9d39ec1b17a8e9d68dc27a",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:40:07",
+  "confstr_sha1": "63269785f1cb44a8a7d0b0ef7356f7b20f433418"
+ },
+ "buttons": {
+  "names": [
+   "Fire 1",
+   "Fire 2",
+   "Fire 3",
+   "Fire 4",
+   "Start 1P",
+   "Start 2P",
+   "Coin",
+   "Pause"
+  ],
+  "pad": [],
+  "pos": []
+ },
+ "dips": true
+}

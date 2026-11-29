@@ -1,0 +1,302 @@
+{
+ "coreshell_profile": 1,
+ "system": "uplframebuffer",
+ "variant": "arcade",
+ "name": "UPLFramebuffer",
+ "rbf": "_Arcade/cores/UPLFramebuffer",
+ "setname": null,
+ "core_name": "UPLFRAMEBUFFER",
+ "config_file": "UPLFRAMEBUFFER.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/UPLFRAMEBUFFER",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "Video Options",
+   "name": "Aspect Ratio",
+   "values": [
+    "Original",
+    "Full screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    13,
+    14
+   ],
+   "core_flags": [],
+   "key": "Video Options/Aspect Ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Options",
+   "name": "Orientation",
+   "values": [
+    "Vert",
+    "Horz"
+   ],
+   "default": "Vert",
+   "bits": [
+    12,
+    12
+   ],
+   "core_flags": [],
+   "key": "Video Options/Orientation",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Options",
+   "name": "HDMI Flip",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    11,
+    11
+   ],
+   "core_flags": [],
+   "key": "Video Options/HDMI Flip",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Options",
+   "name": "CRT Flip",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    22,
+    22
+   ],
+   "core_flags": [],
+   "key": "Video Options/CRT Flip",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Options",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    15,
+    17
+   ],
+   "core_flags": [],
+   "key": "Video Options/Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Options",
+   "name": "H Position (CRT)",
+   "values": [
+    "0",
+    "+1",
+    "+2",
+    "+3",
+    "+4",
+    "+5",
+    "+6",
+    "+7",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    32,
+    35
+   ],
+   "core_flags": [],
+   "key": "Video Options/H Position (CRT)",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Options",
+   "name": "V Position (CRT)",
+   "values": [
+    "0",
+    "+1",
+    "+2",
+    "+3",
+    "+4",
+    "+5",
+    "+6",
+    "+7",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    36,
+    39
+   ],
+   "core_flags": [],
+   "key": "Video Options/V Position (CRT)",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause Options",
+   "name": "Pause when OSD is open",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    25,
+    25
+   ],
+   "core_flags": [],
+   "key": "Pause Options/Pause when OSD is open",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause Options",
+   "name": "Dim video after 10s",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    26,
+    26
+   ],
+   "core_flags": [],
+   "key": "Pause Options/Dim video after 10s",
+   "mgl_ok": true
+  },
+  {
+   "page": "High Score Options",
+   "name": "Autosave Hiscores",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    27,
+    27
+   ],
+   "core_flags": [],
+   "key": "High Score Options/Autosave Hiscores",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "SDRAM Rd Latch",
+   "values": [
+    "Auto",
+    "Normal",
+    "Early",
+    "Late",
+    "Later"
+   ],
+   "default": "Auto",
+   "bits": [
+    19,
+    21
+   ],
+   "core_flags": [],
+   "key": "SDRAM Rd Latch",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "SDRAM Clk Phase",
+   "values": [
+    "Auto",
+    "0.0ns",
+    "1.0ns",
+    "2.1ns",
+    "3.1ns",
+    "4.2ns",
+    "5.2ns",
+    "6.3ns",
+    "7.3ns",
+    "8.3ns",
+    "9.4ns",
+    "10.4ns",
+    "11.5ns",
+    "12.5ns",
+    "13.5ns",
+    "14.6ns"
+   ],
+   "default": "Auto",
+   "bits": [
+    28,
+    31
+   ],
+   "core_flags": [],
+   "key": "SDRAM Clk Phase",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "UPLFramebuffer_20261114.rbf",
+  "rbf_md5": "afcbeacbdd66a0be8b06204fe1c651b5",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:42:58",
+  "confstr_sha1": "1b30f39f57c88e5067205b0ea1695715075a3478"
+ },
+ "buttons": {
+  "names": [
+   "Attack",
+   "Jump",
+   "Coin",
+   "Start 1P",
+   "Start 2P",
+   "Pause"
+  ],
+  "pad": [
+   "A",
+   "B",
+   "Select",
+   "Start",
+   "R",
+   "L"
+  ],
+  "pos": []
+ },
+ "dips": true
+}

@@ -1,0 +1,273 @@
+{
+ "coreshell_profile": 1,
+ "system": "dcon",
+ "variant": "arcade",
+ "name": "DCon",
+ "rbf": "_Arcade/cores/DCon",
+ "setname": null,
+ "core_name": "DCon",
+ "config_file": "DCon.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/DCon",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "toggle",
+   "page": 0,
+   "flags": []
+  },
+  {
+   "name": "Reset and close OSD",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "Video",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    121,
+    122
+   ],
+   "core_flags": [],
+   "key": "Video/Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video",
+   "name": "Scale",
+   "values": [
+    "Normal",
+    "V-Integer",
+    "Narrower HV-Integer",
+    "Wider HV-Integer",
+    "HV-Integer"
+   ],
+   "default": "Normal",
+   "bits": [
+    5,
+    7
+   ],
+   "core_flags": [],
+   "key": "Video/Scale",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video",
+   "name": "Refresh Rate",
+   "values": [
+    "Original 59.4Hz",
+    "60Hz"
+   ],
+   "default": "Original 59.4Hz",
+   "bits": [
+    19,
+    19
+   ],
+   "core_flags": [],
+   "key": "Video/Refresh Rate",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video",
+   "name": "Clean Pause",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    18,
+    18
+   ],
+   "core_flags": [],
+   "key": "Video/Clean Pause",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio",
+   "name": "FM (YM2151) volume",
+   "values": [
+    "100%",
+    "12%",
+    "25%",
+    "50%",
+    "75%",
+    "150%",
+    "200%",
+    "Mute"
+   ],
+   "default": "100%",
+   "bits": [
+    86,
+    88
+   ],
+   "core_flags": [],
+   "key": "Audio/FM (YM2151) volume",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio",
+   "name": "OKI ADPCM volume",
+   "values": [
+    "100%",
+    "12%",
+    "25%",
+    "50%",
+    "75%",
+    "150%",
+    "200%",
+    "Mute"
+   ],
+   "default": "100%",
+   "bits": [
+    89,
+    91
+   ],
+   "core_flags": [],
+   "key": "Audio/OKI ADPCM volume",
+   "mgl_ok": true
+  },
+  {
+   "page": "Debug",
+   "name": "BG Layer",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    30,
+    30
+   ],
+   "core_flags": [],
+   "key": "Debug/BG Layer",
+   "mgl_ok": true
+  },
+  {
+   "page": "Debug",
+   "name": "Mid Layer",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    31,
+    31
+   ],
+   "core_flags": [],
+   "key": "Debug/Mid Layer",
+   "mgl_ok": true
+  },
+  {
+   "page": "Debug",
+   "name": "FG Layer",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    32,
+    32
+   ],
+   "core_flags": [],
+   "key": "Debug/FG Layer",
+   "mgl_ok": true
+  },
+  {
+   "page": "Debug",
+   "name": "Text Layer",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    29,
+    29
+   ],
+   "core_flags": [],
+   "key": "Debug/Text Layer",
+   "mgl_ok": true
+  },
+  {
+   "page": "Debug",
+   "name": "Sprites",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    33,
+    33
+   ],
+   "core_flags": [],
+   "key": "Debug/Sprites",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "DCon_20260530.rbf",
+  "rbf_md5": "02eda1e9d359121b5ddda3a621f1ec00",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:26:49",
+  "confstr_sha1": "6cc4a589db1d89d5b1505ba636f64a36af87d985"
+ },
+ "buttons": {
+  "names": [
+   "Fire",
+   "Bomb",
+   "-",
+   "-",
+   "-",
+   "-",
+   "Start",
+   "Coin",
+   "Pause",
+   "Start 2P",
+   "Coin 2P"
+  ],
+  "pad": [
+   "A",
+   "B",
+   "",
+   "",
+   "",
+   "",
+   "Start",
+   "R",
+   "L",
+   "Select",
+   ""
+  ],
+  "pos": []
+ },
+ "dips": true
+}

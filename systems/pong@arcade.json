@@ -1,0 +1,140 @@
+{
+ "coreshell_profile": 1,
+ "system": "pong",
+ "variant": "arcade",
+ "name": "Pong",
+ "rbf": "_Arcade/cores/Pong",
+ "setname": null,
+ "core_name": "A.PONG",
+ "config_file": "A.PONG.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/A.PONG",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    14,
+    15
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    3,
+    5
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Max Points",
+   "values": [
+    "11",
+    "15"
+   ],
+   "default": "11",
+   "bits": [
+    8,
+    8
+   ],
+   "core_flags": [],
+   "key": "Max Points",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Control P1",
+   "values": [
+    "Y",
+    "X",
+    "Inv-X",
+    "Paddle"
+   ],
+   "default": "Y",
+   "bits": [
+    9,
+    10
+   ],
+   "core_flags": [],
+   "key": "Control P1",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Control P2",
+   "values": [
+    "Y",
+    "X",
+    "Inv-X",
+    "Paddle"
+   ],
+   "default": "Y",
+   "bits": [
+    11,
+    12
+   ],
+   "core_flags": [],
+   "key": "Control P2",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "Pong_20240601.rbf",
+  "rbf_md5": "43d5ac686a8e60b09e64b545b594b71c",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:33:58",
+  "confstr_sha1": "b4e86fa3c231f96a47f553a88e2c587258b9feae"
+ },
+ "buttons": {
+  "names": [
+   "Start"
+  ],
+  "pad": [
+   "Start"
+  ],
+  "pos": []
+ }
+}

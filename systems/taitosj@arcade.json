@@ -1,0 +1,186 @@
+{
+ "coreshell_profile": 1,
+ "system": "taitosj",
+ "variant": "arcade",
+ "name": "TaitoSJ",
+ "rbf": "_Arcade/cores/TaitoSJ",
+ "setname": null,
+ "core_name": "A.TAITO SYSTEM SJ",
+ "config_file": "A.TAITO SYSTEM SJ.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/A.TAITO SYSTEM SJ",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen"
+   ],
+   "default": "Original",
+   "bits": [
+    29,
+    30
+   ],
+   "core_flags": [],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Orientation",
+   "values": [
+    "Horizontal",
+    "Vertical"
+   ],
+   "default": "Horizontal",
+   "bits": [
+    2,
+    2
+   ],
+   "core_flags": [],
+   "key": "Orientation",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    3,
+    5
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Autosave Hiscores",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    28,
+    28
+   ],
+   "core_flags": [
+    "H1"
+   ],
+   "key": "Autosave Hiscores",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause options",
+   "name": "Pause when OSD is open",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    25,
+    25
+   ],
+   "core_flags": [],
+   "key": "Pause options/Pause when OSD is open",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause options",
+   "name": "Dim video after 10s",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    26,
+    26
+   ],
+   "core_flags": [],
+   "key": "Pause options/Dim video after 10s",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "TaitoSJ_20260321.rbf",
+  "rbf_md5": "ddeb1e96bfd8456968f152bc3d4a789d",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:41:31",
+  "confstr_sha1": "8816c288af81d1933230db18cd869987f5743dcb"
+ },
+ "buttons": {
+  "names": [
+   "Button 1",
+   "Button 2",
+   "Coin A",
+   "Start 1P",
+   "Coin B",
+   "Start 2P",
+   "Service",
+   "Pause",
+   "Gun Right",
+   "Gun Left",
+   "Gun Down",
+   "Gun Up"
+  ],
+  "pad": [
+   "A",
+   "B",
+   "Select",
+   "Start",
+   "X",
+   "Y",
+   "L",
+   "R",
+   "Rright",
+   "Rleft",
+   "Rdown",
+   "Rup"
+  ],
+  "pos": [
+   "A",
+   "B",
+   "Select",
+   "Start",
+   "L",
+   "R",
+   "Y",
+   "X",
+   "Rright",
+   "Rleft",
+   "Rdown",
+   "Rup"
+  ]
+ },
+ "dips": true
+}

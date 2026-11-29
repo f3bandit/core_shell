@@ -1,0 +1,229 @@
+{
+ "coreshell_profile": 1,
+ "system": "decocassette",
+ "variant": "arcade",
+ "name": "DECOCassette",
+ "rbf": "_Arcade/cores/DECOCassette",
+ "setname": null,
+ "core_name": "DECOCassette",
+ "config_file": "DECOCassette.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/DECOCassette",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "Video Options",
+   "name": "Aspect Ratio",
+   "values": [
+    "3:4",
+    "Original"
+   ],
+   "default": "3:4",
+   "bits": [
+    1,
+    1
+   ],
+   "core_flags": [],
+   "key": "Video Options/Aspect Ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Options",
+   "name": "Orientation",
+   "values": [
+    "Vertical",
+    "Horizontal"
+   ],
+   "default": "Vertical",
+   "bits": [
+    2,
+    2
+   ],
+   "core_flags": [],
+   "key": "Video Options/Orientation",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Options",
+   "name": "Flip Screen",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    12,
+    12
+   ],
+   "core_flags": [],
+   "key": "Video Options/Flip Screen",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Options",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    15,
+    17
+   ],
+   "core_flags": [],
+   "key": "Video Options/Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause Options",
+   "name": "Pause when OSD is open",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    25,
+    25
+   ],
+   "core_flags": [],
+   "key": "Pause Options/Pause when OSD is open",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause Options",
+   "name": "Dim video after 10s",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    26,
+    26
+   ],
+   "core_flags": [],
+   "key": "Pause Options/Dim video after 10s",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Autosave Hiscores",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    24,
+    24
+   ],
+   "core_flags": [],
+   "key": "Autosave Hiscores",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Fast Load",
+   "values": [
+    "Off",
+    "2x",
+    "4x",
+    "8x",
+    "16x",
+    "PLAID"
+   ],
+   "default": "Off",
+   "bits": [
+    27,
+    29
+   ],
+   "core_flags": [],
+   "key": "Fast Load",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "SDRAM Clk Phase",
+   "values": [
+    "Auto",
+    "0.0ns",
+    "0.7ns",
+    "1.3ns",
+    "2.0ns",
+    "2.6ns",
+    "3.3ns",
+    "3.9ns",
+    "4.6ns",
+    "5.2ns",
+    "5.9ns",
+    "6.5ns",
+    "7.2ns",
+    "7.8ns",
+    "8.5ns",
+    "9.1ns"
+   ],
+   "default": "Auto",
+   "bits": [
+    18,
+    21
+   ],
+   "core_flags": [],
+   "key": "SDRAM Clk Phase",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "DECOCassette_20261114.rbf",
+  "rbf_md5": "246152129880c941e953d2566d0b6a99",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:26:53",
+  "confstr_sha1": "2f177c206fb64ff581d5e1f83e8f0c51f627c23e"
+ },
+ "buttons": {
+  "names": [
+   "Button 1",
+   "Button 2",
+   "Coin",
+   "Start 1P",
+   "Start 2P",
+   "Pause",
+   "R Right",
+   "R Left",
+   "R Down",
+   "R Up"
+  ],
+  "pad": [
+   "A",
+   "B",
+   "Select",
+   "Start",
+   "R",
+   "L"
+  ],
+  "pos": []
+ },
+ "dips": true
+}

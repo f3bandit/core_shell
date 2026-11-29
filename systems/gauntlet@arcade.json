@@ -1,0 +1,193 @@
+{
+ "coreshell_profile": 1,
+ "system": "gauntlet",
+ "variant": "arcade",
+ "name": "Gauntlet",
+ "rbf": "_Arcade/cores/Gauntlet",
+ "setname": null,
+ "core_name": "A.GAUNTLET",
+ "config_file": "A.GAUNTLET.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/A.GAUNTLET",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    6,
+    6
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    0,
+    1
+   ],
+   "core_flags": [],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    2,
+    4
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Warrior",
+   "values": [
+    "Joystick 1",
+    "Joystick 2",
+    "Joystick 3",
+    "Joystick 4"
+   ],
+   "default": "Joystick 1",
+   "bits": [
+    10,
+    11
+   ],
+   "core_flags": [
+    "h2"
+   ],
+   "key": "Warrior",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Valkyrie",
+   "values": [
+    "Joystick 2",
+    "Joystick 3",
+    "Joystick 4",
+    "Joystick 1"
+   ],
+   "default": "Joystick 2",
+   "bits": [
+    12,
+    13
+   ],
+   "core_flags": [
+    "h2"
+   ],
+   "key": "Valkyrie",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Wizard",
+   "values": [
+    "Joystick 3",
+    "Joystick 4",
+    "Joystick 1",
+    "Joystick 2"
+   ],
+   "default": "Joystick 3",
+   "bits": [
+    14,
+    15
+   ],
+   "core_flags": [
+    "h2"
+   ],
+   "key": "Wizard",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Elf",
+   "values": [
+    "Joystick 4",
+    "Joystick 1",
+    "Joystick 2",
+    "Joystick 3"
+   ],
+   "default": "Joystick 4",
+   "bits": [
+    16,
+    17
+   ],
+   "core_flags": [
+    "h2"
+   ],
+   "key": "Elf",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Service",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    5,
+    5
+   ],
+   "core_flags": [],
+   "key": "Service",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "Gauntlet_20250425.rbf",
+  "rbf_md5": "5f9929ae5f73687cc280dfe493dae465",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:29:30",
+  "confstr_sha1": "1a137f69594cc3f27e2c3cc78138f0affadbe50e"
+ },
+ "buttons": {
+  "names": [
+   "Button1",
+   "Button2",
+   "Button3",
+   "Button4",
+   "Coin",
+   "VStart"
+  ],
+  "pad": [
+   "A",
+   "B",
+   "X",
+   "Y",
+   "R",
+   "Start"
+  ],
+  "pos": []
+ },
+ "dips": true
+}

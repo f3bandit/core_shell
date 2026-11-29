@@ -1,0 +1,406 @@
+{
+ "coreshell_profile": 1,
+ "system": "skysmasher",
+ "variant": "arcade",
+ "name": "SkySmasher",
+ "rbf": "_Arcade/cores/SkySmasher",
+ "setname": null,
+ "core_name": "SkySmasher",
+ "config_file": "SkySmasher.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/SkySmasher",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "toggle",
+   "page": 0,
+   "flags": []
+  },
+  {
+   "name": "Reset and close OSD",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "Video",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    121,
+    122
+   ],
+   "core_flags": [],
+   "key": "Video/Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video",
+   "name": "Rotate",
+   "values": [
+    "No",
+    "CCW (TATE)",
+    "CW"
+   ],
+   "default": "No",
+   "bits": [
+    1,
+    2
+   ],
+   "core_flags": [],
+   "key": "Video/Rotate",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video",
+   "name": "Flip 180",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    3,
+    3
+   ],
+   "core_flags": [],
+   "key": "Video/Flip 180",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video",
+   "name": "Scale",
+   "values": [
+    "Normal",
+    "V-Integer",
+    "Narrower HV-Integer",
+    "Wider HV-Integer",
+    "HV-Integer"
+   ],
+   "default": "Normal",
+   "bits": [
+    5,
+    7
+   ],
+   "core_flags": [],
+   "key": "Video/Scale",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video",
+   "name": "Refresh Rate",
+   "values": [
+    "Original 59.4Hz",
+    "60Hz"
+   ],
+   "default": "Original 59.4Hz",
+   "bits": [
+    19,
+    19
+   ],
+   "core_flags": [],
+   "key": "Video/Refresh Rate",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video",
+   "name": "Clean Pause",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    18,
+    18
+   ],
+   "core_flags": [],
+   "key": "Video/Clean Pause",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video",
+   "name": "Analog VGA H-Shift",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "52",
+    "53",
+    "54",
+    "55",
+    "56",
+    "57",
+    "58",
+    "59",
+    "60",
+    "61",
+    "62",
+    "63"
+   ],
+   "default": "0",
+   "bits": [
+    92,
+    97
+   ],
+   "core_flags": [],
+   "key": "Video/Analog VGA H-Shift",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video",
+   "name": "Analog VGA V-Shift",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "default": "0",
+   "bits": [
+    23,
+    25
+   ],
+   "core_flags": [],
+   "key": "Video/Analog VGA V-Shift",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio",
+   "name": "FM (YM2151) volume",
+   "values": [
+    "100%",
+    "12%",
+    "25%",
+    "50%",
+    "75%",
+    "150%",
+    "200%",
+    "Mute"
+   ],
+   "default": "100%",
+   "bits": [
+    86,
+    88
+   ],
+   "core_flags": [],
+   "key": "Audio/FM (YM2151) volume",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio",
+   "name": "OKI ADPCM volume",
+   "values": [
+    "100%",
+    "12%",
+    "25%",
+    "50%",
+    "75%",
+    "150%",
+    "200%",
+    "Mute"
+   ],
+   "default": "100%",
+   "bits": [
+    89,
+    91
+   ],
+   "core_flags": [],
+   "key": "Audio/OKI ADPCM volume",
+   "mgl_ok": true
+  },
+  {
+   "page": "Debug",
+   "name": "BG Layer",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    30,
+    30
+   ],
+   "core_flags": [],
+   "key": "Debug/BG Layer",
+   "mgl_ok": true
+  },
+  {
+   "page": "Debug",
+   "name": "Mid Layer",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    31,
+    31
+   ],
+   "core_flags": [],
+   "key": "Debug/Mid Layer",
+   "mgl_ok": true
+  },
+  {
+   "page": "Debug",
+   "name": "FG Layer",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    32,
+    32
+   ],
+   "core_flags": [],
+   "key": "Debug/FG Layer",
+   "mgl_ok": true
+  },
+  {
+   "page": "Debug",
+   "name": "Text Layer",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    29,
+    29
+   ],
+   "core_flags": [],
+   "key": "Debug/Text Layer",
+   "mgl_ok": true
+  },
+  {
+   "page": "Debug",
+   "name": "Sprites",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    33,
+    33
+   ],
+   "core_flags": [],
+   "key": "Debug/Sprites",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "SkySmasher_20260608.rbf",
+  "rbf_md5": "0970f57fbd956d7f13ce2e378a99503e",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:39:44",
+  "confstr_sha1": "a8efc1a1932c4fed5a90a72858d4eeceb5fdf474"
+ },
+ "buttons": {
+  "names": [
+   "Fire",
+   "Roll",
+   "Dynamite",
+   "Service",
+   "-",
+   "-",
+   "Start",
+   "Coin",
+   "Pause",
+   "Start 2P",
+   "Coin 2P"
+  ],
+  "pad": [
+   "A",
+   "B",
+   "X",
+   "Y",
+   "",
+   "",
+   "Start",
+   "R",
+   "L",
+   "Select",
+   ""
+  ],
+  "pos": []
+ },
+ "dips": true
+}

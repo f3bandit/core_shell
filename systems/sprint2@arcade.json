@@ -1,0 +1,198 @@
+{
+ "coreshell_profile": 1,
+ "system": "sprint2",
+ "variant": "arcade",
+ "name": "Sprint2",
+ "rbf": "_Arcade/cores/Sprint2",
+ "setname": null,
+ "core_name": "A.SPRINT2",
+ "config_file": "A.SPRINT2.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/A.SPRINT2",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    14,
+    15
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    3,
+    5
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Oil Slicks",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    8,
+    8
+   ],
+   "core_flags": [],
+   "key": "Oil Slicks",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Cycle tracks on demo",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    9,
+    9
+   ],
+   "core_flags": [],
+   "key": "Cycle tracks on demo",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Extended Play",
+   "values": [
+    "extended",
+    "normal"
+   ],
+   "default": "extended",
+   "bits": [
+    10,
+    10
+   ],
+   "core_flags": [],
+   "key": "Extended Play",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Game time",
+   "values": [
+    "150 Sec",
+    "120 Sec",
+    "90 Sec",
+    "60 Sec"
+   ],
+   "default": "150 Sec",
+   "bits": [
+    11,
+    12
+   ],
+   "core_flags": [],
+   "key": "Game time",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Test",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    13,
+    13
+   ],
+   "core_flags": [],
+   "key": "Test",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Color",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    16,
+    16
+   ],
+   "core_flags": [],
+   "key": "Color",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "Sprint2_20240527.rbf",
+  "rbf_md5": "d1bf8a25aa531f8f5206fc85d7ae02c7",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:40:21",
+  "confstr_sha1": "a69eca84b9dc1c050429251c369527d1e0307086"
+ },
+ "buttons": {
+  "names": [
+   "Gas",
+   "GearUp",
+   "GearDown",
+   "Next Track",
+   "Start 1P",
+   "Start 2P",
+   "Coin"
+  ],
+  "pad": [
+   "A",
+   "R",
+   "L",
+   "X",
+   "Start",
+   "Select",
+   "X"
+  ],
+  "pos": []
+ }
+}

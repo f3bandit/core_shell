@@ -1,0 +1,94 @@
+{
+ "coreshell_profile": 1,
+ "system": "spacerace",
+ "variant": "arcade",
+ "name": "SpaceRace",
+ "rbf": "_Arcade/cores/SpaceRace",
+ "setname": null,
+ "core_name": "A.SPACERACE",
+ "config_file": "A.SPACERACE.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/A.SPACERACE",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    2,
+    3
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    4,
+    6
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "SpaceRace_20240527.rbf",
+  "rbf_md5": "f85a96ad29ce1e43c487644202fdb332",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:40:12",
+  "confstr_sha1": "f457f595ef62d7b0699b2426fc7f022ca35de81c"
+ },
+ "buttons": {
+  "names": [
+   "Coin",
+   "Start"
+  ],
+  "pad": [
+   "R",
+   "Start"
+  ],
+  "pos": [
+   "Select",
+   "Start"
+  ]
+ },
+ "dips": true
+}

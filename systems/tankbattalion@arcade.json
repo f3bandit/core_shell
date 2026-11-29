@@ -1,0 +1,193 @@
+{
+ "coreshell_profile": 1,
+ "system": "tankbattalion",
+ "variant": "arcade",
+ "name": "TankBattalion",
+ "rbf": "_Arcade/cores/TankBattalion",
+ "setname": null,
+ "core_name": "A.TANKBATTALION",
+ "config_file": "A.TANKBATTALION.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/A.TANKBATTALION",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    19,
+    20
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Orientation",
+   "values": [
+    "Vert",
+    "Horz"
+   ],
+   "default": "Vert",
+   "bits": [
+    2,
+    2
+   ],
+   "core_flags": [
+    "H1",
+    "H0"
+   ],
+   "key": "Orientation",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    3,
+    5
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Test Mode",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    8,
+    8
+   ],
+   "core_flags": [],
+   "key": "Test Mode",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Lives",
+   "values": [
+    "3",
+    "2"
+   ],
+   "default": "3",
+   "bits": [
+    9,
+    9
+   ],
+   "core_flags": [],
+   "key": "Lives",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Bonus",
+   "values": [
+    "20000",
+    "10000",
+    "None",
+    "15000"
+   ],
+   "default": "20000",
+   "bits": [
+    10,
+    11
+   ],
+   "core_flags": [],
+   "key": "Bonus",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Coinage",
+   "values": [
+    "1 Coin/1 Credit",
+    "2 Coins/1 Credit",
+    "1 Coin/2 Credits",
+    "Freeplay"
+   ],
+   "default": "1 Coin/1 Credit",
+   "bits": [
+    12,
+    13
+   ],
+   "core_flags": [],
+   "key": "Coinage",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Cabinet",
+   "values": [
+    "Upright",
+    "Cocktail"
+   ],
+   "default": "Upright",
+   "bits": [
+    14,
+    14
+   ],
+   "core_flags": [],
+   "key": "Cabinet",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "TankBattalion_20261005.rbf",
+  "rbf_md5": "cdb855b5eb9e7f7c5695e3d8f9232b14",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:41:40",
+  "confstr_sha1": "26f5dc64f89e90c018f29caf67246f3d8504d498"
+ },
+ "buttons": {
+  "names": [
+   "A",
+   "Start",
+   "Select",
+   "Left",
+   "Right"
+  ],
+  "pad": [],
+  "pos": []
+ }
+}

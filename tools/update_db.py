@@ -11,7 +11,9 @@ core:
     dumped once on the SS1 (tools/dump_confstr.py) and imported with
     tools/profiles_from_dumps.py.
 
-Arcade cores are left out (MRAs already run them). Run by the scheduled
+Arcade cores too (an arcade game's .mra names its core; the profile is the
+core's menu, buttons and DIP switches, for the in-game menu), from the Edo
+Tensei forks of MiSTer-devel's Arcade-* repos (edo_forks.txt). Run by the scheduled
 GitHub Action, or by hand:
 
     python3 tools/update_db.py [--dry-run] [--only <path substring>]
@@ -88,7 +90,7 @@ def is_arcade(path):
 
 
 def installed_cores():
-    """{path: {md5, db, url}} for every non-arcade .rbf Update All knows."""
+    """{path: {md5, db, url}} for every .rbf Update All knows."""
     out = {}
     for url in SOURCES:
         try:
@@ -101,7 +103,7 @@ def installed_cores():
         for a in d.get('archives', {}).values():
             entries += list(a.get('summary_inline', {}).get('files', {}).items())
         for path, f in entries:
-            if not path.endswith('.rbf') or is_arcade(path) or 'hash' not in f:
+            if not path.endswith('.rbf') or 'hash' not in f:
                 continue
             out[path] = {'md5': f['hash'], 'db': d.get('db_id', url),
                          'url': f.get('url') or (base + path if base else None)}
@@ -165,6 +167,34 @@ def confstr_at(d, commit):
     return None, None
 
 
+EDO_FORKS = os.path.join(ROOT, 'edo_forks.txt')
+_ARC = re.compile(r'^EdoTensei_Arcade-(.+?)(?:_mister)?$', re.I)
+
+
+def arcade_repos(path=EDO_FORKS):
+    """{'defender': 'EdoTensei_Arcade-Defender_MiSTer', ...}: the Edo Tensei forks of MiSTer-devel's arcade repos."""
+    out = {}
+    try:
+        with open(path, encoding='utf-8') as f:
+            for line in f:
+                name = line.split()[0] if line.split() else ''
+                m = _ARC.match(name)
+                if m:
+                    out[m.group(1).lower()] = name
+    except OSError:
+        pass
+    return out
+
+
+def arcade_candidates(name, repos):
+    """The arcade repos that may have built this core: its own name first (Defender_20260714.rbf ->
+    Arcade-Defender), then the repos whose name it starts with, longest first (Alpha68kMD -> Arcade-Alpha68k)."""
+    base = re.sub(r'(_\d{8})?\.rbf$', '', name).lower()
+    out = [repos[base]] if base in repos else []
+    out += [repos[k] for k in sorted(repos, key=len, reverse=True) if k != base and base.startswith(k)][:2]
+    return [('f3bandit', r) for r in out]
+
+
 def edo(owner, repo):
     """A MiSTer-devel repository through its Edo Tensei fork (f3bandit/EdoTensei_<repo>: the same commits, brought up to
     MiSTer-devel's every day); anyone else's as it is."""
@@ -179,15 +209,18 @@ def trace_source(path, entry):
     if m and (m.group(1), m.group(2)) != ('MiSTer-devel', 'Distribution_MiSTer'):
         candidates.append(edo(m.group(1), m.group(2)))  # db points straight at the core's repo
     base = re.sub(r'(_\d{8})?\.rbf$', '', name)
-    if edo('MiSTer-devel', base + '_MiSTer') not in candidates:
+    if is_arcade(path):
+        candidates += [c for c in arcade_candidates(name, arcade_repos()) if c not in candidates]
+    elif edo('MiSTer-devel', base + '_MiSTer') not in candidates:
         candidates.append(edo('MiSTer-devel', base + '_MiSTer'))
+    names = (name, 'Arcade-' + name) if is_arcade(path) else (name,)   # (Distribution drops "Arcade-")
     for owner, repo in candidates:
         d = clone(owner, repo)
         if not d:
             continue
         try:
             rels = [f for f in git(d, 'ls-tree', '-r', '--name-only', 'origin/HEAD').split('\n')
-                    if os.path.basename(f) == name]
+                    if os.path.basename(f) in names]
         except subprocess.CalledProcessError:
             continue
         for rel in rels:
@@ -256,7 +289,7 @@ def main(argv):
         with open(CHANGES, 'w', encoding='utf-8') as f:
             json.dump(changes, f, indent=1)
             f.write('\n')
-    print('cores in Update All (non-arcade): %d, profiles: %d' % (len(cores), len(profs)))
+    print('cores in Update All: %d (arcade %d), profiles: %d' % (len(cores), sum(map(is_arcade, cores)), len(profs)))
     print('rebuilt from source: %d' % len(updated))
     for fname, path, n in updated:
         print('  %-30s %-45s %d options' % (fname, path, n))

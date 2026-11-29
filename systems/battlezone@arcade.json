@@ -1,0 +1,92 @@
+{
+ "coreshell_profile": 1,
+ "system": "battlezone",
+ "variant": "arcade",
+ "name": "BattleZone",
+ "rbf": "_Arcade/cores/BattleZone",
+ "setname": null,
+ "core_name": "A.BATTLEZONE",
+ "config_file": "A.BATTLEZONE.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/A.BATTLEZONE",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    14,
+    15
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Self Test",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    3,
+    3
+   ],
+   "core_flags": [],
+   "key": "Self Test",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "BattleZone_20240525.rbf",
+  "rbf_md5": "22cd0b44dc7c369dbdcc99fe21ac9b65",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:24:08",
+  "confstr_sha1": "3a050733b2e1b3aa7bae245d1e50aa1fce0dfa51"
+ },
+ "buttons": {
+  "names": [
+   "fire",
+   "Start 1P",
+   "Start 2P",
+   "Coin"
+  ],
+  "pad": [
+   "A",
+   "Start",
+   "Select",
+   "R"
+  ],
+  "pos": []
+ },
+ "dips": true
+}

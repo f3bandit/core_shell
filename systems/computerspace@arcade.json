@@ -1,0 +1,90 @@
+{
+ "coreshell_profile": 1,
+ "system": "computerspace",
+ "variant": "arcade",
+ "name": "ComputerSpace",
+ "rbf": "_Arcade/cores/ComputerSpace",
+ "setname": null,
+ "core_name": "A.COMSPC",
+ "config_file": "A.COMSPC.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/A.COMSPC",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    3,
+    4
+   ],
+   "core_flags": [],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Color",
+   "values": [
+    "No",
+    "Yes"
+   ],
+   "default": "No",
+   "bits": [
+    2,
+    2
+   ],
+   "core_flags": [],
+   "key": "Color",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "ComputerSpace_20240525.rbf",
+  "rbf_md5": "38b3610cad2a5de25d6cae72b228bb52",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:26:13",
+  "confstr_sha1": "ae199484095929697b5b5198178442ac1cadba26"
+ },
+ "buttons": {
+  "names": [
+   "Thrust",
+   "Fire",
+   "Start",
+   "Coin"
+  ],
+  "pad": [
+   "B",
+   "A",
+   "Start",
+   "R"
+  ],
+  "pos": []
+ },
+ "dips": true
+}

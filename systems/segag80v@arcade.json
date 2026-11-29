@@ -1,0 +1,862 @@
+{
+ "coreshell_profile": 1,
+ "system": "segag80v",
+ "variant": "arcade",
+ "name": "SegaG80V",
+ "rbf": "_Arcade/cores/SegaG80V",
+ "setname": null,
+ "core_name": "SegaG80V",
+ "config_file": "SegaG80V.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/SegaG80V",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "Video Profiles & Effects",
+   "name": "Profile",
+   "values": [
+    "80s Cruise Control",
+    "80s Overdrive",
+    "Neon Fever Dream",
+    "Mutara Nebula",
+    "Custom 1",
+    "Custom 2",
+    "Off",
+    "A Touch of CRT"
+   ],
+   "default": "80s Cruise Control",
+   "bits": [
+    66,
+    68
+   ],
+   "core_flags": [],
+   "key": "Video Profiles & Effects/Profile",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "> Dot Scale",
+   "values": [
+    "2x",
+    "2.5x",
+    "3x",
+    "1x"
+   ],
+   "default": "2x",
+   "bits": [
+    69,
+    71
+   ],
+   "core_flags": [
+    "hB"
+   ],
+   "key": "Video Profiles & Effects/> Dot Scale",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "> Tone Mapping",
+   "values": [
+    "Off",
+    "Linear 1",
+    "Linear 2",
+    "Bright"
+   ],
+   "default": "Off",
+   "bits": [
+    72,
+    73
+   ],
+   "core_flags": [
+    "hB"
+   ],
+   "key": "Video Profiles & Effects/> Tone Mapping",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "> Bloom Width",
+   "values": [
+    "Off",
+    "Thin",
+    "Tight",
+    "Soft",
+    "Normal",
+    "Broad",
+    "Wide-",
+    "Wide"
+   ],
+   "default": "Off",
+   "bits": [
+    74,
+    76
+   ],
+   "core_flags": [
+    "hB"
+   ],
+   "key": "Video Profiles & Effects/> Bloom Width",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "> Bloom Curve",
+   "values": [
+    "Minimal",
+    "Min+",
+    "Mild",
+    "Mild+",
+    "Moderate",
+    "Mod+",
+    "Strong-",
+    "Strong"
+   ],
+   "default": "Minimal",
+   "bits": [
+    77,
+    79
+   ],
+   "core_flags": [
+    "hB",
+    "H3"
+   ],
+   "key": "Video Profiles & Effects/> Bloom Curve",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "> Halo",
+   "values": [
+    "Off",
+    "0.25x",
+    "0.33x",
+    "0.5x",
+    "0.75x",
+    "1.0x",
+    "1.25x",
+    "1.5x"
+   ],
+   "default": "Off",
+   "bits": [
+    80,
+    82
+   ],
+   "core_flags": [
+    "hB"
+   ],
+   "key": "Video Profiles & Effects/> Halo",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "> Halo Curve",
+   "values": [
+    "Minimal",
+    "Min+",
+    "Mild",
+    "Mild+",
+    "Moderate",
+    "Mod+",
+    "Strong-",
+    "Strong"
+   ],
+   "default": "Minimal",
+   "bits": [
+    57,
+    59
+   ],
+   "core_flags": [
+    "hB",
+    "H4"
+   ],
+   "key": "Video Profiles & Effects/> Halo Curve",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "> Halo Spread",
+   "values": [
+    "Original",
+    "Wide 1",
+    "Wide 2",
+    "Focus"
+   ],
+   "default": "Original",
+   "bits": [
+    83,
+    84
+   ],
+   "core_flags": [
+    "hB",
+    "H4"
+   ],
+   "key": "Video Profiles & Effects/> Halo Spread",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "> Halo Compression",
+   "values": [
+    "16",
+    "32",
+    "8",
+    "24"
+   ],
+   "default": "16",
+   "bits": [
+    41,
+    42
+   ],
+   "core_flags": [
+    "hB",
+    "H4"
+   ],
+   "key": "Video Profiles & Effects/> Halo Compression",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "> Inter-Frame Decay",
+   "values": [
+    "Off",
+    "Short",
+    "Medium",
+    "Long"
+   ],
+   "default": "Off",
+   "bits": [
+    85,
+    86
+   ],
+   "core_flags": [
+    "hB"
+   ],
+   "key": "Video Profiles & Effects/> Inter-Frame Decay",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "> Intra-Frame Decay",
+   "values": [
+    "Off",
+    "LUT A",
+    "LUT B",
+    "LUT C"
+   ],
+   "default": "Off",
+   "bits": [
+    87,
+    88
+   ],
+   "core_flags": [
+    "hB"
+   ],
+   "key": "Video Profiles & Effects/> Intra-Frame Decay",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "> Color Space",
+   "values": [
+    "Off",
+    "G08 -> 709"
+   ],
+   "default": "Off",
+   "bits": [
+    121,
+    121
+   ],
+   "core_flags": [
+    "hB"
+   ],
+   "key": "Video Profiles & Effects/> Color Space",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "> Color Effect",
+   "values": [
+    "Original",
+    "RBG",
+    "GRB",
+    "GBR",
+    "BRG",
+    "BGR",
+    "B/W",
+    "Negative"
+   ],
+   "default": "Original",
+   "bits": [
+    89,
+    91
+   ],
+   "core_flags": [
+    "hB"
+   ],
+   "key": "Video Profiles & Effects/> Color Effect",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "> Slot Mask",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    122,
+    122
+   ],
+   "core_flags": [
+    "hB"
+   ],
+   "key": "Video Profiles & Effects/> Slot Mask",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "> Dot Scale",
+   "values": [
+    "2x",
+    "2.5x",
+    "3x",
+    "1x"
+   ],
+   "default": "2x",
+   "bits": [
+    92,
+    94
+   ],
+   "core_flags": [
+    "hC"
+   ],
+   "key": "Video Profiles & Effects/> Dot Scale #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "> Tone Mapping",
+   "values": [
+    "Off",
+    "Linear 1",
+    "Linear 2",
+    "Bright"
+   ],
+   "default": "Off",
+   "bits": [
+    95,
+    96
+   ],
+   "core_flags": [
+    "hC"
+   ],
+   "key": "Video Profiles & Effects/> Tone Mapping #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "> Bloom Width",
+   "values": [
+    "Off",
+    "Thin",
+    "Tight",
+    "Soft",
+    "Normal",
+    "Broad",
+    "Wide-",
+    "Wide"
+   ],
+   "default": "Off",
+   "bits": [
+    97,
+    99
+   ],
+   "core_flags": [
+    "hC"
+   ],
+   "key": "Video Profiles & Effects/> Bloom Width #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "> Bloom Curve",
+   "values": [
+    "Minimal",
+    "Min+",
+    "Mild",
+    "Mild+",
+    "Moderate",
+    "Mod+",
+    "Strong-",
+    "Strong"
+   ],
+   "default": "Minimal",
+   "bits": [
+    100,
+    102
+   ],
+   "core_flags": [
+    "hC",
+    "H3"
+   ],
+   "key": "Video Profiles & Effects/> Bloom Curve #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "> Halo",
+   "values": [
+    "Off",
+    "0.25x",
+    "0.33x",
+    "0.5x",
+    "0.75x",
+    "1.0x",
+    "1.25x",
+    "1.5x"
+   ],
+   "default": "Off",
+   "bits": [
+    103,
+    105
+   ],
+   "core_flags": [
+    "hC"
+   ],
+   "key": "Video Profiles & Effects/> Halo #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "> Halo Curve",
+   "values": [
+    "Minimal",
+    "Min+",
+    "Mild",
+    "Mild+",
+    "Moderate",
+    "Mod+",
+    "Strong-",
+    "Strong"
+   ],
+   "default": "Minimal",
+   "bits": [
+    60,
+    62
+   ],
+   "core_flags": [
+    "hC",
+    "H4"
+   ],
+   "key": "Video Profiles & Effects/> Halo Curve #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "> Halo Spread",
+   "values": [
+    "Original",
+    "Wide 1",
+    "Wide 2",
+    "Focus"
+   ],
+   "default": "Original",
+   "bits": [
+    106,
+    107
+   ],
+   "core_flags": [
+    "hC",
+    "H4"
+   ],
+   "key": "Video Profiles & Effects/> Halo Spread #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "> Halo Compression",
+   "values": [
+    "16",
+    "32",
+    "8",
+    "24"
+   ],
+   "default": "16",
+   "bits": [
+    43,
+    44
+   ],
+   "core_flags": [
+    "hC",
+    "H4"
+   ],
+   "key": "Video Profiles & Effects/> Halo Compression #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "> Inter-Frame Decay",
+   "values": [
+    "Off",
+    "Short",
+    "Medium",
+    "Long"
+   ],
+   "default": "Off",
+   "bits": [
+    108,
+    109
+   ],
+   "core_flags": [
+    "hC"
+   ],
+   "key": "Video Profiles & Effects/> Inter-Frame Decay #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "> Intra-Frame Decay",
+   "values": [
+    "Off",
+    "LUT A",
+    "LUT B",
+    "LUT C"
+   ],
+   "default": "Off",
+   "bits": [
+    110,
+    111
+   ],
+   "core_flags": [
+    "hC"
+   ],
+   "key": "Video Profiles & Effects/> Intra-Frame Decay #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "> Color Space",
+   "values": [
+    "Off",
+    "G08 -> 709"
+   ],
+   "default": "Off",
+   "bits": [
+    123,
+    123
+   ],
+   "core_flags": [
+    "hC"
+   ],
+   "key": "Video Profiles & Effects/> Color Space #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "> Color Effect",
+   "values": [
+    "Original",
+    "RBG",
+    "GRB",
+    "GBR",
+    "BRG",
+    "BGR",
+    "B/W",
+    "Negative"
+   ],
+   "default": "Original",
+   "bits": [
+    112,
+    114
+   ],
+   "core_flags": [
+    "hC"
+   ],
+   "key": "Video Profiles & Effects/> Color Effect #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "> Slot Mask",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    124,
+    124
+   ],
+   "core_flags": [
+    "hC"
+   ],
+   "key": "Video Profiles & Effects/> Slot Mask #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Timing & Geometry",
+   "name": "Orientation",
+   "values": [
+    "Normal",
+    "Rotate 90 CW",
+    "Rotate 180",
+    "Rotate 90 CCW"
+   ],
+   "default": "Normal",
+   "bits": [
+    6,
+    7
+   ],
+   "core_flags": [],
+   "key": "Video Timing & Geometry/Orientation",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Timing & Geometry",
+   "name": "Open Matte",
+   "values": [
+    "Yes",
+    "No"
+   ],
+   "default": "Yes",
+   "bits": [
+    125,
+    125
+   ],
+   "core_flags": [
+    "hE"
+   ],
+   "key": "Video Timing & Geometry/Open Matte",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Timing & Geometry",
+   "name": "Buffer Mode",
+   "values": [
+    "EOF + VBL",
+    "VBL",
+    "EOF"
+   ],
+   "default": "EOF + VBL",
+   "bits": [
+    39,
+    40
+   ],
+   "core_flags": [],
+   "key": "Video Timing & Geometry/Buffer Mode",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Timing & Geometry",
+   "name": "120Hz (720p only)",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    25,
+    25
+   ],
+   "core_flags": [
+    "D0"
+   ],
+   "key": "Video Timing & Geometry/120Hz (720p only)",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Timing & Geometry",
+   "name": "Direct Video Scan Rate",
+   "values": [
+    "15 kHz",
+    "31 kHz"
+   ],
+   "default": "15 kHz",
+   "bits": [
+    115,
+    115
+   ],
+   "core_flags": [
+    "h1"
+   ],
+   "key": "Video Timing & Geometry/Direct Video Scan Rate",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Timing & Geometry",
+   "name": "15 kHz Format",
+   "values": [
+    "480i",
+    "240p"
+   ],
+   "default": "480i",
+   "bits": [
+    118,
+    118
+   ],
+   "core_flags": [
+    "h2"
+   ],
+   "key": "Video Timing & Geometry/15 kHz Format",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Timing & Geometry",
+   "name": "Aspect Ratio",
+   "values": [
+    "Optimized",
+    "Stretched",
+    "Pixel Perfect"
+   ],
+   "default": "Optimized",
+   "bits": [
+    14,
+    15
+   ],
+   "core_flags": [],
+   "key": "Video Timing & Geometry/Aspect Ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Autosave Hiscores",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    27,
+    27
+   ],
+   "core_flags": [
+    "HF"
+   ],
+   "key": "Autosave Hiscores",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause Options",
+   "name": "Pause when OSD is open",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    116,
+    116
+   ],
+   "core_flags": [],
+   "key": "Pause Options/Pause when OSD is open",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause Options",
+   "name": "Dim video after 10s",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    117,
+    117
+   ],
+   "core_flags": [],
+   "key": "Pause Options/Dim video after 10s",
+   "mgl_ok": true
+  },
+  {
+   "page": "Input Controls",
+   "name": "Direction",
+   "values": [
+    "Normal",
+    "Reversed"
+   ],
+   "default": "Normal",
+   "bits": [
+    2,
+    2
+   ],
+   "core_flags": [
+    "hD"
+   ],
+   "key": "Input Controls/Direction",
+   "mgl_ok": true
+  },
+  {
+   "page": "Input Controls",
+   "name": "Sensitivity",
+   "values": [
+    "1.0x",
+    "0.75x",
+    "0.5x",
+    "0.25x",
+    "0.125x",
+    "1.25x",
+    "1.5x",
+    "2.0x"
+   ],
+   "default": "1.0x",
+   "bits": [
+    8,
+    10
+   ],
+   "core_flags": [
+    "hD"
+   ],
+   "key": "Input Controls/Sensitivity",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "SegaG80V_20260908.rbf",
+  "rbf_md5": "5168da5f84b39b8ad26aa11265e61347",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:39:08",
+  "confstr_sha1": "251fe7ef58e1bc7dbbc1286a96413eab05c54184"
+ },
+ "buttons": {
+  "names": [
+   "Fire",
+   "Fire 2",
+   "Fire 3",
+   "Fire 4",
+   "Start 1",
+   "Start 2",
+   "Coin",
+   "Pause"
+  ],
+  "pad": [
+   "A",
+   "B",
+   "X",
+   "Y",
+   "Start",
+   "Select",
+   "R",
+   "L"
+  ],
+  "pos": []
+ },
+ "dips": true
+}

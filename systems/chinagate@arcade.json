@@ -1,0 +1,197 @@
+{
+ "coreshell_profile": 1,
+ "system": "chinagate",
+ "variant": "arcade",
+ "name": "ChinaGate",
+ "rbf": "_Arcade/cores/ChinaGate",
+ "setname": null,
+ "core_name": "ChinaGate",
+ "config_file": "ChinaGate.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/ChinaGate",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "toggle",
+   "page": 0,
+   "flags": []
+  },
+  {
+   "name": "Reset and close OSD",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "Video",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    121,
+    122
+   ],
+   "core_flags": [],
+   "key": "Video/Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video",
+   "name": "Scale",
+   "values": [
+    "Normal",
+    "V-Integer",
+    "Narrower HV-Integer",
+    "Wider HV-Integer",
+    "HV-Integer"
+   ],
+   "default": "Normal",
+   "bits": [
+    5,
+    7
+   ],
+   "core_flags": [],
+   "key": "Video/Scale",
+   "mgl_ok": true
+  },
+  {
+   "page": "System",
+   "name": "Pause Style",
+   "values": [
+    "Full",
+    "Clean"
+   ],
+   "default": "Full",
+   "bits": [
+    11,
+    11
+   ],
+   "core_flags": [],
+   "key": "System/Pause Style",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Mixer",
+   "name": "FM (YM2151) volume",
+   "values": [
+    "100%",
+    "12%",
+    "25%",
+    "50%",
+    "75%",
+    "150%",
+    "200%",
+    "Mute"
+   ],
+   "default": "100%",
+   "bits": [
+    86,
+    88
+   ],
+   "core_flags": [],
+   "key": "Audio Mixer/FM (YM2151) volume",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Mixer",
+   "name": "OKI ADPCM volume",
+   "values": [
+    "100%",
+    "12%",
+    "25%",
+    "50%",
+    "75%",
+    "150%",
+    "200%",
+    "Mute"
+   ],
+   "default": "100%",
+   "bits": [
+    89,
+    91
+   ],
+   "core_flags": [],
+   "key": "Audio Mixer/OKI ADPCM volume",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Mixer",
+   "name": "Pickup",
+   "values": [
+    "Polite",
+    "MAME"
+   ],
+   "default": "Polite",
+   "bits": [
+    92,
+    92
+   ],
+   "core_flags": [],
+   "key": "Audio Mixer/Pickup",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Mixer",
+   "name": "Gong",
+   "values": [
+    "MAME",
+    "Polite"
+   ],
+   "default": "MAME",
+   "bits": [
+    94,
+    94
+   ],
+   "core_flags": [],
+   "key": "Audio Mixer/Gong",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "ChinaGate_20260506.rbf",
+  "rbf_md5": "756fecd1bf3498a47e369730638ee591",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:26:03",
+  "confstr_sha1": "5bd0cd2c8bf10a2c3fc2224bde39fb3cf4bd8920"
+ },
+ "buttons": {
+  "names": [
+   "Attack",
+   "Jump",
+   "Special",
+   "Start",
+   "Coin"
+  ],
+  "pad": [
+   "A",
+   "B",
+   "X",
+   "Start",
+   "R"
+  ],
+  "pos": []
+ },
+ "dips": true
+}

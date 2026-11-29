@@ -1,0 +1,1236 @@
+{
+ "coreshell_profile": 1,
+ "system": "starwars",
+ "variant": "arcade",
+ "name": "StarWars",
+ "rbf": "_Arcade/cores/StarWars",
+ "setname": null,
+ "core_name": "Star Wars",
+ "config_file": "Star Wars.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/Star Wars",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Clear NVRAM",
+   "bits": [
+    3,
+    3
+   ],
+   "kind": "toggle",
+   "page": 1,
+   "flags": []
+  },
+  {
+   "name": "Save NVRAM",
+   "bits": [
+    4,
+    4
+   ],
+   "kind": "toggle",
+   "page": 0,
+   "flags": []
+  },
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "Video Profiles & Effects",
+   "name": "Profile",
+   "values": [
+    "A Touch of CRT",
+    "80s Cruise Control",
+    "80s Overdrive",
+    "Neon Fever Dream",
+    "Pink Flamingo ESB",
+    "Custom 1",
+    "Custom 2",
+    "Off"
+   ],
+   "default": "A Touch of CRT",
+   "bits": [
+    66,
+    68
+   ],
+   "core_flags": [],
+   "key": "Video Profiles & Effects/Profile",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "Dot Scale",
+   "values": [
+    "Auto",
+    "Pixel",
+    "2x",
+    "2.5x"
+   ],
+   "default": "Auto",
+   "bits": [
+    28,
+    30
+   ],
+   "core_flags": [
+    "h7"
+   ],
+   "key": "Video Profiles & Effects/Dot Scale",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "Tone Mapping",
+   "values": [
+    "Linear 2",
+    "Bright",
+    "Off",
+    "Linear 1"
+   ],
+   "default": "Linear 2",
+   "bits": [
+    37,
+    38
+   ],
+   "core_flags": [
+    "h7"
+   ],
+   "key": "Video Profiles & Effects/Tone Mapping",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "Phosphor Decay",
+   "values": [
+    "Off",
+    "LUT A",
+    "LUT B",
+    "LUT C"
+   ],
+   "default": "Off",
+   "bits": [
+    55,
+    56
+   ],
+   "core_flags": [
+    "h7"
+   ],
+   "key": "Video Profiles & Effects/Phosphor Decay",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "> Dot Scale",
+   "values": [
+    "Auto",
+    "Pixel",
+    "2x",
+    "2.5x"
+   ],
+   "default": "Auto",
+   "bits": [
+    69,
+    71
+   ],
+   "core_flags": [
+    "hD"
+   ],
+   "key": "Video Profiles & Effects/> Dot Scale",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "> Tone Mapping",
+   "values": [
+    "Linear 2",
+    "Bright",
+    "Off",
+    "Linear 1"
+   ],
+   "default": "Linear 2",
+   "bits": [
+    72,
+    73
+   ],
+   "core_flags": [
+    "hD"
+   ],
+   "key": "Video Profiles & Effects/> Tone Mapping",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "> Bloom Width",
+   "values": [
+    "Off",
+    "Thin",
+    "Tight",
+    "Soft",
+    "Normal",
+    "Broad",
+    "Wide-",
+    "Wide"
+   ],
+   "default": "Off",
+   "bits": [
+    74,
+    76
+   ],
+   "core_flags": [
+    "hD"
+   ],
+   "key": "Video Profiles & Effects/> Bloom Width",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "> Bloom Curve",
+   "values": [
+    "Minimal",
+    "Min+",
+    "Mild",
+    "Mild+",
+    "Moderate",
+    "Mod+",
+    "Strong-",
+    "Strong"
+   ],
+   "default": "Minimal",
+   "bits": [
+    77,
+    79
+   ],
+   "core_flags": [
+    "hD",
+    "D5"
+   ],
+   "key": "Video Profiles & Effects/> Bloom Curve",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "> Halo",
+   "values": [
+    "Off",
+    "0.25x",
+    "0.33x",
+    "0.5x",
+    "0.75x",
+    "1.0x",
+    "1.25x",
+    "1.5x"
+   ],
+   "default": "Off",
+   "bits": [
+    80,
+    82
+   ],
+   "core_flags": [
+    "hD"
+   ],
+   "key": "Video Profiles & Effects/> Halo",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "> Halo Spread",
+   "values": [
+    "Original",
+    "Wide 1",
+    "Wide 2",
+    "Wide 3"
+   ],
+   "default": "Original",
+   "bits": [
+    83,
+    84
+   ],
+   "core_flags": [
+    "hD",
+    "D6"
+   ],
+   "key": "Video Profiles & Effects/> Halo Spread",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "> Phosphor Decay",
+   "values": [
+    "Off",
+    "LUT A",
+    "LUT B",
+    "LUT C"
+   ],
+   "default": "Off",
+   "bits": [
+    85,
+    86
+   ],
+   "core_flags": [
+    "hD"
+   ],
+   "key": "Video Profiles & Effects/> Phosphor Decay",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "> Color Space",
+   "values": [
+    "Off",
+    "Amp709"
+   ],
+   "default": "Off",
+   "bits": [
+    87,
+    87
+   ],
+   "core_flags": [
+    "hD"
+   ],
+   "key": "Video Profiles & Effects/> Color Space",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "> Color Channels",
+   "values": [
+    "RGB",
+    "RBG",
+    "GRB",
+    "GBR",
+    "BRG",
+    "BGR",
+    "B/W",
+    "Negative"
+   ],
+   "default": "RGB",
+   "bits": [
+    88,
+    90
+   ],
+   "core_flags": [
+    "hD"
+   ],
+   "key": "Video Profiles & Effects/> Color Channels",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "> Slot Mask",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    91,
+    91
+   ],
+   "core_flags": [
+    "hD"
+   ],
+   "key": "Video Profiles & Effects/> Slot Mask",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "> Dot Scale",
+   "values": [
+    "Auto",
+    "Pixel",
+    "2x",
+    "2.5x"
+   ],
+   "default": "Auto",
+   "bits": [
+    92,
+    94
+   ],
+   "core_flags": [
+    "hE"
+   ],
+   "key": "Video Profiles & Effects/> Dot Scale #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "> Tone Mapping",
+   "values": [
+    "Linear 2",
+    "Bright",
+    "Off",
+    "Linear 1"
+   ],
+   "default": "Linear 2",
+   "bits": [
+    95,
+    96
+   ],
+   "core_flags": [
+    "hE"
+   ],
+   "key": "Video Profiles & Effects/> Tone Mapping #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "> Bloom Width",
+   "values": [
+    "Off",
+    "Thin",
+    "Tight",
+    "Soft",
+    "Normal",
+    "Broad",
+    "Wide-",
+    "Wide"
+   ],
+   "default": "Off",
+   "bits": [
+    97,
+    99
+   ],
+   "core_flags": [
+    "hE"
+   ],
+   "key": "Video Profiles & Effects/> Bloom Width #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "> Bloom Curve",
+   "values": [
+    "Minimal",
+    "Min+",
+    "Mild",
+    "Mild+",
+    "Moderate",
+    "Mod+",
+    "Strong-",
+    "Strong"
+   ],
+   "default": "Minimal",
+   "bits": [
+    100,
+    102
+   ],
+   "core_flags": [
+    "hE",
+    "D5"
+   ],
+   "key": "Video Profiles & Effects/> Bloom Curve #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "> Halo",
+   "values": [
+    "Off",
+    "0.25x",
+    "0.33x",
+    "0.5x",
+    "0.75x",
+    "1.0x",
+    "1.25x",
+    "1.5x"
+   ],
+   "default": "Off",
+   "bits": [
+    103,
+    105
+   ],
+   "core_flags": [
+    "hE"
+   ],
+   "key": "Video Profiles & Effects/> Halo #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "> Halo Spread",
+   "values": [
+    "Original",
+    "Wide 1",
+    "Wide 2",
+    "Wide 3"
+   ],
+   "default": "Original",
+   "bits": [
+    106,
+    107
+   ],
+   "core_flags": [
+    "hE",
+    "D6"
+   ],
+   "key": "Video Profiles & Effects/> Halo Spread #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "> Phosphor Decay",
+   "values": [
+    "Off",
+    "LUT A",
+    "LUT B",
+    "LUT C"
+   ],
+   "default": "Off",
+   "bits": [
+    108,
+    109
+   ],
+   "core_flags": [
+    "hE"
+   ],
+   "key": "Video Profiles & Effects/> Phosphor Decay #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "> Color Space",
+   "values": [
+    "Off",
+    "Amp709"
+   ],
+   "default": "Off",
+   "bits": [
+    110,
+    110
+   ],
+   "core_flags": [
+    "hE"
+   ],
+   "key": "Video Profiles & Effects/> Color Space #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "> Color Channels",
+   "values": [
+    "RGB",
+    "RBG",
+    "GRB",
+    "GBR",
+    "BRG",
+    "BGR",
+    "B/W",
+    "Negative"
+   ],
+   "default": "RGB",
+   "bits": [
+    111,
+    113
+   ],
+   "core_flags": [
+    "hE"
+   ],
+   "key": "Video Profiles & Effects/> Color Channels #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Profiles & Effects",
+   "name": "> Slot Mask",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    114,
+    114
+   ],
+   "core_flags": [
+    "hE"
+   ],
+   "key": "Video Profiles & Effects/> Slot Mask #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Timing & Geometry",
+   "name": "Orientation",
+   "values": [
+    "Normal",
+    "Rotate 90 CW",
+    "Rotate 180",
+    "Rotate 90 CCW",
+    "Mirror Horizontal",
+    "Mirror Vertical",
+    "Mirror H + 90 CW",
+    "Mirror H + 90 CCW"
+   ],
+   "default": "Normal",
+   "bits": [
+    116,
+    118
+   ],
+   "core_flags": [],
+   "key": "Video Timing & Geometry/Orientation",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Timing & Geometry",
+   "name": "Zoom",
+   "values": [
+    "Normal",
+    "Wide"
+   ],
+   "default": "Normal",
+   "bits": [
+    119,
+    119
+   ],
+   "core_flags": [],
+   "key": "Video Timing & Geometry/Zoom",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Timing & Geometry",
+   "name": "Buffer Mode",
+   "values": [
+    "EOF + VBL",
+    "VBL",
+    "EOF"
+   ],
+   "default": "EOF + VBL",
+   "bits": [
+    39,
+    40
+   ],
+   "core_flags": [],
+   "key": "Video Timing & Geometry/Buffer Mode",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Timing & Geometry",
+   "name": "120Hz (720p only)",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    25,
+    25
+   ],
+   "core_flags": [
+    "D3"
+   ],
+   "key": "Video Timing & Geometry/120Hz (720p only)",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Timing & Geometry",
+   "name": "Direct Video Scan Rate",
+   "values": [
+    "15 kHz",
+    "31 kHz"
+   ],
+   "default": "15 kHz",
+   "bits": [
+    115,
+    115
+   ],
+   "core_flags": [
+    "h0"
+   ],
+   "key": "Video Timing & Geometry/Direct Video Scan Rate",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Timing & Geometry",
+   "name": "15 kHz Format",
+   "values": [
+    "480i",
+    "240p"
+   ],
+   "default": "480i",
+   "bits": [
+    120,
+    120
+   ],
+   "core_flags": [
+    "hC"
+   ],
+   "key": "Video Timing & Geometry/15 kHz Format",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Timing & Geometry",
+   "name": "CRT Vertical Position",
+   "values": [
+    "0",
+    "+4",
+    "+8",
+    "+12",
+    "-4",
+    "-8",
+    "-10"
+   ],
+   "default": "0",
+   "bits": [
+    122,
+    124
+   ],
+   "core_flags": [
+    "h4"
+   ],
+   "key": "Video Timing & Geometry/CRT Vertical Position",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Timing & Geometry",
+   "name": "CRT Vertical Position",
+   "values": [
+    "0",
+    "+2",
+    "+4",
+    "+6",
+    "-2",
+    "-4",
+    "-6"
+   ],
+   "default": "0",
+   "bits": [
+    122,
+    124
+   ],
+   "core_flags": [
+    "hF"
+   ],
+   "key": "Video Timing & Geometry/CRT Vertical Position #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "Video Timing & Geometry",
+   "name": "Aspect Ratio",
+   "values": [
+    "Optimized",
+    "Stretched",
+    "Pixel Perfect"
+   ],
+   "default": "Optimized",
+   "bits": [
+    14,
+    15
+   ],
+   "core_flags": [],
+   "key": "Video Timing & Geometry/Aspect Ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Cabinet Audio Hardware",
+   "name": "TL 084 Filter",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    5,
+    5
+   ],
+   "core_flags": [],
+   "key": "Cabinet Audio Hardware/TL 084 Filter",
+   "mgl_ok": true
+  },
+  {
+   "page": "Cabinet Audio Hardware",
+   "name": "Reticon Del/Rev",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    6,
+    6
+   ],
+   "core_flags": [],
+   "key": "Cabinet Audio Hardware/Reticon Del/Rev",
+   "mgl_ok": true
+  },
+  {
+   "page": "Input Controls",
+   "name": "Input",
+   "values": [
+    "Analog Stick",
+    "Trackball / Mouse",
+    "Digital Centering",
+    "Digital Relative",
+    "Auto"
+   ],
+   "default": "Analog Stick",
+   "bits": [
+    32,
+    34
+   ],
+   "core_flags": [],
+   "key": "Input Controls/Input",
+   "mgl_ok": true
+  },
+  {
+   "page": "Input Controls",
+   "name": "Sensitivity",
+   "values": [
+    "1.0x",
+    "0.75x",
+    "0.5x",
+    "0.25x",
+    "0.125x",
+    "1.25x",
+    "1.5x",
+    "2.0x"
+   ],
+   "default": "1.0x",
+   "bits": [
+    125,
+    127
+   ],
+   "core_flags": [],
+   "key": "Input Controls/Sensitivity",
+   "mgl_ok": true
+  },
+  {
+   "page": "Input Controls",
+   "name": "Y-Axis",
+   "values": [
+    "Normal",
+    "Inverted"
+   ],
+   "default": "Normal",
+   "bits": [
+    36,
+    36
+   ],
+   "core_flags": [],
+   "key": "Input Controls/Y-Axis",
+   "mgl_ok": true
+  },
+  {
+   "page": "DIP Settings",
+   "name": "Test Mode",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    1,
+    1
+   ],
+   "core_flags": [],
+   "key": "DIP Settings/Test Mode",
+   "mgl_ok": true
+  },
+  {
+   "page": "DIP Settings",
+   "name": "Starting Shields",
+   "values": [
+    "8",
+    "9",
+    "6",
+    "7"
+   ],
+   "default": "8",
+   "bits": [
+    7,
+    8
+   ],
+   "core_flags": [
+    "h1"
+   ],
+   "key": "DIP Settings/Starting Shields",
+   "mgl_ok": false
+  },
+  {
+   "page": "DIP Settings",
+   "name": "Difficulty",
+   "values": [
+    "Moderate",
+    "Hard",
+    "Hardest",
+    "Easy"
+   ],
+   "default": "Moderate",
+   "bits": [
+    9,
+    10
+   ],
+   "core_flags": [
+    "h1"
+   ],
+   "key": "DIP Settings/Difficulty",
+   "mgl_ok": false
+  },
+  {
+   "page": "DIP Settings",
+   "name": "Bonus Shields",
+   "values": [
+    "1",
+    "2",
+    "3",
+    "0"
+   ],
+   "default": "1",
+   "bits": [
+    11,
+    12
+   ],
+   "core_flags": [
+    "h1"
+   ],
+   "key": "DIP Settings/Bonus Shields",
+   "mgl_ok": true
+  },
+  {
+   "page": "DIP Settings",
+   "name": "Demo Sounds",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    13,
+    13
+   ],
+   "core_flags": [
+    "h1"
+   ],
+   "key": "DIP Settings/Demo Sounds",
+   "mgl_ok": false
+  },
+  {
+   "page": "DIP Settings",
+   "name": "Coinage",
+   "values": [
+    "1 Play/Coin",
+    "2 Coins/Play",
+    "Free Play",
+    "2 Plays/Coin"
+   ],
+   "default": "1 Play/Coin",
+   "bits": [
+    17,
+    18
+   ],
+   "core_flags": [
+    "h1"
+   ],
+   "key": "DIP Settings/Coinage",
+   "mgl_ok": false
+  },
+  {
+   "page": "DIP Settings",
+   "name": "Right Coin",
+   "values": [
+    "x1",
+    "x4",
+    "x5",
+    "x6"
+   ],
+   "default": "x1",
+   "bits": [
+    19,
+    20
+   ],
+   "core_flags": [
+    "h1"
+   ],
+   "key": "DIP Settings/Right Coin",
+   "mgl_ok": false
+  },
+  {
+   "page": "DIP Settings",
+   "name": "Left Coin",
+   "values": [
+    "x1",
+    "x2"
+   ],
+   "default": "x1",
+   "bits": [
+    21,
+    21
+   ],
+   "core_flags": [
+    "h1"
+   ],
+   "key": "DIP Settings/Left Coin",
+   "mgl_ok": false
+  },
+  {
+   "page": "DIP Settings",
+   "name": "Bonus Coin Adder",
+   "values": [
+    "None",
+    "2 gives 1",
+    "4 gives 1",
+    "4 gives 2",
+    "5 gives 1",
+    "3 gives 1"
+   ],
+   "default": "None",
+   "bits": [
+    22,
+    23
+   ],
+   "core_flags": [
+    "h1"
+   ],
+   "key": "DIP Settings/Bonus Coin Adder",
+   "mgl_ok": false
+  },
+  {
+   "page": "DIP Settings",
+   "name": "Freeze",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    16,
+    16
+   ],
+   "core_flags": [
+    "h1"
+   ],
+   "key": "DIP Settings/Freeze",
+   "mgl_ok": false
+  },
+  {
+   "page": "DIP Settings",
+   "name": "Starting Shields",
+   "values": [
+    "4",
+    "5",
+    "2",
+    "3"
+   ],
+   "default": "4",
+   "bits": [
+    7,
+    8
+   ],
+   "core_flags": [
+    "h2"
+   ],
+   "key": "DIP Settings/Starting Shields #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "DIP Settings",
+   "name": "Difficulty",
+   "values": [
+    "Hard",
+    "Hardest",
+    "Easy",
+    "Moderate"
+   ],
+   "default": "Hard",
+   "bits": [
+    9,
+    10
+   ],
+   "core_flags": [
+    "h2"
+   ],
+   "key": "DIP Settings/Difficulty #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "DIP Settings",
+   "name": "JEDI Letter Mode",
+   "values": [
+    "Increment",
+    "Level",
+    "Inc. Only",
+    "Level Only"
+   ],
+   "default": "Increment",
+   "bits": [
+    11,
+    12
+   ],
+   "core_flags": [
+    "h2"
+   ],
+   "key": "DIP Settings/JEDI Letter Mode",
+   "mgl_ok": true
+  },
+  {
+   "page": "DIP Settings",
+   "name": "Demo Sounds",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    13,
+    13
+   ],
+   "core_flags": [
+    "h2"
+   ],
+   "key": "DIP Settings/Demo Sounds #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "DIP Settings",
+   "name": "Coinage",
+   "values": [
+    "1 Play/Coin",
+    "2 Coins/Play",
+    "Free Play",
+    "2 Plays/Coin"
+   ],
+   "default": "1 Play/Coin",
+   "bits": [
+    17,
+    18
+   ],
+   "core_flags": [
+    "h2"
+   ],
+   "key": "DIP Settings/Coinage #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "DIP Settings",
+   "name": "Right Coin",
+   "values": [
+    "x1",
+    "x4",
+    "x5",
+    "x6"
+   ],
+   "default": "x1",
+   "bits": [
+    19,
+    20
+   ],
+   "core_flags": [
+    "h2"
+   ],
+   "key": "DIP Settings/Right Coin #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "DIP Settings",
+   "name": "Left Coin",
+   "values": [
+    "x1",
+    "x2"
+   ],
+   "default": "x1",
+   "bits": [
+    21,
+    21
+   ],
+   "core_flags": [
+    "h2"
+   ],
+   "key": "DIP Settings/Left Coin #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "DIP Settings",
+   "name": "Bonus Coin Adder",
+   "values": [
+    "None",
+    "2 gives 1",
+    "4 gives 1",
+    "4 gives 2",
+    "5 gives 1",
+    "3 gives 1"
+   ],
+   "default": "None",
+   "bits": [
+    22,
+    23
+   ],
+   "core_flags": [
+    "h2"
+   ],
+   "key": "DIP Settings/Bonus Coin Adder #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "DIP Settings",
+   "name": "Freeze",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    16,
+    16
+   ],
+   "core_flags": [
+    "h2"
+   ],
+   "key": "DIP Settings/Freeze #2",
+   "mgl_ok": false
+  },
+  {
+   "page": "",
+   "name": "Autosave NVRAM",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    27,
+    27
+   ],
+   "core_flags": [],
+   "key": "Autosave NVRAM",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "StarWars_20260816.rbf",
+  "rbf_md5": "988d4dc12f50905523d691613b03cb78",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:40:31",
+  "confstr_sha1": "da79a38e84aa45ae9434bdab09e8465352b5f8f6"
+ },
+ "buttons": {
+  "names": [
+   "Fire L",
+   "Shield L",
+   "Aux Coin",
+   "Coin L",
+   "Coin R",
+   "Fire R",
+   "Shield R"
+  ],
+  "pad": [
+   "A",
+   "B",
+   "Start",
+   "R",
+   "L",
+   "Y",
+   "Z"
+  ],
+  "pos": []
+ }
+}

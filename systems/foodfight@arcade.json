@@ -1,0 +1,142 @@
+{
+ "coreshell_profile": 1,
+ "system": "foodfight",
+ "variant": "arcade",
+ "name": "FoodFight",
+ "rbf": "_Arcade/cores/FoodFight",
+ "setname": null,
+ "core_name": "A.FoodFight",
+ "config_file": "A.FoodFight.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/A.FoodFight",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    19,
+    20
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    3,
+    5
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Control Player 1",
+   "values": [
+    "Analog",
+    "D-Pad"
+   ],
+   "default": "Analog",
+   "bits": [
+    8,
+    8
+   ],
+   "core_flags": [],
+   "key": "Control Player 1",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Control Player 2",
+   "values": [
+    "Analog",
+    "D-Pad"
+   ],
+   "default": "Analog",
+   "bits": [
+    9,
+    9
+   ],
+   "core_flags": [],
+   "key": "Control Player 2",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Self-Test",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    10,
+    10
+   ],
+   "core_flags": [],
+   "key": "Self-Test",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "FoodFight_20240526.rbf",
+  "rbf_md5": "0714401709f56276a0509860ea2f5998",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:28:57",
+  "confstr_sha1": "ba6792cf91dd9dff2973f3a9b0c01b2cd2e663ea"
+ },
+ "buttons": {
+  "names": [
+   "Throw",
+   "Start 1P",
+   "Start 2P",
+   "Coin"
+  ],
+  "pad": [
+   "A",
+   "Start",
+   "Select",
+   "R"
+  ],
+  "pos": []
+ }
+}

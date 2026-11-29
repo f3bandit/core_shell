@@ -1,0 +1,143 @@
+{
+ "coreshell_profile": 1,
+ "system": "mysticmarathon",
+ "variant": "arcade",
+ "name": "MysticMarathon",
+ "rbf": "_Arcade/cores/MysticMarathon",
+ "setname": null,
+ "core_name": "A.MYSTICMARATHON",
+ "config_file": "A.MYSTICMARATHON.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/A.MYSTICMARATHON",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    8,
+    9
+   ],
+   "core_flags": [],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    3,
+    5
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Advance",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    10,
+    10
+   ],
+   "core_flags": [],
+   "key": "Advance",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Auto Up",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    11,
+    11
+   ],
+   "core_flags": [],
+   "key": "Auto Up",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "High Score Reset",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    12,
+    12
+   ],
+   "core_flags": [],
+   "key": "High Score Reset",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "MysticMarathon_20240530.rbf",
+  "rbf_md5": "e4aae5a58d7f4cf1be6e353cf90fbe3e",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:32:35",
+  "confstr_sha1": "f9c55d2199ee6c7544bbd80ca817761f75d736c2"
+ },
+ "buttons": {
+  "names": [
+   "Jump",
+   "Start 1P",
+   "Start 2P",
+   "Coin"
+  ],
+  "pad": [
+   "A",
+   "B",
+   "X",
+   "Start",
+   "Select",
+   "R",
+   "L"
+  ],
+  "pos": []
+ }
+}

@@ -1,0 +1,146 @@
+{
+ "coreshell_profile": 1,
+ "system": "atarisys1",
+ "variant": "arcade",
+ "name": "atarisys1",
+ "rbf": "_Arcade/cores/atarisys1",
+ "setname": null,
+ "core_name": "A.ATARISYS1",
+ "config_file": "A.ATARISYS1.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/A.ATARISYS1",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    121,
+    122
+   ],
+   "core_flags": [],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    3,
+    5
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Service",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    6,
+    6
+   ],
+   "core_flags": [],
+   "key": "Service",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Mouse Buttons",
+   "values": [
+    "Normal",
+    "Swapped"
+   ],
+   "default": "Normal",
+   "bits": [
+    7,
+    7
+   ],
+   "core_flags": [],
+   "key": "Mouse Buttons",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Marble Speed",
+   "values": [
+    "1:1",
+    "1:2",
+    "1:4",
+    "1:8"
+   ],
+   "default": "1:1",
+   "bits": [
+    8,
+    9
+   ],
+   "core_flags": [],
+   "key": "Marble Speed",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "atarisys1_20240410.rbf",
+  "rbf_md5": "6091b1c6717a906f623e9b5f00efb08c",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:43:48",
+  "confstr_sha1": "ed99ec46d18eb3b8db62178668cb7a74091f08aa"
+ },
+ "buttons": {
+  "names": [
+   "Button1",
+   "Button2",
+   "Button3",
+   "Button4",
+   "Coin",
+   "VStart"
+  ],
+  "pad": [
+   "A",
+   "B",
+   "X",
+   "Y",
+   "R",
+   "Start"
+  ],
+  "pos": []
+ }
+}

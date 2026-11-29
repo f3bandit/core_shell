@@ -1,0 +1,138 @@
+{
+ "coreshell_profile": 1,
+ "system": "crystalcastles",
+ "variant": "arcade",
+ "name": "CrystalCastles",
+ "rbf": "_Arcade/cores/CrystalCastles",
+ "setname": null,
+ "core_name": "A.CrystalCastles",
+ "config_file": "A.CrystalCastles.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/A.CrystalCastles",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    121,
+    122
+   ],
+   "core_flags": [],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Self Test Mode",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    2,
+    2
+   ],
+   "core_flags": [],
+   "key": "Self Test Mode",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Cabinet",
+   "values": [
+    "Upright",
+    "Cocktail"
+   ],
+   "default": "Upright",
+   "bits": [
+    3,
+    3
+   ],
+   "core_flags": [],
+   "key": "Cabinet",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "TrackBall",
+   "values": [
+    "Joystick Digital",
+    "Joystick Analog",
+    "Mouse",
+    "SNAC"
+   ],
+   "default": "Joystick Digital",
+   "bits": [
+    4,
+    5
+   ],
+   "core_flags": [],
+   "key": "TrackBall",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Sensitivity",
+   "values": [
+    "25%",
+    "50%",
+    "100%",
+    "200%"
+   ],
+   "default": "25%",
+   "bits": [
+    6,
+    7
+   ],
+   "core_flags": [],
+   "key": "Sensitivity",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "CrystalCastles_20240526.rbf",
+  "rbf_md5": "169d759525e38bfff57c783064411d47",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:26:45",
+  "confstr_sha1": "ee97e68f25ff1123419958ac031b767f1751cbdc"
+ },
+ "buttons": {
+  "names": [
+   "Jump/Start 1",
+   "Jump/Start 2",
+   "Coin Left",
+   "Coin Right",
+   "Coin Aux",
+   "Slam"
+  ],
+  "pad": [],
+  "pos": []
+ }
+}

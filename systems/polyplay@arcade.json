@@ -1,0 +1,111 @@
+{
+ "coreshell_profile": 1,
+ "system": "polyplay",
+ "variant": "arcade",
+ "name": "PolyPlay",
+ "rbf": "_Arcade/cores/PolyPlay",
+ "setname": null,
+ "core_name": "Poly-Play",
+ "config_file": "Poly-Play.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/Poly-Play",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "toggle",
+   "page": 0,
+   "flags": []
+  },
+  {
+   "name": "Reset and close OSD",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    1,
+    2
+   ],
+   "core_flags": [],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Stereo Mix",
+   "values": [
+    "None",
+    "25%",
+    "50%",
+    "100%"
+   ],
+   "default": "None",
+   "bits": [
+    3,
+    4
+   ],
+   "core_flags": [],
+   "key": "Stereo Mix",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Light Organ",
+   "values": [
+    "MiSTer LED",
+    "ext. DS8205D",
+    "OFF"
+   ],
+   "default": "MiSTer LED",
+   "bits": [
+    5,
+    6
+   ],
+   "core_flags": [],
+   "key": "Light Organ",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "PolyPlay_20240601.rbf",
+  "rbf_md5": "12ed403f4aeaf2b33a0736c12a4f94cd",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:33:54",
+  "confstr_sha1": "84e9fba8e2b042635da3990417cc7e82bb2de59e"
+ },
+ "buttons": {
+  "names": [
+   "Button 1",
+   "Coin"
+  ],
+  "pad": [],
+  "pos": []
+ }
+}

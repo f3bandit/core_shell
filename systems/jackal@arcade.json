@@ -1,0 +1,257 @@
+{
+ "coreshell_profile": 1,
+ "system": "jackal",
+ "variant": "arcade",
+ "name": "Jackal",
+ "rbf": "_Arcade/cores/Jackal",
+ "setname": null,
+ "core_name": "A.JACKAL",
+ "config_file": "A.JACKAL.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/A.JACKAL",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect Ratio",
+   "values": [
+    "Original",
+    "Full screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    13,
+    14
+   ],
+   "core_flags": [],
+   "key": "Aspect Ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Orientation",
+   "values": [
+    "Vert",
+    "Horz"
+   ],
+   "default": "Vert",
+   "bits": [
+    12,
+    12
+   ],
+   "core_flags": [],
+   "key": "Orientation",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    15,
+    17
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Game Speed",
+   "values": [
+    "Native",
+    "60Hz Adjust"
+   ],
+   "default": "Native",
+   "bits": [
+    21,
+    21
+   ],
+   "core_flags": [
+    "H1"
+   ],
+   "key": "Game Speed",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Autosave Hiscores",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    27,
+    27
+   ],
+   "core_flags": [
+    "H3"
+   ],
+   "key": "Autosave Hiscores",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause Options",
+   "name": "Pause when OSD is open",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    25,
+    25
+   ],
+   "core_flags": [],
+   "key": "Pause Options/Pause when OSD is open",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause Options",
+   "name": "Dim video after 10s",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    26,
+    26
+   ],
+   "core_flags": [],
+   "key": "Pause Options/Dim video after 10s",
+   "mgl_ok": true
+  },
+  {
+   "page": "Screen Centering",
+   "name": "H Center",
+   "values": [
+    "0",
+    "-1",
+    "-2",
+    "-3",
+    "-4",
+    "-5",
+    "-6",
+    "-7",
+    "+7",
+    "+6",
+    "+5",
+    "+4",
+    "+3",
+    "+2",
+    "+1"
+   ],
+   "default": "0",
+   "bits": [
+    3,
+    6
+   ],
+   "core_flags": [],
+   "key": "Screen Centering/H Center",
+   "mgl_ok": true
+  },
+  {
+   "page": "Screen Centering",
+   "name": "V Center",
+   "values": [
+    "0",
+    "-1",
+    "-2",
+    "-3",
+    "-4",
+    "-5",
+    "-6",
+    "-7",
+    "-8",
+    "-9",
+    "-10",
+    "-11",
+    "-12"
+   ],
+   "default": "0",
+   "bits": [
+    7,
+    10
+   ],
+   "core_flags": [],
+   "key": "Screen Centering/V Center",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Rotary speed",
+   "values": [
+    "Normal",
+    "Fast"
+   ],
+   "default": "Normal",
+   "bits": [
+    11,
+    11
+   ],
+   "core_flags": [
+    "H2"
+   ],
+   "key": "Rotary speed",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "Jackal_20240527.rbf",
+  "rbf_md5": "4b736ebab6a273611d9e3702cbff622b",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:30:45",
+  "confstr_sha1": "d066e8814d239c6e845e65dba0e3518a4dc6220a"
+ },
+ "buttons": {
+  "names": [
+   "Machine Gun",
+   "Grenades/Rockets",
+   "Rotary Left",
+   "Rotary Right",
+   "Start",
+   "Coin",
+   "Pause"
+  ],
+  "pad": [
+   "B",
+   "A",
+   "L",
+   "R",
+   "Start",
+   "Select",
+   "X"
+  ],
+  "pos": []
+ },
+ "dips": true
+}

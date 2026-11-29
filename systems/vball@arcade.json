@@ -1,0 +1,179 @@
+{
+ "coreshell_profile": 1,
+ "system": "vball",
+ "variant": "arcade",
+ "name": "VBall",
+ "rbf": "_Arcade/cores/VBall",
+ "setname": null,
+ "core_name": "VBall",
+ "config_file": "VBall.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/VBall",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Service",
+   "bits": [
+    7,
+    7
+   ],
+   "kind": "toggle",
+   "page": 0,
+   "flags": []
+  },
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "toggle",
+   "page": 0,
+   "flags": []
+  },
+  {
+   "name": "Reset and close OSD",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    8,
+    9
+   ],
+   "core_flags": [],
+   "key": "Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    3,
+    5
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "H Center",
+   "values": [
+    "0",
+    "+1",
+    "+2",
+    "+3",
+    "+4",
+    "+5",
+    "+6",
+    "+7",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    10,
+    13
+   ],
+   "core_flags": [],
+   "key": "Video Settings/H Center",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "V Center",
+   "values": [
+    "0",
+    "+1",
+    "+2",
+    "+3",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    14,
+    16
+   ],
+   "core_flags": [],
+   "key": "Video Settings/V Center",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "YC Video Timing",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    17,
+    17
+   ],
+   "core_flags": [],
+   "key": "Video Settings/YC Video Timing",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "VBall_20240525.rbf",
+  "rbf_md5": "41c1f00a83108c757acc92cac7c774be",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:43:07",
+  "confstr_sha1": "fa1477a2b7335dca10a5fb8dfc0a053404174583"
+ },
+ "buttons": {
+  "names": [
+   "Start1P",
+   "Start2P",
+   "A",
+   "B",
+   "CoinA",
+   "CoinB",
+   "Service"
+  ],
+  "pad": [],
+  "pos": []
+ },
+ "dips": true
+}

@@ -1,0 +1,304 @@
+{
+ "coreshell_profile": 1,
+ "system": "jttrojan",
+ "variant": "arcade",
+ "name": "jttrojan",
+ "rbf": "_Arcade/cores/jttrojan",
+ "setname": null,
+ "core_name": "JTTROJAN",
+ "config_file": "JTTROJAN.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/JTTROJAN",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "Video",
+   "name": "CRT H offset",
+   "values": [
+    "0",
+    "+1",
+    "+2",
+    "+3",
+    "+4",
+    "+5",
+    "+6",
+    "+7",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    53,
+    56
+   ],
+   "core_flags": [],
+   "key": "Video/CRT H offset",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video",
+   "name": "CRT V offset",
+   "values": [
+    "0",
+    "+1",
+    "+2",
+    "+3",
+    "+4",
+    "+5",
+    "+6",
+    "+7",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    57,
+    60
+   ],
+   "core_flags": [],
+   "key": "Video/CRT V offset",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video",
+   "name": "CRT scale enable",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    48,
+    48
+   ],
+   "core_flags": [],
+   "key": "Video/CRT scale enable",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video",
+   "name": "CRT scale factor",
+   "values": [
+    "0",
+    "+1",
+    "+2",
+    "+3",
+    "+4",
+    "+5",
+    "+6",
+    "+7",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    49,
+    52
+   ],
+   "core_flags": [
+    "H2"
+   ],
+   "key": "Video/CRT scale factor",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    3,
+    5
+   ],
+   "core_flags": [
+    "d3"
+   ],
+   "key": "Video/Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    16,
+    17
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Video/Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video",
+   "name": "Rotate screen",
+   "values": [
+    "Yes",
+    "No"
+   ],
+   "default": "Yes",
+   "bits": [
+    2,
+    2
+   ],
+   "core_flags": [
+    "H1"
+   ],
+   "key": "Video/Rotate screen",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video",
+   "name": "Scale",
+   "values": [
+    "Normal",
+    "V-Integer",
+    "Narrower HV-Integer",
+    "Wider HV-Integer"
+   ],
+   "default": "Normal",
+   "bits": [
+    46,
+    47
+   ],
+   "core_flags": [],
+   "key": "Video/Scale",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video",
+   "name": "Vertical Crop",
+   "values": [
+    "Disabled",
+    "216p(5x)"
+   ],
+   "default": "Disabled",
+   "bits": [
+    41,
+    41
+   ],
+   "core_flags": [
+    "d5"
+   ],
+   "key": "Video/Vertical Crop",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video",
+   "name": "Crop Offset",
+   "values": [
+    "0",
+    "2",
+    "4",
+    "8",
+    "10",
+    "12",
+    "-12",
+    "-10",
+    "-8",
+    "-6",
+    "-4",
+    "-2"
+   ],
+   "default": "0",
+   "bits": [
+    42,
+    45
+   ],
+   "core_flags": [
+    "d5"
+   ],
+   "key": "Video/Crop Offset",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "User port",
+   "values": [
+    "Off",
+    "DB15 Joystick"
+   ],
+   "default": "Off",
+   "bits": [
+    37,
+    37
+   ],
+   "core_flags": [],
+   "key": "User port",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Show credits in pause",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    12,
+    12
+   ],
+   "core_flags": [],
+   "key": "Show credits in pause",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "jttrojan.rbf",
+  "rbf_md5": "8e5798dff4e6ffeeefcf4a20e697aa00",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:03:13",
+  "confstr_sha1": "7ad9dd7898757cca455985dbf9ab5d5ab13cefd6"
+ },
+ "dips": true
+}

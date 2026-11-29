@@ -1,0 +1,281 @@
+{
+ "coreshell_profile": 1,
+ "system": "primalrage",
+ "variant": "arcade",
+ "name": "PrimalRage",
+ "rbf": "_Arcade/cores/PrimalRage",
+ "setname": null,
+ "core_name": "PrimalRage",
+ "config_file": "PrimalRage.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/PrimalRage",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Save NVRAM",
+   "bits": [
+    32,
+    32
+   ],
+   "kind": "toggle",
+   "page": 0,
+   "flags": []
+  },
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "Video Settings",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    1,
+    2
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    3,
+    5
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Scale",
+   "values": [
+    "Normal",
+    "V-Integer",
+    "Narrower HV-Integer",
+    "Wider HV-Integer"
+   ],
+   "default": "Normal",
+   "bits": [
+    8,
+    9
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Scale",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Analog Video H-Pos",
+   "values": [
+    "0",
+    "+1",
+    "+2",
+    "+3",
+    "+4",
+    "+5",
+    "+6",
+    "+7",
+    "+8",
+    "+9",
+    "+10",
+    "+11",
+    "+12",
+    "+13",
+    "+14",
+    "+15",
+    "+16",
+    "-16",
+    "-15",
+    "-14",
+    "-13",
+    "-12",
+    "-11",
+    "-10",
+    "-9",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    20,
+    25
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Analog Video H-Pos",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Analog Video V-Pos",
+   "values": [
+    "0",
+    "+1",
+    "+2",
+    "+3",
+    "+4",
+    "+5",
+    "+6",
+    "+7",
+    "+8",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    26,
+    30
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Analog Video V-Pos",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Volume",
+   "values": [
+    "100%",
+    "50%",
+    "25%",
+    "12.5%"
+   ],
+   "default": "100%",
+   "bits": [
+    18,
+    19
+   ],
+   "core_flags": [],
+   "key": "Volume",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Service Mode",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    7,
+    7
+   ],
+   "core_flags": [],
+   "key": "Service Mode",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "T-MEK Sticks",
+   "values": [
+    "Modern",
+    "Arcade"
+   ],
+   "default": "Modern",
+   "bits": [
+    33,
+    33
+   ],
+   "core_flags": [
+    "H1"
+   ],
+   "key": "T-MEK Sticks",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "T-MEK Swap Sticks",
+   "values": [
+    "No",
+    "Yes"
+   ],
+   "default": "No",
+   "bits": [
+    34,
+    34
+   ],
+   "core_flags": [
+    "H1"
+   ],
+   "key": "T-MEK Swap Sticks",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Autosave NVRAM",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    31,
+    31
+   ],
+   "core_flags": [],
+   "key": "Autosave NVRAM",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "PrimalRage_20261102.rbf",
+  "rbf_md5": "e52b652731ba26dc8923b7a63b60bd31",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:34:12",
+  "confstr_sha1": "42866b1bd96f4d81b8e03910c2b3880d8fe649e6"
+ },
+ "buttons": {
+  "names": [
+   "High Quick",
+   "High Fierce",
+   "Low Quick",
+   "Low Fierce",
+   "Coin",
+   "Start"
+  ],
+  "pad": [],
+  "pos": []
+ }
+}

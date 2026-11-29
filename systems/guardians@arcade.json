@@ -1,0 +1,298 @@
+{
+ "coreshell_profile": 1,
+ "system": "guardians",
+ "variant": "arcade",
+ "name": "Guardians",
+ "rbf": "_Arcade/cores/Guardians",
+ "setname": null,
+ "core_name": "Guardians",
+ "config_file": "Guardians_v1.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/Guardians",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "toggle",
+   "page": 0,
+   "flags": []
+  },
+  {
+   "name": "Reset and close OSD",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": true,
+ "menu": [
+  {
+   "page": "Hardware",
+   "name": "Test / service mode",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    3,
+    3
+   ],
+   "core_flags": [],
+   "key": "Hardware/Test / service mode",
+   "mgl_ok": true
+  },
+  {
+   "page": "Hardware",
+   "name": "Turbo CPU (+50%)",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    26,
+    26
+   ],
+   "core_flags": [],
+   "key": "Hardware/Turbo CPU (+50%)",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    4,
+    6
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "CRT Geometry",
+   "name": "CRT Geometry",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    7,
+    7
+   ],
+   "core_flags": [],
+   "key": "CRT Geometry/CRT Geometry",
+   "mgl_ok": true
+  },
+  {
+   "page": "CRT Geometry",
+   "name": "H Size",
+   "values": [
+    "0",
+    "+1",
+    "+2",
+    "+3",
+    "+4",
+    "+5",
+    "+6",
+    "+7",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    8,
+    11
+   ],
+   "core_flags": [],
+   "key": "CRT Geometry/H Size",
+   "mgl_ok": true
+  },
+  {
+   "page": "CRT Geometry",
+   "name": "H Shift",
+   "values": [
+    "0",
+    "+2",
+    "+4",
+    "+6",
+    "+8",
+    "+10",
+    "+12",
+    "+14",
+    "+16",
+    "+18",
+    "+20",
+    "+22",
+    "+24",
+    "+26",
+    "+28",
+    "+30",
+    "-32",
+    "-30",
+    "-28",
+    "-26",
+    "-24",
+    "-22",
+    "-20",
+    "-18",
+    "-16",
+    "-14",
+    "-12",
+    "-10",
+    "-8",
+    "-6",
+    "-4",
+    "-2"
+   ],
+   "default": "0",
+   "bits": [
+    39,
+    43
+   ],
+   "core_flags": [],
+   "key": "CRT Geometry/H Shift",
+   "mgl_ok": true
+  },
+  {
+   "page": "CRT Geometry",
+   "name": "V Size",
+   "values": [
+    "0",
+    "+1",
+    "+2",
+    "+3",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    16,
+    18
+   ],
+   "core_flags": [],
+   "key": "CRT Geometry/V Size",
+   "mgl_ok": true
+  },
+  {
+   "page": "CRT Geometry",
+   "name": "V Shift",
+   "values": [
+    "0",
+    "+1",
+    "+2",
+    "+3",
+    "+4",
+    "+5",
+    "+6",
+    "+7",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    20,
+    23
+   ],
+   "core_flags": [],
+   "key": "CRT Geometry/V Shift",
+   "mgl_ok": true
+  },
+  {
+   "page": "CRT Geometry",
+   "name": "V Size Mode",
+   "values": [
+    "Cabinet (Stable)",
+    "PVM (Retimed)"
+   ],
+   "default": "Cabinet (Stable)",
+   "bits": [
+    24,
+    24
+   ],
+   "core_flags": [],
+   "key": "CRT Geometry/V Size Mode",
+   "mgl_ok": true
+  },
+  {
+   "page": "CRT Geometry",
+   "name": "Rotation",
+   "values": [
+    "Normal",
+    "180 deg"
+   ],
+   "default": "Normal",
+   "bits": [
+    25,
+    25
+   ],
+   "core_flags": [],
+   "key": "CRT Geometry/Rotation",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "Guardians_20261005.rbf",
+  "rbf_md5": "d39ce1026f768ba7047650faee11fa2b",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:29:39",
+  "confstr_sha1": "73fa5b1db7c3a4ff7e5f1de21d441b09bc5cabd0"
+ },
+ "buttons": {
+  "names": [
+   "Attack",
+   "Jump",
+   "Special",
+   "Pause",
+   "Start",
+   "Coin",
+   "Service"
+  ],
+  "pad": [
+   "A",
+   "B",
+   "X",
+   "Y",
+   "Start",
+   "Select",
+   "R"
+  ],
+  "pos": []
+ },
+ "dips": true
+}

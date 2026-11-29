@@ -1,0 +1,383 @@
+{
+ "coreshell_profile": 1,
+ "system": "blueprint",
+ "variant": "arcade",
+ "name": "BluePrint",
+ "rbf": "_Arcade/cores/BluePrint",
+ "setname": null,
+ "core_name": "A.BLUEPRT",
+ "config_file": "A.BLUEPRT.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/A.BLUEPRT",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "Video Options",
+   "name": "Aspect Ratio",
+   "values": [
+    "Original",
+    "Full screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    13,
+    14
+   ],
+   "core_flags": [],
+   "key": "Video Options/Aspect Ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Options",
+   "name": "Orientation",
+   "values": [
+    "Vert",
+    "Horz"
+   ],
+   "default": "Vert",
+   "bits": [
+    12,
+    12
+   ],
+   "core_flags": [],
+   "key": "Video Options/Orientation",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Options",
+   "name": "HDMI Flip",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    11,
+    11
+   ],
+   "core_flags": [],
+   "key": "Video Options/HDMI Flip",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Options",
+   "name": "CRT Flip",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    22,
+    22
+   ],
+   "core_flags": [],
+   "key": "Video Options/CRT Flip",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Options",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    15,
+    17
+   ],
+   "core_flags": [],
+   "key": "Video Options/Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Autosave Hiscores",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    27,
+    27
+   ],
+   "core_flags": [
+    "H1"
+   ],
+   "key": "Autosave Hiscores",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause Options",
+   "name": "Pause when OSD is open",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    25,
+    25
+   ],
+   "core_flags": [],
+   "key": "Pause Options/Pause when OSD is open",
+   "mgl_ok": true
+  },
+  {
+   "page": "Pause Options",
+   "name": "Dim video after 10s",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    26,
+    26
+   ],
+   "core_flags": [],
+   "key": "Pause Options/Dim video after 10s",
+   "mgl_ok": true
+  },
+  {
+   "page": "Screen Centering",
+   "name": "H Center",
+   "values": [
+    "0",
+    "-1",
+    "-2",
+    "-3",
+    "-4",
+    "-5",
+    "-6",
+    "-7",
+    "+7",
+    "+6",
+    "+5",
+    "+4",
+    "+3",
+    "+2",
+    "+1"
+   ],
+   "default": "0",
+   "bits": [
+    3,
+    6
+   ],
+   "core_flags": [],
+   "key": "Screen Centering/H Center",
+   "mgl_ok": true
+  },
+  {
+   "page": "Screen Centering",
+   "name": "V Center",
+   "values": [
+    "0",
+    "-1",
+    "-2",
+    "-3",
+    "-4",
+    "-5",
+    "-6",
+    "-7",
+    "-8",
+    "-9",
+    "-10",
+    "-11",
+    "-12"
+   ],
+   "default": "0",
+   "bits": [
+    7,
+    10
+   ],
+   "core_flags": [],
+   "key": "Screen Centering/V Center",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Options",
+   "name": "View",
+   "values": [
+    "Off",
+    "View 1",
+    "View 2",
+    "View 3",
+    "View 4",
+    "View 5",
+    "View 6",
+    "View 7"
+   ],
+   "default": "Off",
+   "bits": [
+    48,
+    50
+   ],
+   "core_flags": [
+    "H2"
+   ],
+   "key": "Game Options/View",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Options",
+   "name": "Backdrop",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    51,
+    51
+   ],
+   "core_flags": [
+    "H2"
+   ],
+   "key": "Game Options/Backdrop",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Options",
+   "name": "Overlay",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    52,
+    52
+   ],
+   "core_flags": [
+    "H2"
+   ],
+   "key": "Game Options/Overlay",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Options",
+   "name": "Bezel",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    53,
+    53
+   ],
+   "core_flags": [
+    "H2"
+   ],
+   "key": "Game Options/Bezel",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Options",
+   "name": "Control Panel",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    56,
+    56
+   ],
+   "core_flags": [
+    "H2"
+   ],
+   "key": "Game Options/Control Panel",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Options",
+   "name": "Side Art",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    54,
+    54
+   ],
+   "core_flags": [
+    "H2"
+   ],
+   "key": "Game Options/Side Art",
+   "mgl_ok": true
+  },
+  {
+   "page": "Game Options",
+   "name": "Zoom to Screen",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    55,
+    55
+   ],
+   "core_flags": [
+    "H2"
+   ],
+   "key": "Game Options/Zoom to Screen",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "BluePrint_20261114.rbf",
+  "rbf_md5": "352471ae40d01c32989270dc26f5e38d",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:24:35",
+  "confstr_sha1": "b9a7f3a7baa0113fcb65469d113c17e68ad08c31"
+ },
+ "buttons": {
+  "names": [
+   "Fire",
+   "Fire2",
+   "Start P1",
+   "Start P2",
+   "Coin",
+   "Pause"
+  ],
+  "pad": [
+   "A",
+   "B",
+   "Start",
+   "R",
+   "Select",
+   "L"
+  ],
+  "pos": []
+ },
+ "dips": true
+}

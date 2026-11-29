@@ -1,0 +1,298 @@
+{
+ "coreshell_profile": 1,
+ "system": "athena",
+ "variant": "arcade",
+ "name": "Athena",
+ "rbf": "_Arcade/cores/Athena",
+ "setname": null,
+ "core_name": "Athena",
+ "config_file": "Athena.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/Athena",
+ "rom": {
+  "index": 0,
+  "type": "f",
+  "exts": [
+   "Cou",
+   "ntr",
+   "yCl",
+   "ub.",
+   "mra"
+  ]
+ },
+ "slots": [
+  {
+   "index": 0,
+   "type": "f",
+   "exts": [
+    "Cou",
+    "ntr",
+    "yCl",
+    "ub.",
+    "mra"
+   ],
+   "label": ""
+  }
+ ],
+ "files": [
+  {
+   "index": 0,
+   "type": "f",
+   "exts": [
+    "Cou",
+    "ntr",
+    "yCl",
+    "ub.",
+    "mra"
+   ],
+   "label": "",
+   "page": 0,
+   "flags": [
+    "DE"
+   ],
+   "remember_dir": false
+  }
+ ],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "toggle",
+   "page": 0,
+   "flags": []
+  },
+  {
+   "name": "Reset and close OSD",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "Screen Settings",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    8,
+    9
+   ],
+   "core_flags": [],
+   "key": "Screen Settings/Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Screen Settings",
+   "name": "Orientation",
+   "values": [
+    "Horz.",
+    "Vert."
+   ],
+   "default": "Horz.",
+   "bits": [
+    10,
+    10
+   ],
+   "core_flags": [],
+   "key": "Screen Settings/Orientation",
+   "mgl_ok": true
+  },
+  {
+   "page": "Screen Settings",
+   "name": "Rotate CCW",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    11,
+    11
+   ],
+   "core_flags": [],
+   "key": "Screen Settings/Rotate CCW",
+   "mgl_ok": true
+  },
+  {
+   "page": "Screen Settings",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    4,
+    6
+   ],
+   "core_flags": [],
+   "key": "Screen Settings/Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "Other Settings",
+   "name": "VGA Scaler",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    14,
+    14
+   ],
+   "core_flags": [],
+   "key": "Other Settings/VGA Scaler",
+   "mgl_ok": true
+  },
+  {
+   "page": "Other Settings",
+   "name": "Flip",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    15,
+    15
+   ],
+   "core_flags": [],
+   "key": "Other Settings/Flip",
+   "mgl_ok": true
+  },
+  {
+   "page": "Other Settings",
+   "name": "Side Layer",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    16,
+    16
+   ],
+   "core_flags": [],
+   "key": "Other Settings/Side Layer",
+   "mgl_ok": true
+  },
+  {
+   "page": "Other Settings",
+   "name": "Back Layer",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    17,
+    17
+   ],
+   "core_flags": [],
+   "key": "Other Settings/Back Layer",
+   "mgl_ok": true
+  },
+  {
+   "page": "Other Settings",
+   "name": "Front Layer",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    18,
+    18
+   ],
+   "core_flags": [],
+   "key": "Other Settings/Front Layer",
+   "mgl_ok": true
+  },
+  {
+   "page": "HACKS(Only for Upright cabinet)",
+   "name": "Core Screen Flip",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    19,
+    19
+   ],
+   "core_flags": [
+    "D0"
+   ],
+   "key": "HACKS(Only for Upright cabinet)/Core Screen Flip",
+   "mgl_ok": true
+  },
+  {
+   "page": "SNAC",
+   "name": "DB15 Devices",
+   "values": [
+    "Off",
+    "OnlyP1",
+    "OnlyP2",
+    "P1&P2"
+   ],
+   "default": "Off",
+   "bits": [
+    20,
+    21
+   ],
+   "core_flags": [
+    "D1"
+   ],
+   "key": "SNAC/DB15 Devices",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "Athena_20240525.rbf",
+  "rbf_md5": "ba7b0f6713fe26bf221564e97ef19998",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:23:40",
+  "confstr_sha1": "091eaf61d06b844051fdd3fa90433437918420c5"
+ },
+ "buttons": {
+  "names": [
+   "Button1",
+   "Button2",
+   "Start",
+   "Coin",
+   "Pause",
+   "Service"
+  ],
+  "pad": [
+   "A",
+   "B",
+   "Start",
+   "Select",
+   "X",
+   "Y"
+  ],
+  "pos": []
+ },
+ "dips": true
+}

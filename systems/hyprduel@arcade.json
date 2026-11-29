@@ -1,0 +1,210 @@
+{
+ "coreshell_profile": 1,
+ "system": "hyprduel",
+ "variant": "arcade",
+ "name": "Hyprduel",
+ "rbf": "_Arcade/cores/Hyprduel",
+ "setname": null,
+ "core_name": "Hyprduel",
+ "config_file": "Hyprduel.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/Hyprduel",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Aspect Ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    10,
+    11
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Aspect Ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    3,
+    5
+   ],
+   "core_flags": [],
+   "key": "Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Scale",
+   "values": [
+    "Normal",
+    "V-Integer",
+    "Narrower HV-Integer",
+    "Wider HV-Integer"
+   ],
+   "default": "Normal",
+   "bits": [
+    12,
+    13
+   ],
+   "core_flags": [
+    "H0"
+   ],
+   "key": "Scale",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Vertical Crop",
+   "values": [
+    "Disabled",
+    "216p(5x)"
+   ],
+   "default": "Disabled",
+   "bits": [
+    14,
+    14
+   ],
+   "core_flags": [
+    "d1"
+   ],
+   "key": "Vertical Crop",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Crop Offset",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    15,
+    18
+   ],
+   "core_flags": [
+    "d2"
+   ],
+   "key": "Crop Offset",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Video Timing",
+   "values": [
+    "Native 60.24Hz",
+    "60Hz Compat"
+   ],
+   "default": "Native 60.24Hz",
+   "bits": [
+    7,
+    7
+   ],
+   "core_flags": [],
+   "key": "Video Timing",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Boot Warning",
+   "values": [
+    "Show",
+    "Skip"
+   ],
+   "default": "Show",
+   "bits": [
+    8,
+    8
+   ],
+   "core_flags": [],
+   "key": "Boot Warning",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Autosave Hiscores",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    9,
+    9
+   ],
+   "core_flags": [],
+   "key": "Autosave Hiscores",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "from": "dump",
+  "rbf": "Hyprduel_20261004.rbf",
+  "rbf_md5": "69b75bf9feadc529cd886ee28bf67935",
+  "main": "phosphor/bin/MiSTer_phosphor",
+  "dumped": "2026-11-29T07:29:58",
+  "confstr_sha1": "4fa555c85a0407bf3a50286c59014c8377242329"
+ },
+ "buttons": {
+  "names": [
+   "Shot",
+   "Change",
+   "Bomb",
+   "Start",
+   "Coin",
+   "Service"
+  ],
+  "pad": [
+   "A",
+   "B",
+   "X",
+   "Start",
+   "Select",
+   "L"
+  ],
+  "pos": []
+ },
+ "dips": true
+}
