@@ -1,6 +1,7 @@
 name: Update core profiles
 
-# Once a day: read Update All's databases, rebuild the profile of every core
+# Once a day: bring the Edo Tensei forks up to MiSTer-devel's (tools/edo_sync.py: every MiSTer-devel repository
+# Coreshell reads comes through f3bandit/EdoTensei_<repo>), read Update All's databases, rebuild the profile of every core
 # whose build changed (from its source, md5-checked), and list the cores that
 # need a dump on the SS1 in needs_dump.json. Then tools/watch.py checks the
 # Mains, MiSTer Linux and Main_MiSTer's source for what Coreshell relies on and
@@ -42,6 +43,11 @@ jobs:
       - name: Tests
         run: python -m unittest discover -s tests
 
+      - name: Bring the Edo Tensei forks up to MiSTer-devel's
+        env:
+          EDO_SYNC_TOKEN: ${{ secrets.EDO_SYNC_TOKEN }}
+        run: python tools/edo_sync.py
+
       - name: Update profiles
         run: python tools/update_db.py | tee update.log
 
@@ -53,6 +59,15 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh issue create --title "$(head -1 alert.md | sed 's/^# //')" --body-file alert.md
+
+      - name: 'Alert: Edo Tensei forks not synced (a GitHub issue, once while it lasts)'
+        if: hashFiles('edo_alert.md') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          t="$(head -1 edo_alert.md | sed 's/^# //')"
+          n=$(gh issue list --state open --search "in:title Edo Tensei forks" --json title --jq "map(select(.title == \"$t\")) | length")
+          [ "${n:-0}" -gt 0 ] && echo "already open: $t" || gh issue create --title "$t" --body-file edo_alert.md
 
       - name: Commit changes
         run: |
