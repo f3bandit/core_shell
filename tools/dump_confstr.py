@@ -24,6 +24,9 @@ import re
 import sys
 import time
 
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from coreshell import cmdpipe  # noqa: E402
+
 FAT = '/media/fat'
 OUT = os.path.join(FAT, 'coreshell', 'dumps')
 FIFO = '/dev/MiSTer_cmd'
@@ -31,7 +34,8 @@ MENU = os.path.join(FAT, 'menu.rbf')
 FOLDERS = ['_Console', '_Computer', '_Other', '_Utility', '_RA_Cores/Cores',
            '_Console (Dual SDRAM)', '_Physical Disc Cores']
 
-# a CONF_STR starts "NAME;" and ends "...;V,v<date>"
+# a CONF_STR starts "NAME;" and ends with its version field "...;V,v<date>" (a few cores write their own text
+# after "V,": Nemesis "V, RC 1 (v. 1cf6b46) by ...")
 _HEAD = re.compile(rb'[A-Za-z0-9_][\x20-\x3a\x3c-\x7e]{0,30};')
 
 
@@ -52,7 +56,7 @@ def main_pids():
 def read_confstrs(pid):
     """Every CONF_STR-looking string in Main's writable memory.
 
-    Searches for the ';V,v' version field every core ends with, then takes
+    Searches for the ';V,' version field every core ends with, then takes
     the whole 0-terminated string around it (a plain regex over Main's ~28 MB
     of memory is far too slow on the ARM)."""
     found = []
@@ -76,7 +80,7 @@ def read_confstrs(pid):
                 data = mem.read(b - a)
             except OSError:
                 continue
-            i = data.find(b';V,v')
+            i = data.find(b';V,')
             while i >= 0:
                 a0 = data.rfind(b'\x00', 0, i) + 1
                 b0 = data.find(b'\x00', i)
@@ -84,7 +88,7 @@ def read_confstrs(pid):
                 cand = data[a0:b0]
                 if _HEAD.match(cand) and all(c >= 9 for c in cand):
                     found.append(cand.decode('ascii', 'replace'))
-                i = data.find(b';V,v', b0)
+                i = data.find(b';V,', b0)
     return found
 
 
@@ -96,9 +100,11 @@ def md5(path):
     return h.hexdigest()
 
 
-def send(cmd):
+def send(cmd, timeout=10.0):
     # Main's own FIFO: while Coreshell has /dev/MiSTer_cmd (cmdpipe.py) Main reads it as /dev/MiSTer_cmd_main, and a
-    # core loaded for its menu is loaded as it is, not started as a game
+    # core loaded for its menu is loaded as it is, not started as a game. Written the way Coreshell writes it
+    # (cmdpipe.write_main): a Main that has just loaded a core starts again with a new FIFO, and a plain open of the
+    # old one, which nobody reads any more, would wait for good (and leave Main in that core)
     import stat
     fifo = FIFO
     try:
@@ -106,8 +112,19 @@ def send(cmd):
             fifo = FIFO + '_main'
     except OSError:
         pass
-    with open(fifo, 'w') as f:
-        f.write(cmd + '\n')
+    end = time.time() + timeout
+    while True:
+        try:
+            return cmdpipe.write_main(fifo, cmd, timeout=1.0)
+        except OSError:
+            if time.time() > end:
+                raise
+            time.sleep(0.25)
+            try:                                 # (Coreshell may have just put Main's new FIFO at _main)
+                if stat.S_ISFIFO(os.stat(FIFO + '_main').st_mode):
+                    fifo = FIFO + '_main'
+            except OSError:
+                pass
 
 
 def corename():
