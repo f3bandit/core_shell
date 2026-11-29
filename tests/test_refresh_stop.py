@@ -1,6 +1,6 @@
 """The frontend stops Coreshell reading updated cores (B on its card): the core being read goes, the menu comes back.
 A stop for a game's launch leaves the core to the launch."""
-import os, subprocess, sys, tempfile, unittest
+import os, subprocess, sys, tempfile, threading, time, unittest
 from coreshell import launcher as ln, server as sv
 
 
@@ -43,6 +43,29 @@ class Stop(unittest.TestCase):
             f.write('MTX512')
         self.stop()
         self.assertFalse(os.path.exists(self.fifo))          # (no dumper stopped: a core the user chose stays)
+
+    def test_launch_waits_for_the_dumpers_menu(self):
+        # a game launched the moment the dumper sent Main back to the menu: Main loads the menu first (CORENAME
+        # changes a moment later); the launch goes after that, or Main's menu load would take the game's place
+        self.reading('NEMESIS')
+        def menu_comes_back():
+            time.sleep(0.8)
+            with open(self.corename, 'w') as f:
+                f.write('MENU')
+        threading.Thread(target=menu_comes_back).start()
+        t = time.time()
+        self.assertTrue(self.cs.refresher.cancel())
+        took = time.time() - t
+        self.assertEqual(open(self.corename).read(), 'MENU')
+        self.assertGreaterEqual(took, 0.8 + 2.0 - 0.3)      # (after the change, 2 s quiet)
+        self.assertLess(took, 6)
+
+    def test_launch_with_nothing_read_goes_at_once(self):
+        with open(self.corename, 'w') as f:
+            f.write('MENU')
+        t = time.time()
+        self.assertFalse(self.cs.refresher.cancel())
+        self.assertLess(time.time() - t, 0.2)
 
 
 if __name__ == '__main__':

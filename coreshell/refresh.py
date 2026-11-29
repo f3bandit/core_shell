@@ -224,8 +224,10 @@ class Refresher(object):
         threading.Thread(target=self._run, args=(wait,), daemon=True).start()
         return True
 
-    def cancel(self):
-        """A game is starting: stop dumping (the menu is reloaded by the dumper)."""
+    def cancel(self, settle=True):
+        """A game is starting: stop dumping. True when a dump was running: then (settle) this waits until Main is
+        done with what the dumper had already sent it, its core or its way back to the menu (a load_core of
+        menu.rbf sent the moment the launch came is still in Main's pipe: sent now, the game would be lost)."""
         self.cancelled = True
         p = self.proc
         if p and p.poll() is None:
@@ -234,7 +236,29 @@ class Refresher(object):
                 p.wait(5)
             except subprocess.TimeoutExpired:
                 p.kill()
+            if settle:
+                self.settle()
             return True
+        return False
+
+    def settle(self, quiet=2.0, limit=15.0, step=0.25):
+        """Wait until Main has loaded what it was sent: /tmp/CORENAME (written at each core it loads, the menu
+        too) unchanged for quiet seconds, at most limit seconds. True when it settled."""
+        def mark():
+            try:
+                st = os.stat(self.corename)
+                with open(self.corename) as f:
+                    return (st.st_mtime, f.read())
+            except OSError:
+                return None
+        last, since, end = mark(), time.time(), time.time() + limit
+        while time.time() < end:
+            time.sleep(step)
+            now = mark()
+            if now != last:
+                last, since = now, time.time()
+            elif time.time() - since >= quiet:
+                return True
         return False
 
     def _run(self, wait):
