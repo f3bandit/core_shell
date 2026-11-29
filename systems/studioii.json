@@ -87,7 +87,7 @@
     "GBP"
    ],
    "label": "Load Custom Palette",
-   "page": 1,
+   "page": 2,
    "flags": [
     "HB"
    ],
@@ -100,7 +100,7 @@
     "PAL"
    ],
    "label": "Load Custom Palette",
-   "page": 1,
+   "page": 2,
    "flags": [
     "HA"
    ],
@@ -113,7 +113,7 @@
     "GBP"
    ],
    "label": "Load Custom Palette",
-   "page": 1,
+   "page": 2,
    "flags": [
     "HC"
    ],
@@ -127,7 +127,7 @@
     "ROM"
    ],
    "label": "Load Firmware/ROM",
-   "page": 3,
+   "page": 4,
    "flags": [],
    "remember_dir": false
   },
@@ -139,7 +139,7 @@
     "ROM"
    ],
    "label": "CHIP-8 Interpreter",
-   "page": 3,
+   "page": 4,
    "flags": [],
    "remember_dir": false
   }
@@ -157,47 +157,27 @@
    "flags": []
   },
   {
-   "name": "Clear",
-   "bits": [
-    1,
-    1
-   ],
-   "kind": "toggle",
-   "page": 3,
-   "flags": []
-  },
-  {
-   "name": "Reset",
-   "bits": [
-    0,
-    0
-   ],
-   "kind": "toggle",
-   "page": 3,
-   "flags": []
-  },
-  {
    "name": "Unload Software",
    "bits": [
     28,
     28
    ],
    "kind": "reset",
-   "page": 3,
+   "page": 4,
    "flags": []
   },
   {
-   "name": "Unload Software and Reset",
+   "name": "Clear (Soft Reset)",
    "bits": [
-    27,
-    27
+    1,
+    1
    ],
-   "kind": "reset",
-   "page": 3,
+   "kind": "toggle",
+   "page": 4,
    "flags": []
   },
   {
-   "name": "Reset and Close OSD",
+   "name": "Reset",
    "bits": [
     0,
     0
@@ -228,7 +208,7 @@
    "mgl_ok": true
   },
   {
-   "page": "",
+   "page": "Input",
    "name": "Mapping",
    "values": [
     "Auto",
@@ -240,12 +220,12 @@
     6
    ],
    "core_flags": [],
-   "key": "Mapping",
+   "key": "Input/Mapping",
    "mgl_ok": true
   },
   {
-   "page": "",
-   "name": "Joystick",
+   "page": "Input",
+   "name": "Joystick profile",
    "values": [
     "None",
     "4-way",
@@ -272,11 +252,11 @@
    "core_flags": [
     "D2"
    ],
-   "key": "Joystick",
+   "key": "Input/Joystick profile",
    "mgl_ok": true
   },
   {
-   "page": "",
+   "page": "Input",
    "name": "Players",
    "values": [
     "Auto",
@@ -289,11 +269,11 @@
     8
    ],
    "core_flags": [],
-   "key": "Players",
+   "key": "Input/Players",
    "mgl_ok": true
   },
   {
-   "page": "",
+   "page": "Input",
    "name": "Numstick",
    "values": [
     "Off",
@@ -306,171 +286,7 @@
     10
    ],
    "core_flags": [],
-   "key": "Numstick",
-   "mgl_ok": true
-  },
-  {
-   "page": "Audio & Video",
-   "name": "Aspect Ratio",
-   "values": [
-    "Original",
-    "Full Screen",
-    "[ARC1]",
-    "[ARC2]"
-   ],
-   "default": "Original",
-   "bits": [
-    121,
-    122
-   ],
-   "core_flags": [],
-   "key": "Audio & Video/Aspect Ratio",
-   "mgl_ok": true
-  },
-  {
-   "page": "Audio & Video",
-   "name": "Vertical Crop",
-   "values": [
-    "Disabled",
-    "216p (5x)"
-   ],
-   "default": "Disabled",
-   "bits": [
-    21,
-    21
-   ],
-   "core_flags": [
-    "d6"
-   ],
-   "key": "Audio & Video/Vertical Crop",
-   "mgl_ok": true
-  },
-  {
-   "page": "Audio & Video",
-   "name": "Crop Offset",
-   "values": [
-    "0",
-    "2",
-    "4",
-    "8",
-    "10",
-    "12",
-    "-12",
-    "-10",
-    "-8",
-    "-6",
-    "-4",
-    "-2"
-   ],
-   "default": "0",
-   "bits": [
-    22,
-    25
-   ],
-   "core_flags": [
-    "d6"
-   ],
-   "key": "Audio & Video/Crop Offset",
-   "mgl_ok": true
-  },
-  {
-   "page": "Audio & Video",
-   "name": "Scale",
-   "values": [
-    "Normal",
-    "V-Integer",
-    "Narrower HV-Integer",
-    "Wider HV-Integer"
-   ],
-   "default": "Normal",
-   "bits": [
-    11,
-    12
-   ],
-   "core_flags": [],
-   "key": "Audio & Video/Scale",
-   "mgl_ok": true
-  },
-  {
-   "page": "Audio & Video",
-   "name": "Borders",
-   "values": [
-    "Show",
-    "Hide"
-   ],
-   "default": "Show",
-   "bits": [
-    26,
-    26
-   ],
-   "core_flags": [],
-   "key": "Audio & Video/Borders",
-   "mgl_ok": true
-  },
-  {
-   "page": "Audio & Video",
-   "name": "Studio II Palette",
-   "values": [
-    "Original",
-    "Amber",
-    "Green",
-    "Inverted",
-    "Custom"
-   ],
-   "default": "Original",
-   "bits": [
-    31,
-    33
-   ],
-   "core_flags": [
-    "D8"
-   ],
-   "key": "Audio & Video/Studio II Palette",
-   "mgl_ok": true
-  },
-  {
-   "page": "Audio & Video",
-   "name": "Studio III Palette",
-   "values": [
-    "Original",
-    "Prototype",
-    "Warm",
-    "Cool",
-    "Custom"
-   ],
-   "default": "Original",
-   "bits": [
-    37,
-    39
-   ],
-   "core_flags": [
-    "D7"
-   ],
-   "key": "Audio & Video/Studio III Palette",
-   "mgl_ok": true
-  },
-  {
-   "page": "Audio & Video",
-   "name": "Visicom Palette",
-   "values": [
-    "Balanced",
-    "Box Art",
-    "Emma 02",
-    "FLiP",
-    "MAME",
-    "Manuals",
-    "Nicole Express",
-    "Custom"
-   ],
-   "default": "Balanced",
-   "bits": [
-    34,
-    36
-   ],
-   "core_flags": [
-    "D9"
-   ],
-   "key": "Audio & Video/Visicom Palette",
+   "key": "Input/Numstick",
    "mgl_ok": true
   },
   {
@@ -529,15 +345,215 @@
    ],
    "key": "Audio & Video/CDP1863 Pitch",
    "mgl_ok": true
+  },
+  {
+   "page": "Audio & Video",
+   "name": "Studio III Filter",
+   "values": [
+    "Apollo 80",
+    "MPT-02",
+    "Off"
+   ],
+   "default": "Apollo 80",
+   "bits": [
+    29,
+    30
+   ],
+   "core_flags": [
+    "D7"
+   ],
+   "key": "Audio & Video/Studio III Filter",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio & Video",
+   "name": "Aspect Ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    121,
+    122
+   ],
+   "core_flags": [],
+   "key": "Audio & Video/Aspect Ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio & Video",
+   "name": "Vertical Crop",
+   "values": [
+    "Disabled",
+    "216p (5x)"
+   ],
+   "default": "Disabled",
+   "bits": [
+    21,
+    21
+   ],
+   "core_flags": [
+    "d6"
+   ],
+   "key": "Audio & Video/Vertical Crop",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio & Video",
+   "name": "Crop Offset",
+   "values": [
+    "0",
+    "2",
+    "4",
+    "6",
+    "8",
+    "10",
+    "12",
+    "-12",
+    "-10",
+    "-8",
+    "-6",
+    "-4",
+    "-2"
+   ],
+   "default": "0",
+   "bits": [
+    22,
+    25
+   ],
+   "core_flags": [
+    "d6"
+   ],
+   "key": "Audio & Video/Crop Offset",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio & Video",
+   "name": "Scale",
+   "values": [
+    "Normal",
+    "V-Integer",
+    "Narrower HV-Integer",
+    "Wider HV-Integer"
+   ],
+   "default": "Normal",
+   "bits": [
+    11,
+    12
+   ],
+   "core_flags": [],
+   "key": "Audio & Video/Scale",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio & Video",
+   "name": "Borders",
+   "values": [
+    "Show",
+    "Hide"
+   ],
+   "default": "Show",
+   "bits": [
+    26,
+    26
+   ],
+   "core_flags": [],
+   "key": "Audio & Video/Borders",
+   "mgl_ok": true
+  },
+  {
+   "page": "Palettes",
+   "name": "Studio II Palette",
+   "values": [
+    "Original",
+    "Amber",
+    "Green",
+    "Inverted",
+    "Custom"
+   ],
+   "default": "Original",
+   "bits": [
+    31,
+    33
+   ],
+   "core_flags": [
+    "D8"
+   ],
+   "key": "Palettes/Studio II Palette",
+   "mgl_ok": true
+  },
+  {
+   "page": "Palettes",
+   "name": "Studio III Palette",
+   "values": [
+    "Original",
+    "Prototype",
+    "Warm",
+    "Cool",
+    "Custom"
+   ],
+   "default": "Original",
+   "bits": [
+    37,
+    39
+   ],
+   "core_flags": [
+    "D7"
+   ],
+   "key": "Palettes/Studio III Palette",
+   "mgl_ok": true
+  },
+  {
+   "page": "Palettes",
+   "name": "Visicom Palette",
+   "values": [
+    "Balanced",
+    "Box Art",
+    "Emma 02",
+    "FliP",
+    "MAME",
+    "Manuals",
+    "Nicole Express",
+    "Custom"
+   ],
+   "default": "Balanced",
+   "bits": [
+    34,
+    36
+   ],
+   "core_flags": [
+    "D9"
+   ],
+   "key": "Palettes/Visicom Palette",
+   "mgl_ok": true
+  },
+  {
+   "page": "System",
+   "name": "Info Messages",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    40,
+    40
+   ],
+   "core_flags": [],
+   "key": "System/Info Messages",
+   "mgl_ok": true
   }
  ],
  "hide": [],
  "source": {
   "from": "dump",
-  "rbf": "Studio-II_20261016.rbf",
-  "rbf_md5": "fcabcf42b8ada6b2aab1033ed58ddc0f",
+  "rbf": "Studio-II_20261115.rbf",
+  "rbf_md5": "bc1b9c88b8fab9b687bf895743e00b0a",
   "main": "phosphor/bin/MiSTer_phosphor",
-  "dumped": "2026-11-13T23:09:17",
-  "confstr_sha1": "9232aa96e989bb61651e226397291c6eba8f2913"
+  "dumped": "2026-11-29T06:17:32",
+  "confstr_sha1": "31064d9e81e78e47bb1b786745632d55ca2b9fbc"
  }
 }
