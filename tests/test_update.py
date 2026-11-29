@@ -54,7 +54,9 @@ class Install(unittest.TestCase):
             for f in fs:
                 files[os.path.relpath(os.path.join(base, f), SRC)] = open(os.path.join(base, f), 'rb').read()
         files.update({'VERSION': 'v2026.11.20', 'quirks/quirks.json': '{"card_no_picker": ["X"]}',
-                      'bin/corepatch': 'ELF', 'coreshell/NEW_MARK': 'new', 'systems/overrides/x.json': '{}',
+                      'bin/corepatch': 'ELF', 'bin/run-script': '#!/bin/bash', 'bin/restore-points': '#!/bin/bash',
+                      'caps/x.json': '{"new": 1}', 'addons/x.json': '{}', 'compat/pidof': '#!/bin/sh',
+                      'coreshell/NEW_MARK': 'new', 'systems/overrides/x.json': '{}',
                       'systems/nes.json': json.dumps({'rbf': '_Console/NES', 'source': {'rbf': 'NES_20261001.rbf'}}),
                       'systems/snes.json': json.dumps({'rbf': '_Console/SNES', 'source': {'rbf': 'SNES_20261001.rbf'}}),
                       'mains/mains.json': json.dumps({'bbb': {'name': 'MiSTer_RA', 'shim': 'ra_shim'}})})
@@ -66,7 +68,11 @@ class Install(unittest.TestCase):
         h = lambda p: open(os.path.join(self.home, p)).read()
         self.assertEqual(h('VERSION'), 'v2026.11.20')
         self.assertEqual(h('coreshell/NEW_MARK'), 'new')
-        self.assertTrue(os.access(os.path.join(self.home, 'bin/corepatch'), os.X_OK))
+        for b in ('bin/corepatch', 'bin/run-script', 'bin/restore-points'):
+            self.assertTrue(os.access(os.path.join(self.home, b), os.X_OK), b)
+        self.assertEqual(h('caps/x.json'), '{"new": 1}')                         # (the release's tables, all of them)
+        self.assertEqual(h('addons/x.json'), '{}')
+        self.assertTrue(os.path.isfile(os.path.join(self.home, 'compat/pidof')))
         self.assertEqual(h('settings/psx.json'), '{"mine": 1}')                  # (the user's: untouched)
         self.assertIn('NES_20261101', h('systems/nes.json'))                     # (re-dumped here, newer: kept)
         self.assertIn('SNES_20261001', h('systems/snes.json'))                   # (the release's: matches the core)

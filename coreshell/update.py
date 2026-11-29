@@ -1,5 +1,6 @@
 """coreshell update: Coreshell brought up to its latest release from GitHub, all of it in one go: the code, the tools,
-the core profiles, the quirks tables, the ARM program (corepatch), the Mains manifest, and the
+the core profiles, the quirks tables, the add-on and capability tables, the ARM program (corepatch), the scripts the
+Mains run scripts through (run-script) and the restore points (restore-points), the Mains manifest, and the
 shim build of any Main on this MiSTer that has one in the release (fetched by its md5).
 
     python3 -m coreshell update            the latest release, if it's newer than this one
@@ -40,9 +41,9 @@ HOME = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REPO = 'f3bandit/core_shell'
 MAINS_TAG = 'shim-mains'
 # What a release replaces (whole folders: code; merged: data)
-CODE = ['coreshell', 'tools', 'scripts', 'quirks', 'corepatch', 'patches', 'docs']
+CODE = ['coreshell', 'tools', 'scripts', 'quirks', 'corepatch', 'patches', 'docs', 'addons', 'caps', 'compat']
 FILES = ['coreshell.sh', 'VERSION', 'README.md', 'LICENSE']
-BINS = ['bin/corepatch']
+BINS = ['bin/corepatch', 'bin/run-script', 'bin/restore-points']   # (everything release.yml puts in bin/)
 KEEP_BACKUPS = 3
 
 
