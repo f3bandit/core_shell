@@ -43,9 +43,10 @@ CACHE = os.path.join(ROOT, '.cache')
 NEEDS_DUMP = os.path.join(ROOT, 'needs_dump.json')
 CHANGES = os.path.join(ROOT, 'core_changes.json')   # this run's changes, for tools/watch.py
 
-# the core databases Update All can install from (its src/update_all/databases.py)
+# the core databases Update All can install from (its src/update_all/databases.py); MiSTer-devel's Distribution through
+# Edo Tensei (f3bandit/EdoTensei_Distribution_MiSTer, brought up to MiSTer-devel's every day before this runs)
 SOURCES = [
-    'https://raw.githubusercontent.com/MiSTer-devel/Distribution_MiSTer/main/db.json.zip',
+    'https://raw.githubusercontent.com/f3bandit/EdoTensei_Distribution_MiSTer/main/db.json.zip',
     'https://raw.githubusercontent.com/theypsilon/RetroAchievementsDB_MiSTer/db/db.json.zip',
     'https://raw.githubusercontent.com/theypsilon/Distribution_Unofficial_MiSTer/main/unofficialdb.json.zip',
     'https://raw.githubusercontent.com/MiSTer-LLAPI/LLAPI_folder_MiSTer/main/llapidb.json.zip',
@@ -164,15 +165,22 @@ def confstr_at(d, commit):
     return None, None
 
 
+def edo(owner, repo):
+    """A MiSTer-devel repository through its Edo Tensei fork (f3bandit/EdoTensei_<repo>: the same commits, brought up to
+    MiSTer-devel's every day); anyone else's as it is."""
+    return ('f3bandit', 'EdoTensei_' + repo) if owner == 'MiSTer-devel' else (owner, repo)
+
+
 def trace_source(path, entry):
     """(repo, commit, CONF_STR) for this exact build, or None."""
     name = os.path.basename(path)
     candidates = []
     m = _RAW.match(entry.get('url') or '')
     if m and (m.group(1), m.group(2)) != ('MiSTer-devel', 'Distribution_MiSTer'):
-        candidates.append((m.group(1), m.group(2)))     # db points straight at the core's repo
+        candidates.append(edo(m.group(1), m.group(2)))  # db points straight at the core's repo
     base = re.sub(r'(_\d{8})?\.rbf$', '', name)
-    candidates.append(('MiSTer-devel', base + '_MiSTer'))
+    if edo('MiSTer-devel', base + '_MiSTer') not in candidates:
+        candidates.append(edo('MiSTer-devel', base + '_MiSTer'))
     for owner, repo in candidates:
         d = clone(owner, repo)
         if not d:
