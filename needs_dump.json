@@ -1,5 +1,29 @@
 [
  {
+  "rbf": "_Arcade/cores/MegaSys1_AMD_20261125.rbf",
+  "md5": "d01b1b5276c0016b0f37599266f9c3ec",
+  "db": "distribution_mister",
+  "has_profile": false
+ },
+ {
+  "rbf": "_Arcade/cores/S32_20261125.rbf",
+  "md5": "654a11808f70a996e03ee657b4acc6eb",
+  "db": "distribution_mister",
+  "has_profile": true
+ },
+ {
+  "rbf": "_Arcade/cores/atarisys2_20261117.rbf",
+  "md5": "5c352c75579859f3bd95fe495cd1ddd4",
+  "db": "distribution_mister",
+  "has_profile": true
+ },
+ {
+  "rbf": "_Arcade/cores/metamrph_mister_20260906.rbf",
+  "md5": "c1038c006ed370d5fa4fe2c9c5e1246b",
+  "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
+  "has_profile": false
+ },
+ {
   "rbf": "_Computer/3B1_20261109.rbf",
   "md5": "67ce0e50b80eb69c2b9bc6a310c67ae4",
   "db": "distribution_mister",
@@ -69,12 +93,6 @@
   "rbf": "_Console/GameAndWatch_20230630.rbf",
   "md5": "0e9a2dd421a781733d01816f430733ba",
   "db": "agg23_db",
-  "has_profile": true
- },
- {
-  "rbf": "_Console/Studio-II_20261115.rbf",
-  "md5": "bc1b9c88b8fab9b687bf895743e00b0a",
-  "db": "distribution_mister",
   "has_profile": true
  },
  {
@@ -1047,6 +1065,246 @@
   "rbf": "_SNAC+LLAPI Enhanced/cores/ninjakun_llapi10.rbf",
   "md5": "b17bad50bed0d7740abf08060a61b273",
   "db": "llapi_folder",
+  "has_profile": false
+ },
+ {
+  "rbf": "_YCArcade/cores/Arcade-IGSPGM.rbf",
+  "md5": "365bbd4eb6cd0129b12623de3e010b8f",
+  "db": "MikeS11/YC_Builds-MiSTer",
+  "has_profile": false
+ },
+ {
+  "rbf": "_YCArcade/cores/Arkanoid_20220517.rbf",
+  "md5": "ed203174907b73ad352cb0ec2bbf1968",
+  "db": "MikeS11/YC_Builds-MiSTer",
+  "has_profile": false
+ },
+ {
+  "rbf": "_YCArcade/cores/Bosconian_20221117.rbf",
+  "md5": "35f16fd7d98ca2d3a16c3c794c4236cf",
+  "db": "MikeS11/YC_Builds-MiSTer",
+  "has_profile": false
+ },
+ {
+  "rbf": "_YCArcade/cores/Cave_20221119.rbf",
+  "md5": "325862c64dc1a390e71493915ab2fb01",
+  "db": "MikeS11/YC_Builds-MiSTer",
+  "has_profile": false
+ },
+ {
+  "rbf": "_YCArcade/cores/ComputerSpace_20220529.rbf",
+  "md5": "131f01854525d8a43041c8b323355698",
+  "db": "MikeS11/YC_Builds-MiSTer",
+  "has_profile": false
+ },
+ {
+  "rbf": "_YCArcade/cores/Exerion_20221117.rbf",
+  "md5": "ae6a51026e3c3af8e830f4c53e4637b1",
+  "db": "MikeS11/YC_Builds-MiSTer",
+  "has_profile": false
+ },
+ {
+  "rbf": "_YCArcade/cores/Finalizer_20220521.rbf",
+  "md5": "a9beff228d16e465ed60cb5e2c4f83a6",
+  "db": "MikeS11/YC_Builds-MiSTer",
+  "has_profile": false
+ },
+ {
+  "rbf": "_YCArcade/cores/Galivan_20220923.rbf",
+  "md5": "ac7b9539ea244effe6acdd40e8d49940",
+  "db": "MikeS11/YC_Builds-MiSTer",
+  "has_profile": false
+ },
+ {
+  "rbf": "_YCArcade/cores/Gyruss_20220529.rbf",
+  "md5": "5f8003ffca65258ceedb231c47d004ee",
+  "db": "MikeS11/YC_Builds-MiSTer",
+  "has_profile": false
+ },
+ {
+  "rbf": "_YCArcade/cores/IronHorse_20220521.rbf",
+  "md5": "62f65d8d000fc9371d6733c9718566a6",
+  "db": "MikeS11/YC_Builds-MiSTer",
+  "has_profile": false
+ },
+ {
+  "rbf": "_YCArcade/cores/Jackal_20221214.rbf",
+  "md5": "e03c20e52ddac351ff87be6d32a9b904",
+  "db": "MikeS11/YC_Builds-MiSTer",
+  "has_profile": false
+ },
+ {
+  "rbf": "_YCArcade/cores/Jailbreak_20220529.rbf",
+  "md5": "4779388afcc69f96657ed93a884f2f3e",
+  "db": "MikeS11/YC_Builds-MiSTer",
+  "has_profile": false
+ },
+ {
+  "rbf": "_YCArcade/cores/MoonPatrol_20220521.rbf",
+  "md5": "c30a1181e78b4bfb2caf0f38bb35ae4d",
+  "db": "MikeS11/YC_Builds-MiSTer",
+  "has_profile": false
+ },
+ {
+  "rbf": "_YCArcade/cores/TMNT_20230430.rbf",
+  "md5": "c79d5e0021540ecb2c1ca26d456200e1",
+  "db": "MikeS11/YC_Builds-MiSTer",
+  "has_profile": false
+ },
+ {
+  "rbf": "_YCArcade/cores/TimePilot84_20220529.rbf",
+  "md5": "9875ab5327e3a921179a983fd8222769",
+  "db": "MikeS11/YC_Builds-MiSTer",
+  "has_profile": false
+ },
+ {
+  "rbf": "_YCArcade/cores/TimePilot_20220529.rbf",
+  "md5": "25a166da4acf5e8423ff2360db19eb5d",
+  "db": "MikeS11/YC_Builds-MiSTer",
+  "has_profile": false
+ },
+ {
+  "rbf": "_YCArcade/cores/bakraid_20230120.rbf",
+  "md5": "0d6c9ec3d281405e69dcf7f916cb73a4",
+  "db": "MikeS11/YC_Builds-MiSTer",
+  "has_profile": false
+ },
+ {
+  "rbf": "_YCArcade/cores/batrider_20230120.rbf",
+  "md5": "e96fdc31ab358d547efb8fe3cac21cc6",
+  "db": "MikeS11/YC_Builds-MiSTer",
+  "has_profile": false
+ },
+ {
+  "rbf": "_YCArcade/cores/garegga_20230120.rbf",
+  "md5": "5df24be76913e165ae50a09502dcdc29",
+  "db": "MikeS11/YC_Builds-MiSTer",
+  "has_profile": false
+ },
+ {
+  "rbf": "_YCArcade/cores/jtbtiger_20220709.rbf",
+  "md5": "16ace442826afc3c51d26e9df39b5b50",
+  "db": "MikeS11/YC_Builds-MiSTer",
+  "has_profile": false
+ },
+ {
+  "rbf": "_YCArcade/cores/jtflane_20220722.rbf",
+  "md5": "8b6a59aa109eac3e9a1d250784c9b787",
+  "db": "MikeS11/YC_Builds-MiSTer",
+  "has_profile": false
+ },
+ {
+  "rbf": "_YCArcade/cores/jtkicker_20220409.rbf",
+  "md5": "cd9021ed4a93abddb910c06b9fee7509",
+  "db": "MikeS11/YC_Builds-MiSTer",
+  "has_profile": false
+ },
+ {
+  "rbf": "_YCArcade/cores/jtkunio_20230108.rbf",
+  "md5": "2b95449168bcb36312e097d2e7a97992",
+  "db": "MikeS11/YC_Builds-MiSTer",
+  "has_profile": false
+ },
+ {
+  "rbf": "_YCArcade/cores/jtlabrun_20220709.rbf",
+  "md5": "e26c898381196ac6c8c4ad3a94452c2b",
+  "db": "MikeS11/YC_Builds-MiSTer",
+  "has_profile": false
+ },
+ {
+  "rbf": "_YCArcade/cores/jtmx5k_20220722.rbf",
+  "md5": "59d9a7df2e3e2843afae8da2f66db147",
+  "db": "MikeS11/YC_Builds-MiSTer",
+  "has_profile": false
+ },
+ {
+  "rbf": "_YCArcade/cores/jtninja_20220708.rbf",
+  "md5": "6adfe7d680e8130cf5a70eeb695dd860",
+  "db": "MikeS11/YC_Builds-MiSTer",
+  "has_profile": false
+ },
+ {
+  "rbf": "_YCArcade/cores/jts16_20221217.rbf",
+  "md5": "28bfa11a0e87ed981c88af7ac5979800",
+  "db": "MikeS11/YC_Builds-MiSTer",
+  "has_profile": false
+ },
+ {
+  "rbf": "_YCArcade/cores/jts16b_20221217.rbf",
+  "md5": "0508459a4f93307e38cfc0fdb9fc1e03",
+  "db": "MikeS11/YC_Builds-MiSTer",
+  "has_profile": false
+ },
+ {
+  "rbf": "_YCArcade/cores/jtsbaskt_20230108.rbf",
+  "md5": "abc3eb155807019d969a0dc65402f1f1",
+  "db": "MikeS11/YC_Builds-MiSTer",
+  "has_profile": false
+ },
+ {
+  "rbf": "_YCArcade/cores/jtsectionz_20220709.rbf",
+  "md5": "800eb3e808d43e77a3b3e13175663a9b",
+  "db": "MikeS11/YC_Builds-MiSTer",
+  "has_profile": false
+ },
+ {
+  "rbf": "_YCArcade/cores/jtsf_20220709.rbf",
+  "md5": "611458137e7ec82352a65f277264345e",
+  "db": "MikeS11/YC_Builds-MiSTer",
+  "has_profile": false
+ },
+ {
+  "rbf": "_YCArcade/cores/jtslyspy_20220708.rbf",
+  "md5": "ce2ab4d95d5f577764882bc1c1349fcd",
+  "db": "MikeS11/YC_Builds-MiSTer",
+  "has_profile": false
+ },
+ {
+  "rbf": "_YCArcade/cores/jttora_20220709.rbf",
+  "md5": "e0ab4fd19a8bb962d680b7cddd8c00e1",
+  "db": "MikeS11/YC_Builds-MiSTer",
+  "has_profile": false
+ },
+ {
+  "rbf": "_YCArcade/cores/jttrack_20230108.rbf",
+  "md5": "d21c8098e6b8d49a37b0a3d2be0dab20",
+  "db": "MikeS11/YC_Builds-MiSTer",
+  "has_profile": false
+ },
+ {
+  "rbf": "_YCArcade/cores/jttrojan_20220709.rbf",
+  "md5": "3045d19d06b1a078ade83e61e9caa759",
+  "db": "MikeS11/YC_Builds-MiSTer",
+  "has_profile": false
+ },
+ {
+  "rbf": "_YCArcade/cores/jtvigil_20220709.rbf",
+  "md5": "ecaa408ac20a7b5be9b8437b4e553af8",
+  "db": "MikeS11/YC_Builds-MiSTer",
+  "has_profile": false
+ },
+ {
+  "rbf": "_YCArcade/cores/jtvulgus_20220409.rbf",
+  "md5": "4474b588344a080718564840dd9a6acd",
+  "db": "MikeS11/YC_Builds-MiSTer",
+  "has_profile": false
+ },
+ {
+  "rbf": "_YCArcade/cores/jtvulgus_20220709.rbf",
+  "md5": "8dfe6ebff89ed51939ea0ccdaab44cae",
+  "db": "MikeS11/YC_Builds-MiSTer",
+  "has_profile": false
+ },
+ {
+  "rbf": "_YCArcade/cores/tecmo_20221214.rbf",
+  "md5": "597364e036ec022488e8871547067371",
+  "db": "MikeS11/YC_Builds-MiSTer",
+  "has_profile": false
+ },
+ {
+  "rbf": "_YCArcade/cores/toaplan1_20221203.rbf",
+  "md5": "4e19d3ecf06ccb154004243ab5b9aed3",
+  "db": "MikeS11/YC_Builds-MiSTer",
   "has_profile": false
  },
  {

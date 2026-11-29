@@ -103,8 +103,7 @@
     "HQ2x",
     "CRT 25%",
     "CRT 50%",
-    "CRT 75%",
-    "CRT 100%"
+    "CRT 75%"
    ],
    "default": "None",
    "bits": [
@@ -295,7 +294,9 @@
     11,
     11
    ],
-   "core_flags": [],
+   "core_flags": [
+    "H3"
+   ],
    "key": "Debug Settings/Turbo (Legion Sets)",
    "mgl_ok": true
   },
@@ -450,12 +451,13 @@
  ],
  "hide": [],
  "source": {
-  "from": "dump",
-  "rbf": "ArmedFMD_20261115.rbf",
-  "rbf_md5": "4940c31cae3d5ed75365cfa7718e2f23",
-  "main": "phosphor/bin/MiSTer_phosphor",
-  "dumped": "2026-11-29T07:23:22",
-  "confstr_sha1": "e0feeb9d11161c52a3636b87cce4b5f2ec8e85c1"
+  "repo": "f3bandit/EdoTensei_Arcade-ArmedF_MiSTer",
+  "commit": "d9450f76d542321362cf99d7af3fff4c4c31b99e",
+  "file": "Arcade-ArmedFMD.sv",
+  "rbf": "ArmedFMD_20261125.rbf",
+  "rbf_md5": "8e440d786b2a2c936e79fc9b4592eb7f",
+  "from": "source",
+  "confstr_sha1": "a1ecc3ea541f7e6da79a5334dd83c16b1042dd80"
  },
  "dips": true
 }

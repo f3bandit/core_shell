@@ -295,12 +295,13 @@
  ],
  "hide": [],
  "source": {
-  "from": "dump",
-  "rbf": "Arabian_20261114.rbf",
-  "rbf_md5": "6bfd898007a3c5c93ddef257f200e0f1",
-  "main": "phosphor/bin/MiSTer_phosphor",
-  "dumped": "2026-11-29T07:23:13",
-  "confstr_sha1": "408bba995c13bf5b26177245399ce18eebfd26f2"
+  "repo": "f3bandit/EdoTensei_Arcade-Arabian_MiSTer",
+  "commit": "c42a3ad0e260c495655e31d5f6879849a38f59da",
+  "file": "Arcade-Arabian.sv",
+  "rbf": "Arabian_20261117.rbf",
+  "rbf_md5": "bb0e2f5d030bf87f7c9ce13cb7b36bbf",
+  "from": "source",
+  "confstr_sha1": "b1ab513129c11800cb59f209851394f3a8ec7c63"
  },
  "buttons": {
   "names": [

@@ -1,0 +1,494 @@
+{
+ "coreshell_profile": 1,
+ "system": "prehistoricislemd",
+ "variant": "arcade",
+ "name": "PrehistoricIsleMD",
+ "rbf": "_Arcade/cores/PrehistoricIsleMD",
+ "setname": null,
+ "core_name": "Prehistoric Isle in 1930",
+ "config_file": "Prehistoric Isle in 1930.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/Prehistoric Isle in 1930",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Save state (Alt-F1)",
+   "bits": [
+    67,
+    67
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  },
+  {
+   "name": "Restore state (F1)",
+   "bits": [
+    68,
+    68
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  },
+  {
+   "name": "Save Hiscores",
+   "bits": [
+    70,
+    70
+   ],
+   "kind": "toggle",
+   "page": 0,
+   "flags": [
+    "h1"
+   ]
+  },
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "Video Settings",
+   "name": "Aspect Ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    8,
+    9
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Aspect Ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Orientation",
+   "values": [
+    "Horz",
+    "Vert"
+   ],
+   "default": "Horz",
+   "bits": [
+    3,
+    3
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Orientation",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Scandoubler Fx",
+   "values": [
+    "None",
+    "HQ2x",
+    "CRT 25%",
+    "CRT 50%",
+    "CRT 75%"
+   ],
+   "default": "None",
+   "bits": [
+    4,
+    6
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Scandoubler Fx",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Force Scandoubler",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    10,
+    10
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Force Scandoubler",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "Refresh Rate",
+   "values": [
+    "Native",
+    "NTSC"
+   ],
+   "default": "Native",
+   "bits": [
+    19,
+    19
+   ],
+   "core_flags": [],
+   "key": "Video Settings/Refresh Rate",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "H-sync Pos Adj",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    24,
+    27
+   ],
+   "core_flags": [],
+   "key": "Video Settings/H-sync Pos Adj",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "V-sync Pos Adj",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    28,
+    31
+   ],
+   "core_flags": [],
+   "key": "Video Settings/V-sync Pos Adj",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "H-sync Width Adj",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    56,
+    59
+   ],
+   "core_flags": [],
+   "key": "Video Settings/H-sync Width Adj",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video Settings",
+   "name": "V-sync Width Adj",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "-8",
+    "-7",
+    "-6",
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1"
+   ],
+   "default": "0",
+   "bits": [
+    60,
+    63
+   ],
+   "core_flags": [],
+   "key": "Video Settings/V-sync Width Adj",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Settings",
+   "name": "ADPCM Volume",
+   "values": [
+    "Default",
+    "37.5%",
+    "25%",
+    "Off"
+   ],
+   "default": "Default",
+   "bits": [
+    45,
+    46
+   ],
+   "core_flags": [],
+   "key": "Audio Settings/ADPCM Volume",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Settings",
+   "name": "OPL2 Volume",
+   "values": [
+    "Default",
+    "50%",
+    "25%",
+    "Off"
+   ],
+   "default": "Default",
+   "bits": [
+    43,
+    44
+   ],
+   "core_flags": [],
+   "key": "Audio Settings/OPL2 Volume",
+   "mgl_ok": true
+  },
+  {
+   "page": "Core Options",
+   "name": "Swap P1/P2 Joystick",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    41,
+    41
+   ],
+   "core_flags": [],
+   "key": "Core Options/Swap P1/P2 Joystick",
+   "mgl_ok": true
+  },
+  {
+   "page": "Core Options",
+   "name": "68k Freq.",
+   "values": [
+    "9Mhz",
+    "12MHz"
+   ],
+   "default": "9Mhz",
+   "bits": [
+    15,
+    15
+   ],
+   "core_flags": [],
+   "key": "Core Options/68k Freq.",
+   "mgl_ok": true
+  },
+  {
+   "page": "Core Options",
+   "name": "Foreground Layer",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    38,
+    38
+   ],
+   "core_flags": [],
+   "key": "Core Options/Foreground Layer",
+   "mgl_ok": true
+  },
+  {
+   "page": "Core Options",
+   "name": "Background Layer",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    39,
+    39
+   ],
+   "core_flags": [],
+   "key": "Core Options/Background Layer",
+   "mgl_ok": true
+  },
+  {
+   "page": "Core Options",
+   "name": "Sprite Layer",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    40,
+    40
+   ],
+   "core_flags": [],
+   "key": "Core Options/Sprite Layer",
+   "mgl_ok": true
+  },
+  {
+   "page": "Core Options",
+   "name": "Text Layer",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    37,
+    37
+   ],
+   "core_flags": [],
+   "key": "Core Options/Text Layer",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Savestate Slot",
+   "values": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "default": "1",
+   "bits": [
+    64,
+    65
+   ],
+   "core_flags": [],
+   "key": "Savestate Slot",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Autoincrement Slot",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    66,
+    66
+   ],
+   "core_flags": [],
+   "key": "Autoincrement Slot",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Autosave Hiscores",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    69,
+    69
+   ],
+   "core_flags": [
+    "h1"
+   ],
+   "key": "Autosave Hiscores",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Pause OSD",
+   "values": [
+    "Off",
+    "When Open"
+   ],
+   "default": "Off",
+   "bits": [
+    20,
+    20
+   ],
+   "core_flags": [],
+   "key": "Pause OSD",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Dim Video",
+   "values": [
+    "Off",
+    "10s"
+   ],
+   "default": "Off",
+   "bits": [
+    21,
+    21
+   ],
+   "core_flags": [],
+   "key": "Dim Video",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "repo": "f3bandit/EdoTensei_Arcade-PrehistoricIsle_MiSTer",
+  "commit": "125512c604af5dc875648ef03486fd8cf7dd950f",
+  "file": "Arcade-PrehistoricIsleMD.sv",
+  "rbf": "PrehistoricIsleMD_20261125.rbf",
+  "rbf_md5": "0556f3b083d9e52950e9ced524f9be4b",
+  "from": "source"
+ },
+ "dips": true
+}

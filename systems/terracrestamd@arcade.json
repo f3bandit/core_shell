@@ -101,8 +101,7 @@
     "HQ2x",
     "CRT 25%",
     "CRT 50%",
-    "CRT 75%",
-    "CRT 100%"
+    "CRT 75%"
    ],
    "default": "None",
    "bits": [
@@ -390,12 +389,13 @@
  ],
  "hide": [],
  "source": {
-  "from": "dump",
-  "rbf": "TerraCrestaMD_20261116.rbf",
-  "rbf_md5": "f0142cc95c5aec8161d07282e0346309",
-  "main": "phosphor/bin/MiSTer_phosphor",
-  "dumped": "2026-11-29T07:42:16",
-  "confstr_sha1": "33e61cb40b94e34283360a701d2b39e9c5aa4a29"
+  "repo": "f3bandit/EdoTensei_Arcade-TerraCresta_MiSTer",
+  "commit": "2cc1a7f2166dfcac701476bb67ae38e73f9d008d",
+  "file": "Arcade-TerraCrestaMD.sv",
+  "rbf": "TerraCrestaMD_20261125.rbf",
+  "rbf_md5": "6661ca9085e36b0243842a4094c6c141",
+  "from": "source",
+  "confstr_sha1": "e61dcb506627debe12bd5b83bec036aa02f3a07e"
  },
  "dips": true
 }
