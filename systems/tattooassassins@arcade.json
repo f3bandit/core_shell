@@ -1,0 +1,303 @@
+{
+ "coreshell_profile": 1,
+ "system": "tattooassassins",
+ "variant": "arcade",
+ "name": "TattooAssassins",
+ "rbf": "_Arcade/cores/TattooAssassins",
+ "setname": null,
+ "core_name": "TattooAssassins",
+ "config_file": "TattooAssassins.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/TattooAssassins",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Save state (Alt-F1)",
+   "bits": [
+    94,
+    94
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  },
+  {
+   "name": "Restore state (F1)",
+   "bits": [
+    95,
+    95
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  },
+  {
+   "name": "Service Menu",
+   "bits": [
+    36,
+    36
+   ],
+   "kind": "toggle",
+   "page": 0,
+   "flags": []
+  },
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "toggle",
+   "page": 0,
+   "flags": []
+  },
+  {
+   "name": "Reset and close OSD",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Savestate Slot",
+   "values": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16"
+   ],
+   "default": "1",
+   "bits": [
+    62,
+    65
+   ],
+   "core_flags": [],
+   "key": "Savestate Slot",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    121,
+    122
+   ],
+   "core_flags": [],
+   "key": "Video/Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video",
+   "name": "Scale",
+   "values": [
+    "Normal",
+    "V-Integer",
+    "Narrower HV-Integer",
+    "Wider HV-Integer",
+    "HV-Integer"
+   ],
+   "default": "Normal",
+   "bits": [
+    19,
+    21
+   ],
+   "core_flags": [],
+   "key": "Video/Scale",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video",
+   "name": "Refresh Rate",
+   "values": [
+    "Original 57.7Hz",
+    "60Hz"
+   ],
+   "default": "Original 57.7Hz",
+   "bits": [
+    22,
+    22
+   ],
+   "core_flags": [],
+   "key": "Video/Refresh Rate",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video",
+   "name": "CPU Speed",
+   "values": [
+    "7.08 MHz (org)",
+    "10.8 MHz",
+    "14.1 MHz",
+    "28.3 MHz"
+   ],
+   "default": "7.08 MHz (org)",
+   "bits": [
+    112,
+    113
+   ],
+   "core_flags": [],
+   "key": "Video/CPU Speed",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Clean Pause",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    35,
+    35
+   ],
+   "core_flags": [],
+   "key": "Clean Pause",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Layer Text (c0 pf1)",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    30,
+    30
+   ],
+   "core_flags": [],
+   "key": "Layer Text (c0 pf1)",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Layer BG1 (c0 pf2)",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    31,
+    31
+   ],
+   "core_flags": [],
+   "key": "Layer BG1 (c0 pf2)",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Layer BG2a (c1 pf1)",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    33,
+    33
+   ],
+   "core_flags": [],
+   "key": "Layer BG2a (c1 pf1)",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Layer BG2b (c1 pf2)",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    34,
+    34
+   ],
+   "core_flags": [],
+   "key": "Layer BG2b (c1 pf2)",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Sprite",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    32,
+    32
+   ],
+   "core_flags": [],
+   "key": "Sprite",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "repo": "f3bandit/EdoTensei_Arcade-TattooAssassins_MiSTer",
+  "commit": "01781b98348c6703e847aee19ca0d57364701c94",
+  "file": "Template.sv",
+  "rbf": "TattooAssassins_20261107.rbf",
+  "rbf_md5": "9e967e02e10ace449a654ba474d3516f",
+  "from": "source"
+ },
+ "buttons": {
+  "names": [
+   "Low Punch",
+   "High Punch",
+   "Low Kick",
+   "High Kick",
+   "Defense",
+   "Tattoo Special",
+   "Start",
+   "Coin",
+   "Pause"
+  ],
+  "pad": [
+   "A",
+   "B",
+   "X",
+   "Y",
+   "L",
+   "R",
+   "Start",
+   "Select",
+   ""
+  ],
+  "pos": []
+ },
+ "dips": true
+}

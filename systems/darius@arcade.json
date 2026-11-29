@@ -1,0 +1,367 @@
+{
+ "coreshell_profile": 1,
+ "system": "darius",
+ "variant": "arcade",
+ "name": "Darius",
+ "rbf": "_Arcade/cores/Darius",
+ "setname": null,
+ "core_name": "Darius",
+ "config_file": "Darius.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/Darius",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Save state (Alt-F1)",
+   "bits": [
+    109,
+    109
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  },
+  {
+   "name": "Restore state (F1)",
+   "bits": [
+    110,
+    110
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  },
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "toggle",
+   "page": 0,
+   "flags": []
+  },
+  {
+   "name": "Reset and close OSD",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Savestate Slot",
+   "values": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16"
+   ],
+   "default": "1",
+   "bits": [
+    105,
+    108
+   ],
+   "core_flags": [],
+   "key": "Savestate Slot",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    121,
+    122
+   ],
+   "core_flags": [],
+   "key": "Video/Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video",
+   "name": "Scale",
+   "values": [
+    "Narrower HV-Integer",
+    "V-Integer",
+    "HV-Integer"
+   ],
+   "default": "Narrower HV-Integer",
+   "bits": [
+    5,
+    6
+   ],
+   "core_flags": [],
+   "key": "Video/Scale",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Clean Pause",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    18,
+    18
+   ],
+   "core_flags": [],
+   "key": "Clean Pause",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Mix",
+   "name": "FM-A (BGM 0)",
+   "values": [
+    "Default",
+    "Mute",
+    "25%",
+    "50%",
+    "75%",
+    "125%",
+    "150%",
+    "200%"
+   ],
+   "default": "Default",
+   "bits": [
+    19,
+    21
+   ],
+   "core_flags": [],
+   "key": "Audio Mix/FM-A (BGM 0)",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Mix",
+   "name": "FM-B (BGM 1)",
+   "values": [
+    "Default",
+    "Mute",
+    "25%",
+    "50%",
+    "75%",
+    "125%",
+    "150%",
+    "200%"
+   ],
+   "default": "Default",
+   "bits": [
+    22,
+    24
+   ],
+   "core_flags": [],
+   "key": "Audio Mix/FM-B (BGM 1)",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Mix",
+   "name": "SSG-A ch A",
+   "values": [
+    "Default",
+    "Mute",
+    "25%",
+    "50%",
+    "75%",
+    "125%",
+    "150%",
+    "200%"
+   ],
+   "default": "Default",
+   "bits": [
+    25,
+    27
+   ],
+   "core_flags": [],
+   "key": "Audio Mix/SSG-A ch A",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Mix",
+   "name": "SSG-A ch B",
+   "values": [
+    "Default",
+    "Mute",
+    "25%",
+    "50%",
+    "75%",
+    "125%",
+    "150%",
+    "200%"
+   ],
+   "default": "Default",
+   "bits": [
+    111,
+    113
+   ],
+   "core_flags": [],
+   "key": "Audio Mix/SSG-A ch B",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Mix",
+   "name": "SSG-A ch C",
+   "values": [
+    "Default",
+    "Mute",
+    "25%",
+    "50%",
+    "75%",
+    "125%",
+    "150%",
+    "200%"
+   ],
+   "default": "Default",
+   "bits": [
+    114,
+    116
+   ],
+   "core_flags": [],
+   "key": "Audio Mix/SSG-A ch C",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Mix",
+   "name": "SSG-B ch A",
+   "values": [
+    "Default",
+    "Mute",
+    "25%",
+    "50%",
+    "75%",
+    "125%",
+    "150%",
+    "200%"
+   ],
+   "default": "Default",
+   "bits": [
+    117,
+    119
+   ],
+   "core_flags": [],
+   "key": "Audio Mix/SSG-B ch A",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Mix",
+   "name": "SSG-B ch B",
+   "values": [
+    "Default",
+    "Mute",
+    "25%",
+    "50%",
+    "75%",
+    "125%",
+    "150%",
+    "200%"
+   ],
+   "default": "Default",
+   "bits": [
+    12,
+    14
+   ],
+   "core_flags": [],
+   "key": "Audio Mix/SSG-B ch B",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Mix",
+   "name": "SSG-B ch C",
+   "values": [
+    "Default",
+    "Mute",
+    "25%",
+    "50%",
+    "75%",
+    "125%",
+    "150%",
+    "200%"
+   ],
+   "default": "Default",
+   "bits": [
+    15,
+    17
+   ],
+   "core_flags": [],
+   "key": "Audio Mix/SSG-B ch C",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Mix",
+   "name": "ADPCM (MSM)",
+   "values": [
+    "Default",
+    "Mute",
+    "25%",
+    "50%",
+    "75%",
+    "125%",
+    "150%",
+    "200%"
+   ],
+   "default": "Default",
+   "bits": [
+    123,
+    125
+   ],
+   "core_flags": [],
+   "key": "Audio Mix/ADPCM (MSM)",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "repo": "f3bandit/EdoTensei_Arcade-Darius_MiSTer",
+  "commit": "3e325eeed1a37ce266df6e8c47921fb078b9a032",
+  "file": "Template.sv",
+  "rbf": "Darius_20261110.rbf",
+  "rbf_md5": "351957261adb8de1a84faa28d8492022",
+  "from": "source"
+ },
+ "buttons": {
+  "names": [
+   "Fire",
+   "Bomb",
+   "Start 1P",
+   "Start 2P",
+   "Coin"
+  ],
+  "pad": [
+   "A",
+   "B",
+   "Start",
+   "Select",
+   "R"
+  ],
+  "pos": []
+ },
+ "dips": true
+}

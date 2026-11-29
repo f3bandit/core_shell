@@ -1,0 +1,491 @@
+{
+ "coreshell_profile": 1,
+ "system": "boogiewings",
+ "variant": "arcade",
+ "name": "BoogieWings",
+ "rbf": "_Arcade/cores/BoogieWings",
+ "setname": null,
+ "core_name": "BoogieWings",
+ "config_file": "BoogieWings.CFG",
+ "games_dir": "games/mame",
+ "saves_dir": "saves/BoogieWings",
+ "rom": null,
+ "slots": [],
+ "files": [],
+ "mounts": [],
+ "triggers": [
+  {
+   "name": "Save state (Alt-F1)",
+   "bits": [
+    94,
+    94
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  },
+  {
+   "name": "Restore state (F1)",
+   "bits": [
+    95,
+    95
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  },
+  {
+   "name": "Reset",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "toggle",
+   "page": 0,
+   "flags": []
+  },
+  {
+   "name": "Reset and close OSD",
+   "bits": [
+    0,
+    0
+   ],
+   "kind": "reset",
+   "page": 0,
+   "flags": []
+  }
+ ],
+ "cheats": false,
+ "menu": [
+  {
+   "page": "",
+   "name": "Savestate Slot",
+   "values": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32"
+   ],
+   "default": "1",
+   "bits": [
+    61,
+    65
+   ],
+   "core_flags": [],
+   "key": "Savestate Slot",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video",
+   "name": "Aspect ratio",
+   "values": [
+    "Original",
+    "Full Screen",
+    "[ARC1]",
+    "[ARC2]"
+   ],
+   "default": "Original",
+   "bits": [
+    121,
+    122
+   ],
+   "core_flags": [],
+   "key": "Video/Aspect ratio",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video",
+   "name": "Scale",
+   "values": [
+    "Normal",
+    "V-Integer",
+    "Narrower HV-Integer",
+    "Wider HV-Integer",
+    "HV-Integer"
+   ],
+   "default": "Normal",
+   "bits": [
+    19,
+    21
+   ],
+   "core_flags": [],
+   "key": "Video/Scale",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video",
+   "name": "Refresh Rate",
+   "values": [
+    "Original 57.8Hz",
+    "60Hz"
+   ],
+   "default": "Original 57.8Hz",
+   "bits": [
+    22,
+    22
+   ],
+   "core_flags": [],
+   "key": "Video/Refresh Rate",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video",
+   "name": "Analog VGA H-Shift",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "52",
+    "53",
+    "54",
+    "55",
+    "56",
+    "57",
+    "58",
+    "59",
+    "60",
+    "61",
+    "62",
+    "63"
+   ],
+   "default": "0",
+   "bits": [
+    86,
+    91
+   ],
+   "core_flags": [],
+   "key": "Video/Analog VGA H-Shift",
+   "mgl_ok": true
+  },
+  {
+   "page": "Video",
+   "name": "Analog VGA V-Shift",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "default": "0",
+   "bits": [
+    66,
+    68
+   ],
+   "core_flags": [],
+   "key": "Video/Analog VGA V-Shift",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Clean Pause",
+   "values": [
+    "Off",
+    "On"
+   ],
+   "default": "Off",
+   "bits": [
+    35,
+    35
+   ],
+   "core_flags": [],
+   "key": "Clean Pause",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Layer BG0",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    30,
+    30
+   ],
+   "core_flags": [],
+   "key": "Layer BG0",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Layer BG1",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    31,
+    31
+   ],
+   "core_flags": [],
+   "key": "Layer BG1",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Sprite",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    32,
+    32
+   ],
+   "core_flags": [],
+   "key": "Sprite",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Layer FG0",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    33,
+    33
+   ],
+   "core_flags": [],
+   "key": "Layer FG0",
+   "mgl_ok": true
+  },
+  {
+   "page": "",
+   "name": "Layer FG1",
+   "values": [
+    "On",
+    "Off"
+   ],
+   "default": "On",
+   "bits": [
+    34,
+    34
+   ],
+   "core_flags": [],
+   "key": "Layer FG1",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Mixer",
+   "name": "FM (YM2151) Gain",
+   "values": [
+    "Default",
+    "Mute",
+    "MAME",
+    "25%",
+    "50%",
+    "75%",
+    "100%",
+    "125%",
+    "150%",
+    "200%",
+    "250%",
+    "300%",
+    "400%",
+    "500%",
+    "700%",
+    "1000%"
+   ],
+   "default": "Default",
+   "bits": [
+    7,
+    10
+   ],
+   "core_flags": [],
+   "key": "Audio Mixer/FM (YM2151) Gain",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Mixer",
+   "name": "OKI0 (Voice/SFX) Gain",
+   "values": [
+    "Default",
+    "Mute",
+    "MAME",
+    "25%",
+    "50%",
+    "75%",
+    "100%",
+    "125%",
+    "150%",
+    "200%",
+    "250%",
+    "300%",
+    "400%",
+    "500%",
+    "700%",
+    "1000%"
+   ],
+   "default": "Default",
+   "bits": [
+    11,
+    14
+   ],
+   "core_flags": [],
+   "key": "Audio Mixer/OKI0 (Voice/SFX) Gain",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Mixer",
+   "name": "OKI1 (Drums) Gain",
+   "values": [
+    "Default",
+    "Mute",
+    "MAME",
+    "25%",
+    "50%",
+    "75%",
+    "100%",
+    "125%",
+    "150%",
+    "200%",
+    "250%",
+    "300%",
+    "400%",
+    "500%",
+    "700%",
+    "1000%"
+   ],
+   "default": "Default",
+   "bits": [
+    15,
+    18
+   ],
+   "core_flags": [],
+   "key": "Audio Mixer/OKI1 (Drums) Gain",
+   "mgl_ok": true
+  },
+  {
+   "page": "Audio Mixer",
+   "name": "Presence (Highs)",
+   "values": [
+    "Off",
+    "+3 dB",
+    "+6 dB",
+    "+9 dB"
+   ],
+   "default": "Off",
+   "bits": [
+    23,
+    24
+   ],
+   "core_flags": [],
+   "key": "Audio Mixer/Presence (Highs)",
+   "mgl_ok": true
+  }
+ ],
+ "hide": [],
+ "source": {
+  "repo": "f3bandit/EdoTensei_Arcade-BoogieWings_MiSTer",
+  "commit": "84085e3d19be7c0a9b3238579ce99962b0b462e5",
+  "file": "Template.sv",
+  "rbf": "BoogieWings_20260925.rbf",
+  "rbf_md5": "06e60f3147e9caa946ff891bd6894aa7",
+  "from": "source"
+ },
+ "buttons": {
+  "names": [
+   "Fire",
+   "Bomb",
+   "Start 1P",
+   "Start 2P",
+   "Coin"
+  ],
+  "pad": [
+   "A",
+   "B",
+   "Start",
+   "Select",
+   "R"
+  ],
+  "pos": []
+ },
+ "dips": true
+}
