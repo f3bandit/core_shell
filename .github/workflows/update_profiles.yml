@@ -66,8 +66,23 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           t="$(head -1 edo_alert.md | sed 's/^# //')"
-          n=$(gh issue list --state open --search "in:title Edo Tensei forks" --json title --jq "map(select(.title == \"$t\")) | length")
-          [ "${n:-0}" -gt 0 ] && echo "already open: $t" || gh issue create --title "$t" --body-file edo_alert.md
+          n=$(gh issue list --state open --search "in:title Edo Tensei forks" --json number,title --jq '[.[] | select(.title | startswith("Edo Tensei forks"))][0].number // empty')
+          if [ -n "$n" ]; then
+            # one issue while it lasts: today's state added to it (title and body), not a second one
+            gh issue edit "$n" --title "$t" --body-file edo_alert.md
+            gh issue comment "$n" --body "$(date -u +%Y-%m-%d): $t"
+          else
+            gh issue create --title "$t" --body-file edo_alert.md
+          fi
+
+      - name: 'Edo Tensei forks all synced: their open issue closed'
+        if: hashFiles('edo_alert.md') == ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for n in $(gh issue list --state open --search "in:title Edo Tensei forks" --json number,title --jq '.[] | select(.title | startswith("Edo Tensei forks")) | .number'); do
+            gh issue close "$n" --comment "Every fork in edo_forks.txt was brought up to MiSTer-devel's in today's run."
+          done
 
       - name: Commit changes
         run: |
