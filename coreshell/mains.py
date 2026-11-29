@@ -164,9 +164,58 @@ class Mains(object):
     def _restored(self):
         return os.path.join(self.dir, 'restored')
 
+    def _placed_file(self):
+        return os.path.join(self.dir, 'placed.json')
+
+    def _placed(self):
+        """Which stock build each Main file that's a shim build stands in for: {path in the SD card: stock md5}."""
+        try:
+            with open(self._placed_file()) as f:
+                p = json.load(f)
+            return p if isinstance(p, dict) else {}
+        except (OSError, ValueError):
+            return {}
+
+    def _place_note(self, rel, sum_):
+        p = self._placed()
+        if p.get(rel) == sum_:
+            return
+        p[rel] = sum_
+        tmp = self._placed_file() + '.tmp'
+        try:
+            os.makedirs(self.dir, exist_ok=True)
+            with open(tmp, 'w') as f:
+                json.dump(p, f, indent=1, sort_keys=True)
+            os.replace(tmp, self._placed_file())
+        except OSError:
+            pass
+
+    def remember(self, man=None):
+        """placed.json for shim builds put in place before it was kept: the stock build whose kept copy and shim
+        build (the same bytes) are here. fetch_mains calls this before it writes a newer shim build over the old one."""
+        man = man if man is not None else self.manifest()
+        placed = self._placed()
+        for path in self._targets(man):
+            rel = os.path.relpath(path, self.root)
+            if rel in placed or not os.path.isfile(path) or not has_shim(path):
+                continue
+            s = None
+            for sum_, ent in sorted(man.items()):
+                if not isinstance(ent, dict) or not ent.get('shim'):
+                    continue
+                kept = os.path.join(self.dir, 'stock', '%s_%s' % (rel.replace('/', '_'), sum_))
+                f = os.path.join(self.dir, ent['shim'])
+                if os.path.isfile(kept) and os.path.isfile(f):
+                    s = s or md5(path)
+                    if md5(f) == s:
+                        self._place_note(rel, sum_)
+                        break
+        return self._placed()
+
     def check(self, force=False):
-        """Each Main file that's a stock build with a shim build: the shim build put in its place. Returns the
-        files replaced. After `mains restore` only force (`mains check`) does it, and the stock builds stay till then."""
+        """Each Main file that's a stock build with a shim build: the shim build put in its place; one that's a shim
+        build already: a newer shim build of the same release put in its place (a new shim). Returns the files
+        replaced. After `mains restore` only force (`mains check`) does it, and the stock builds stay till then."""
         if force:
             try:
                 os.remove(self._restored())
@@ -175,17 +224,38 @@ class Mains(object):
         elif os.path.exists(self._restored()):
             return []
         man = self.manifest()
+        placed = self._placed()
         done = []
         for path in self._targets(man):
             try:
                 st = os.stat(path)
             except OSError:
                 continue
-            key = (st.st_size, st.st_mtime)
+            rel = os.path.relpath(path, self.root)
+            # (a shim build already here: the shim build of the same stock release, if a newer one was fetched)
+            ent = man.get(placed.get(rel))
+            newer = os.path.join(self.dir, ent['shim']) if isinstance(ent, dict) and ent.get('shim') else None
+            try:
+                nst = os.stat(newer) if newer else None
+            except OSError:
+                nst = None
+            key = (st.st_size, st.st_mtime, (nst.st_size, nst.st_mtime) if nst else None)
             if not force and self._seen.get(path) == key:
                 continue
             self._seen[path] = key
             if has_shim(path):
+                if nst and has_shim(newer) and (not ent.get('shim_md5') or md5(newer) == ent['shim_md5']) \
+                        and md5(newer) != md5(path):
+                    tmp = path + '.coreshell'
+                    shutil.copy2(newer, tmp)
+                    os.chmod(tmp, 0o755)
+                    os.rename(tmp, path)      # (a Main running from the older shim build keeps running it)
+                    st = os.stat(path)
+                    self._seen[path] = (st.st_size, st.st_mtime, key[2])
+                    done.append(path)
+                    self.say('mains: %s: a newer shim build of %s (%s)'
+                             % (path, ent.get('release', placed[rel]), ent['shim']))
+                    self.emit('main', main=path, md5=placed[rel], shim=True, release=ent.get('release'))
                 continue
             sum_ = md5(path)
             ent = man.get(sum_)
@@ -205,7 +275,8 @@ class Mains(object):
             os.chmod(tmp, 0o755)
             os.rename(tmp, path)          # (a Main running from the stock build keeps running it)
             st = os.stat(path)
-            self._seen[path] = (st.st_size, st.st_mtime)
+            self._seen[path] = (st.st_size, st.st_mtime, key[2])
+            self._place_note(rel, sum_)
             done.append(path)
             self.say('mains: %s: the shim build of %s (stock kept in %s)' % (path, ent.get('release', sum_), keep))
             self.emit('main', main=path, md5=sum_, shim=True, release=ent.get('release'))

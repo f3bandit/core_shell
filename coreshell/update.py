@@ -252,7 +252,8 @@ def merge_mains(home, new):
 
 
 def fetch_mains(home, cfg, root=None, log=_say):
-    """The shim build of each Main on this MiSTer that has one in the release "shim-mains" and isn't here yet.
+    """The shim build of each Main on this MiSTer that has one in the release "shim-mains" and isn't here yet (or
+    a newer one: a shim build in the release that doesn't match the one here).
     Returns the files fetched."""
     from . import mains as mn
     from . import devtools as dt
@@ -265,16 +266,22 @@ def fetch_mains(home, cfg, root=None, log=_say):
     data = asset(cfg, rel, 'mains.json')
     man = merge_mains(home, json.loads(data)) if data else mn.Mains(root, home).manifest()
     got = []
-    for m in dt.mains_scan(root, home):
-        ent = man.get(m.get('md5'))
-        if m.get('shim') or not isinstance(ent, dict) or not ent.get('shim'):
+    # the stock Mains here, and the stock releases the shim builds already in place stand in for (a newer shim build
+    # of the same release: a new shim)
+    want = [(m['file'], man.get(m.get('md5'))) for m in dt.mains_scan(root, home) if not m.get('shim')]
+    placed = mn.Mains(root, home).remember(man)
+    want += [(os.path.join(root, f), man.get(s)) for f, s in sorted(placed.items())]
+    seen = set()
+    for file, ent in want:
+        if not isinstance(ent, dict) or not ent.get('shim') or ent['shim'] in seen:
             continue
+        seen.add(ent['shim'])
         dst = os.path.join(home, 'mains', ent['shim'])
         if os.path.isfile(dst) and (not ent.get('shim_md5') or mn.md5(dst) == ent['shim_md5']):
             continue
         b = asset(cfg, rel, ent['shim'])
         if b is None:
-            log('update: %s: %s isn\'t in the release' % (m['file'], ent['shim']))
+            log('update: %s: %s isn\'t in the release' % (file, ent['shim']))
             continue
         if ent.get('shim_md5') and hashlib.md5(b).hexdigest() != ent['shim_md5']:
             log('update: %s: the download doesn\'t match its md5: not used' % ent['shim'])
@@ -287,7 +294,7 @@ def fetch_mains(home, cfg, root=None, log=_say):
         os.chmod(dst + '.new', 0o755)
         os.rename(dst + '.new', dst)
         got.append(ent['shim'])
-        log('update: %s: the shim build %s fetched' % (m['file'], ent['shim']))
+        log('update: %s: the shim build %s fetched' % (file, ent['shim']))
     return got
 
 

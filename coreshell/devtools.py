@@ -18,8 +18,8 @@ On the MiSTer:
 On a PC (Linux, git, make, an ARM toolchain on PATH: arm-none-linux-gnueabihf-gcc 10.2):
     python3 -m coreshell mains build <fork|all> [--ref <tag>] [--patch <super-memcard main patch>] [--out <dir>]
                                              [--known <mains.json>]   (releases already in it: skipped)
-                                             [--link <super-memcard main/link>]   (Phosphor's in-game link: the
-                                             forks a frontend runs games on with its own menu, MiSTer_RA)
+                                             [--link <super-memcard main/link>]   (Phosphor's in-game link, in
+                                             every fork: a frontend's own menu in the games it runs on them)
         a fork's release (the latest, or --ref) built with the shim; writes the binary and its mains.json entry
         (keyed by the release's own binary's md5, the file Coreshell finds on a MiSTer). Forks: see `mains forks`.
     python3 -m coreshell mains forks            the forks it knows how to build
@@ -558,9 +558,9 @@ def build_fork(fid, ref=None, patch=None, out='shim-mains', cache=None, known=No
         if fid != 'main':
             d = _checkout(cache, fork['repo'], tag)
         _apply_3way(d, patch)
-        if fork.get('link') and link:
+        if fork.get('link', True) and link:
             _link(d, link, fid)
-        elif fork.get('link'):
+        elif fork.get('link', True):
             _say('  (no --link: built without Phosphor\'s in-game link)')
         _make(d)
         built = os.path.join(d, 'bin', 'MiSTer')
@@ -570,13 +570,17 @@ def build_fork(fid, ref=None, patch=None, out='shim-mains', cache=None, known=No
                              open(os.path.join(d, 'main', 'build_main.sh')).read()).group(1)
         m = _checkout(cache, MAIN_REPO, ref_main, upstream=False)
         _apply_3way(m, patch)
-        _run(['git', '-c', 'user.name=coreshell', '-c', 'user.email=coreshell@localhost', 'commit', '-qam',
+        if fork.get('link', True) and link:
+            _link(m, link, fid)
+        _run(['git', 'add', '-A'], cwd=m)     # (the shim's and the link's new files too: the build checks out HEAD)
+        _run(['git', '-c', 'user.name=coreshell', '-c', 'user.email=coreshell@localhost', 'commit', '-qm',
               'Super MemCard shim'], cwd=m)
         env = dict(os.environ, MAIN_MISTER_SRC=m, MAIN_MISTER_REF='HEAD')
         shutil.rmtree(os.path.join(d, 'main', '.build'), ignore_errors=True)
         _run(['bash', 'main/build_main.sh'], cwd=d, env=env, quiet=True)
         built = os.path.join(d, 'main', '.build', 'MiSTer_DVDcss')
         _run(['git', 'reset', '-q', '--hard', ref_main], cwd=m)
+        _run(['git', 'clean', '-qfdx'], cwd=m)
     elif fork['kind'] == 'wrapper':
         # neofreno's ports (Quake, Duke3D): a Main in src/mister-wrapper-hps, run with the game's own libraries
         d = _checkout(cache, fork['repo'], tag, upstream=False)
@@ -584,6 +588,8 @@ def build_fork(fid, ref=None, patch=None, out='shim-mains', cache=None, known=No
         shutil.rmtree(w, ignore_errors=True)
         shutil.copytree(os.path.join(d, 'src', 'mister-wrapper-hps'), w)
         _patch_old(w, patch)
+        if fork.get('link', True) and link:
+            _link(w, link, fid)
         _make(w, '-f', fork['makefile'], 'BASE=arm-none-linux-gnueabihf')
         prj = re.search(r'^PRJ\s*=\s*(\S+)', open(os.path.join(w, fork['makefile'])).read(), re.M).group(1)
         built = os.path.join(w, 'bin', prj)
@@ -603,8 +609,10 @@ def build_fork(fid, ref=None, patch=None, out='shim-mains', cache=None, known=No
                     '[ "$1" = image ] && exit 0\n'
                     'src=; for a; do case "$a" in *:/src) src=${a%%:/src};; esac; done\n'
                     'cd "$src" && python3 -c "import sys; sys.path.insert(0, \'%s\'); from coreshell import devtools as d; '
-                    'd._patch_old(\'.\', \'%s\')" && make -f Makefile.hybrid BASE=arm-none-linux-gnueabihf -j%d\n'
-                    % (os.path.dirname(os.path.dirname(os.path.abspath(__file__))), patch, os.cpu_count() or 4))
+                    'd._patch_old(\'.\', \'%s\')" %s&& make -f Makefile.hybrid BASE=arm-none-linux-gnueabihf -j%d\n'
+                    % (os.path.dirname(os.path.dirname(os.path.abspath(__file__))), patch,
+                       ('&& %s %s . ' % (sys.executable, os.path.join(os.path.abspath(link), 'hooks.py')))
+                       if fork.get('link', True) and link else '', os.cpu_count() or 4))
         os.chmod(os.path.join(fake, 'docker'), 0o755)
         # their pin (Main_MiSTer 3380931, Mar 2026) is older than the patch's base: the old-Main path
         # (_patch_old, as Quake's wrapper); upstream from Coreshell's own clone, no second download
@@ -619,6 +627,8 @@ def build_fork(fid, ref=None, patch=None, out='shim-mains', cache=None, known=No
         _run(['bash', 'tools/mister-wrapper/build-hps.sh', '--prepare-source'], cwd=d, quiet=True)
         w = os.path.join(d, 'build', 'mister-wrapper-hps', 'src')
         _patch_old(w, patch)
+        if fork.get('link', True) and link:
+            _link(w, link, fid)
         _make(w, '-f', 'Makefile.3s-arm')
         built = os.path.join(w, 'bin', 'MiSTer_3S-ARM')
     else:
@@ -643,7 +653,7 @@ def build_fork(fid, ref=None, patch=None, out='shim-mains', cache=None, known=No
            'shim_src': ('https://github.com/f3bandit/super-memcard/blob/%s/main/patch/main-mister-super-memcard.patch'
                         % os.environ['SHIM_COMMIT']) if os.environ.get('SHIM_COMMIT') else '',
            'shim_patch_sha256': hashlib.sha256(open(patch, 'rb').read()).hexdigest()}
-    if fork.get('link') and link:
+    if fork.get('link', True) and link:
         one['link'] = True             # (Phosphor's in-game link: super-memcard main/link, the same commit as the shim)
         if os.environ.get('SHIM_COMMIT'):
             one['link_src'] = 'https://github.com/f3bandit/super-memcard/tree/%s/main/link' % os.environ['SHIM_COMMIT']

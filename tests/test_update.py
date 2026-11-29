@@ -149,5 +149,47 @@ class Restart(unittest.TestCase):
         self.assertEqual(sorted(c.args for c in kill.call_args_list), [(100, 15), (102, 15)])
 
 
+class FetchMains(unittest.TestCase):
+    """fetch_mains: the shim build of a stock Main here, and a newer shim build of one already in place."""
+    def setUp(self):
+        from coreshell import mains as mn
+        self.mn = mn
+        self.d = tempfile.TemporaryDirectory()
+        self.root = self.d.name
+        self.home = os.path.join(self.root, 'coreshell')
+        os.makedirs(os.path.join(self.home, 'mains'))
+        self.stock = b'\x7fELF stock Main 20261010'
+        with open(os.path.join(self.root, 'MiSTer'), 'wb') as f:
+            f.write(self.stock)
+        os.chmod(os.path.join(self.root, 'MiSTer'), 0o755)
+        self.sum = mn.md5(os.path.join(self.root, 'MiSTer'))
+        self.assets = {}
+        self._r, self._a = up.release, up.asset
+        up.release = lambda cfg, tag=None: {'tag_name': 'shim-mains'}
+        up.asset = lambda cfg, rel, name: self.assets.get(name)
+
+    def tearDown(self):
+        up.release, up.asset = self._r, self._a
+        self.d.cleanup()
+
+    def publish(self, shim):
+        import hashlib
+        self.assets = {'MiSTer_20261010_shim': shim, 'mains.json': json.dumps({self.sum: {
+            'name': 'MiSTer', 'shim': 'MiSTer_20261010_shim', 'shim_md5': hashlib.md5(shim).hexdigest()}}).encode()}
+
+    def test_first_shim_then_a_newer_one(self):
+        cfg = {'mains_tag': 'shim-mains'}
+        self.publish(b'\x7fELF Main 20261010 /tmp/smcd.sock')
+        self.assertEqual(up.fetch_mains(self.home, cfg, root=self.root, log=lambda *a: None), ['MiSTer_20261010_shim'])
+        m = self.mn.Mains(self.root, self.home)
+        self.assertEqual(m.check(), [os.path.join(self.root, 'MiSTer')])
+        self.assertEqual(up.fetch_mains(self.home, cfg, root=self.root, log=lambda *a: None), [])   # (up to date)
+        newer = b'\x7fELF Main 20261010 /tmp/smcd.sock (a new shim)'
+        self.publish(newer)
+        self.assertEqual(up.fetch_mains(self.home, cfg, root=self.root, log=lambda *a: None), ['MiSTer_20261010_shim'])
+        self.assertEqual(m.check(), [os.path.join(self.root, 'MiSTer')])
+        self.assertEqual(open(os.path.join(self.root, 'MiSTer'), 'rb').read(), newer)
+
+
 if __name__ == '__main__':
     unittest.main()

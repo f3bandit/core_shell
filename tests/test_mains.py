@@ -83,9 +83,38 @@ class MainsFiles(unittest.TestCase):
         self.assertEqual(sorted(self.m.restore()), sorted([os.path.join(self.root, 'MiSTer'),
                                                            os.path.join(self.root, 'zaparoo', 'MiSTer_Zaparoo')]))
 
+    def test_newer_shim_build_of_the_same_release(self):       # (a new shim: the same release built again)
+        self.m.check()
+        newer = b'\x7fELF Main 20261010 with /tmp/smcd.sock (new shim)'
+        self.put(os.path.join(self.home, 'mains', 'MiSTer_20261010_shim'), newer)
+        self.manifest({self.sum: {'name': 'MiSTer', 'shim': 'MiSTer_20261010_shim', 'release': '20261010',
+                                  'shim_md5': mn.md5(os.path.join(self.home, 'mains', 'MiSTer_20261010_shim'))}})
+        self.assertEqual(self.m.check(), [os.path.join(self.root, 'MiSTer')])
+        self.assertEqual(self.main(), newer)
+        self.assertEqual(self.m.check(force=True), [])          # (that one's in place: nothing to do)
+        self.assertEqual(self.m.restore(), [os.path.join(self.root, 'MiSTer')])
+        self.assertEqual(self.main(), self.stock)              # (the stock build kept the first time)
 
-if __name__ == '__main__':
-    unittest.main()
+    def test_newer_shim_build_that_doesnt_match_its_md5_left_out(self):
+        self.m.check()
+        self.put(os.path.join(self.home, 'mains', 'MiSTer_20261010_shim'), b'\x7fELF half a download /tmp/smcd.sock')
+        self.manifest({self.sum: {'name': 'MiSTer', 'shim': 'MiSTer_20261010_shim', 'shim_md5': 'f' * 32}})
+        self.assertEqual(self.m.check(force=True), [])
+        self.assertEqual(self.main(), self.shim)
+
+    def test_remembered_from_the_kept_stock_and_shim_builds(self):   # (placed before placed.json was kept)
+        self.m.check()
+        os.remove(os.path.join(self.home, 'mains', 'placed.json'))
+        self.assertEqual(self.m.remember(), {'MiSTer': self.sum})
+        newer = b'\x7fELF Main 20261010 with /tmp/smcd.sock (new shim)'
+        self.put(os.path.join(self.home, 'mains', 'MiSTer_20261010_shim'), newer)
+        self.assertEqual(self.m.check(force=True), [os.path.join(self.root, 'MiSTer')])
+        self.assertEqual(self.main(), newer)
+
+    def test_a_shim_build_not_ours_left_alone(self):
+        self.put(os.path.join(self.root, 'MiSTer'), b'\x7fELF someone else\'s Main with /tmp/smcd.sock')
+        self.assertEqual(self.m.remember(), {})
+        self.assertEqual(self.m.check(force=True), [])
 
 
 def test_bridge_replaced_main():
@@ -140,3 +169,6 @@ def test_bridge_left_in_a_folder():
     open(other, 'wb').write(b'\x7fELF\x00\xff')
     bridge_replaced(root, exes=[real])
     assert os.path.exists(other)
+
+if __name__ == '__main__':
+    unittest.main()
