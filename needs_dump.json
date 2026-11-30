@@ -475,7 +475,7 @@
  },
  {
   "rbf": "_SNAC+LLAPI Enhanced/cores/jt1944_llapi050.rbf",
-  "md5": "91e6247a6e247189e22abe0852a7ac7d",
+  "md5": "e0e9af3c448f195c394c8018ededbfea",
   "db": "llapi_folder",
   "has_profile": false
  },
@@ -504,6 +504,12 @@
   "has_profile": false
  },
  {
+  "rbf": "_SNAC+LLAPI Enhanced/cores/jtaltbeast_llapi21.rbf",
+  "md5": "ff333b06773c8f1c1a8954d27f255951",
+  "db": "llapi_folder",
+  "has_profile": false
+ },
+ {
   "rbf": "_SNAC+LLAPI Enhanced/cores/jtarblst_llapi10.rbf",
   "md5": "8e1b080bfa68c38646f78eb50f1b4175",
   "db": "llapi_folder",
@@ -517,7 +523,7 @@
  },
  {
   "rbf": "_SNAC+LLAPI Enhanced/cores/jtbiocom_llapi10.rbf",
-  "md5": "48a454303180072d0f2e451683014147",
+  "md5": "fc9f7bbb53034b74e891acd689bec5d2",
   "db": "llapi_folder",
   "has_profile": false
  },
@@ -529,7 +535,7 @@
  },
  {
   "rbf": "_SNAC+LLAPI Enhanced/cores/jtbtiger_llapi10.rbf",
-  "md5": "b3269fed9db99428b2617edfe1f7782d",
+  "md5": "d3d211bc6c39f93dc3ca92eed6bd6a85",
   "db": "llapi_folder",
   "has_profile": false
  },
@@ -541,7 +547,7 @@
  },
  {
   "rbf": "_SNAC+LLAPI Enhanced/cores/jtcal50_llapi20.rbf",
-  "md5": "b3868b7de0e576848e64cd0ebc737f22",
+  "md5": "fc31b3d62a900f03c9a977e064361a94",
   "db": "llapi_folder",
   "has_profile": false
  },
@@ -565,7 +571,7 @@
  },
  {
   "rbf": "_SNAC+LLAPI Enhanced/cores/jtcommnd_llapi10.rbf",
-  "md5": "113951b4d827b138fb3400f2b23cd469",
+  "md5": "ca46cda1042431a05f1186896db5d8b6",
   "db": "llapi_folder",
   "has_profile": false
  },
@@ -589,7 +595,7 @@
  },
  {
   "rbf": "_SNAC+LLAPI Enhanced/cores/jtcps1_llapi21.rbf",
-  "md5": "28b175329d7cee7395bbcbdd8b7e67a9",
+  "md5": "d8cf8e9255d974f546d8504a08d2fea5",
   "db": "llapi_folder",
   "has_profile": false
  },
@@ -805,7 +811,7 @@
  },
  {
   "rbf": "_SNAC+LLAPI Enhanced/cores/jtpktgal_llapi20.rbf",
-  "md5": "8871bf39356c2cac3f0af1190482fa45",
+  "md5": "5cf466ba9a919549f75d15276ad9daad",
   "db": "llapi_folder",
   "has_profile": false
  },
