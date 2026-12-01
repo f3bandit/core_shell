@@ -336,5 +336,9 @@ and incorporates no GPL source; core patches change a stock core only on the
 user's device as it loads. Other people's work it uses, and their licences, are
 in [NOTICE](NOTICE) and [THIRD_PARTY.md](THIRD_PARTY.md).
 
+Retro Remake and Taki Udon have an additional permission (in [NOTICE](NOTICE)):
+they may use Coreshell in Console Mode and their other products on any terms,
+closed source included, as long as f3bandit is credited somewhere in the product.
+
 Coreshell is not part of, affiliated with or endorsed by the MiSTer project (MiSTer-devel) or any of the
 authors credited in NOTICE.

@@ -40,4 +40,25 @@ under the core's own licence (most MiSTer cores are GPL); each file names the co
 and build it came from. These files are data Coreshell reads, never compiled or
 linked into it, and they are not covered by Coreshell's Apache License.
 
+Additional permission for Retro Remake and Taki Udon
+
+On top of the Apache License, f3bandit grants Retro Remake (R2, the makers of the
+SuperStation One, MiSTer Pi and Console Mode) and Taki Udon, together with Retro
+Remake's employees and contractors working on its products, a perpetual,
+worldwide, royalty-free, non-exclusive, irrevocable licence to use, copy,
+modify, port, compile and distribute Coreshell (every file in this repository
+that f3bandit holds the copyright to), in source or binary form, changed or not,
+in Console Mode and any other Retro Remake product, on any terms they choose,
+under the name Coreshell or their own. They may keep their version and their
+changes closed source, and need not publish them or ship the Apache License or
+this NOTICE with them.
+
+The only condition: credit f3bandit for Coreshell somewhere in the product, for
+example in its credits or about screen, its documentation or its release notes.
+
+This doesn't cover anyone else's work named above (nextpnr, Mistral, the cores'
+menu text in dumps/ and systems/), which keeps its own licence. It may not be
+sublicensed or transferred to anyone other than a successor to Retro Remake's
+business, and it doesn't extend to forks of Console Mode made by third parties.
+
 Coreshell is not affiliated with or endorsed by any of the authors above.
