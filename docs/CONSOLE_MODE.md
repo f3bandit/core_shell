@@ -213,6 +213,21 @@ launch with no `rom`, the game comes from the drive:
 
 `game` is optional: pass the disc's ID (as your disc detection reads it) to give each disc its own settings.
 
+## Arcade games
+
+An arcade game is its `.mra` (in `_Arcade` and its folders): it names its core and ROMs, and Main loads it as it
+is. Launch it with `kind`:
+
+```
+-> {"v":1,"cmd":"launch","kind":"arcade","rom":"/media/fat/_Arcade/Nemesis (ROM Version).mra"}
+<- {"ok":true,"plan":{"mode":"arcade","mgl_file":"/media/fat/_Arcade/Nemesis (ROM Version).mra"}}
+```
+
+Coreshell sends no settings with it: an arcade core keeps its own, changed in its menu while the game runs. The
+core's profile (`<core>@arcade.json`) is there for that menu: its options, the buttons the core names (Coin,
+Start, Service, Test...) and whether it has DIP switches. A game's `.mra` can rename those buttons; Main reads
+that at the launch.
+
 ## Saves
 
 ```

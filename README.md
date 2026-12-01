@@ -51,6 +51,12 @@ Made two ways, both landing in `systems/`:
   profiles. This covers closed-source cores and any menu the source can't
   give. To do it yourself and send it in: [Reading a core or a Main yourself](docs/MANUAL_DUMPS.md).
 
+**Arcade cores** have profiles too (`<core>@arcade.json`, 389 of them): the core's menu, the buttons it names
+(Coin, Start, Service, Test...) and whether it has DIP switches, for a frontend's in-game menu. They come from
+source through the Edo Tensei forks of MiSTer-devel's `Arcade-*` repos (`edo_forks.txt`), or from the live core
+like any other (`_Arcade/cores`). An arcade game is still its `.mra`, which names its core and ROMs; Coreshell
+starts it as it is (see the API), and a game's `.mra` can rename the core's buttons, which Main reads at the launch.
+
 `systems/overrides/<profile>.json` hides options and sets defaults on top of
 a generated profile:
 
@@ -84,6 +90,19 @@ Disc drive games have their own profiles (`psx@disc`...), settings saved in a co
 Coreshell's, and debug options are left out of the menu (docs/CONSOLE_MODE.md). With Super
 MemCard, `menu` also carries its Card entry (see below). A request for
 another API version is refused, never guessed at.
+
+An arcade game launches by its `.mra`, which Main loads as it is (its core keeps its own settings, changed in its
+own menu); the launch is logged like any other:
+
+```
+{"v":1,"cmd":"launch","kind":"arcade","rom":"/media/fat/_Arcade/Nemesis (ROM Version).mra"}
+```
+
+Two calls don't come from a frontend: `card_event`, which every Main's Super MemCard shim sends when a core starts,
+the menu comes back or a file is picked in a core's own menu (`{"line":"LAUNCH <rbf>\t<mgl>"}`, `MENU`,
+`ROM <rbf>\t<file>\t<index>`), and which Coreshell passes on to smcd; and `play_save`, the memory manager's Play
+(`{"sys":...,"card":...,"save":...,"port":...}`): that save's card switched in, then its game started like any
+launch.
 
 ## Menus for what's installed (caps)
 
