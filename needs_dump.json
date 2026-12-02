@@ -390,6 +390,18 @@
   "has_profile": false
  },
  {
+  "rbf": "_SNAC+LLAPI Enhanced/_Experimental/Jaguar_LLAPI_DS_Experimental_20261201.rbf",
+  "md5": "56f448a4790a6ecf2a49e4e522c9268a",
+  "db": "llapi_folder",
+  "has_profile": false
+ },
+ {
+  "rbf": "_SNAC+LLAPI Enhanced/_Experimental/Jaguar_LLAPI_Single_Experimental_20261201.rbf",
+  "md5": "b4643af416640d79e3c24a5a54a87b3f",
+  "db": "llapi_folder",
+  "has_profile": false
+ },
+ {
   "rbf": "_SNAC+LLAPI Enhanced/cores/1943-LLAPI-SNAC.rbf",
   "md5": "29e60b058785155249c614e52c0defa1",
   "db": "llapi_folder",
@@ -481,7 +493,7 @@
  },
  {
   "rbf": "_SNAC+LLAPI Enhanced/cores/jtajax_llapi10.rbf",
-  "md5": "0a33f0ecaa8a07f97119988ada44bb1e",
+  "md5": "8e59c454757a0769be092191e94fb7de",
   "db": "llapi_folder",
   "has_profile": false
  },
