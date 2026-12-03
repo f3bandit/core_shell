@@ -26,6 +26,7 @@ import time
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from coreshell import cmdpipe  # noqa: E402
+from coreshell import osdmask  # noqa: E402
 
 FAT = '/media/fat'
 OUT = os.path.join(FAT, 'coreshell', 'dumps')
@@ -182,13 +183,23 @@ def dump(rbf, wait=20.0, resend=8.0):
         time.sleep(1.0)
     if not best:
         return None
-    return {
+    out = {
         'rbf': os.path.relpath(rbf, FAT),
         'rbf_md5': md5(rbf),
         'main': os.path.relpath(exe, FAT),
         'confstr': best,
         'dumped': time.strftime('%Y-%m-%dT%H:%M:%S'),
     }
+    # the core's menu mask as it starts (which lines MiSTer's menu hides or greys out), from the running Main's
+    # API: Phosphor's Main and corehost tell each line's state (a stock Main can't: no mask then)
+    if any(osdmask.line_flags(x) for x in best.split(';')):
+        time.sleep(1.0)
+        a = osdmask.ask_main()
+        if a and (a['lines'][:1] or [''])[0] == best.split(';', 1)[0]:
+            m = osdmask.mask_from_states(a['lines'], a['state'])
+            if m:
+                out['osd_mask'] = {str(k): v for k, v in sorted(m.items())}
+    return out
 
 
 def all_cores():

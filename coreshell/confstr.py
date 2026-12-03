@@ -61,6 +61,7 @@ def parse(confstr):
         'config_ver': 0,          # 'v,N' -> config file NAME_vN.CFG
         'version': '',
         'pages': {},              # page number -> title
+        'page_flags': {},         # page number -> its header's H/h/D/d flags (a hidden header hides the page)
         'options': [],
         'files': [],              # F entries: ROM / BIOS loaders
         'mounts': [],             # S entries: disk / CD / memcard images
@@ -89,6 +90,8 @@ def parse(confstr):
         if p[:1] == 'P' and p[1:2].isdigit():
             if p[2:3] == ',':
                 core['pages'][int(p[1])] = _split_fields(p)[1]
+                if flags:
+                    core['page_flags'][int(p[1])] = flags
                 continue
             page = int(p[1])
             p = p[2:]

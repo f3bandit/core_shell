@@ -120,7 +120,9 @@ List the variants as "core version" choices for the same system.
      "value":"Original","default":"Original","per_game":false}, ...]}
 ```
 Group by `page`, show `name`, cycle through `values`. `[ARC1]`/`[ARC2]` are
-the user's custom aspect ratios from MiSTer.ini.
+the user's custom aspect ratios from MiSTer.ini. An entry with `"disabled":true` is one MiSTer's menu greys out
+for the core as it is now: show it dimmed, keep the cursor off it and don't change it (see "Shown as in MiSTer's
+menu" below).
 
 **User changed a setting:**
 ```
@@ -253,6 +255,20 @@ settings" is taken.
 
 Developer aids (a "Debug" page, debug overlays, test patterns) are left out of `menu` on every core. A profile
 override's `"show"` list brings any back (ZX Next's Machine and Issue are shown that way).
+
+## Shown as in MiSTer's menu
+
+A core marks some menu lines to be hidden or greyed out by its own menu mask (`H`/`h`/`D`/`d` in its config
+string): debug switches (NeoGeo's FM / ADPCM / PSG lines stay hidden unless its debug menu is on), or lines that
+follow another setting (NeoGeo's MVS-only lines go while System Type is AES). `menu` leaves out what MiSTer's menu
+would hide and marks `"disabled":true` what it would grey out, by the mask:
+- while that core runs, as Main reads it now (Phosphor's Main and corehost tell it through their API's `confstr`);
+- else as the core was last seen running on this MiSTer (kept in `osd_masks.json` when a game starts);
+- else as the core starts (the profile's `osd_mask`, noted when its menu was dumped).
+
+With none of these (a stock Main, which has no API, and a core never run here) every line is shown, as before.
+After a change in a game, ask `menu` again: the core may now hide or show other lines, as MiSTer's menu does at
+once.
 
 ## Tools (the Scripts folder)
 

@@ -87,7 +87,8 @@ Unix socket `/tmp/coreshell.sock`, one JSON object per line:
 
 `hello`, `systems`, `menu`, `set`, `reset`, `plan`, `launch`, `saves`, `sync`, `stale`, `refresh`, `caps` (below).
 Disc drive games have their own profiles (`psx@disc`...), settings saved in a core's own OSD come back into
-Coreshell's, and debug options are left out of the menu (docs/CONSOLE_MODE.md). With Super
+Coreshell's, debug options are left out of the menu, and the menu hides or greys out what MiSTer's own menu
+would for the core as it is (docs/CONSOLE_MODE.md, "Shown as in MiSTer's menu"). With Super
 MemCard, `menu` also carries its Card entry (see below). A request for
 another API version is refused, never guessed at.
 

@@ -344,7 +344,9 @@
     28,
     28
    ],
-   "core_flags": [],
+   "core_flags": [
+    "h3"
+   ],
    "key": "MyArc FDC Dip Switches/MyArc Disk Speed",
    "mgl_ok": true
   },
@@ -361,6 +363,7 @@
     29
    ],
    "core_flags": [
+    "h3",
     "H4"
    ],
    "key": "MyArc FDC Dip Switches/Drive 1 Seek Speed",
@@ -379,6 +382,7 @@
     30
    ],
    "core_flags": [
+    "h3",
     "H4"
    ],
    "key": "MyArc FDC Dip Switches/Drive 2 Seek Speed",
@@ -397,6 +401,7 @@
     31
    ],
    "core_flags": [
+    "h3",
     "H4"
    ],
    "key": "MyArc FDC Dip Switches/Drive 3 Seek Speed",
@@ -415,6 +420,7 @@
     29
    ],
    "core_flags": [
+    "h3",
     "h4"
    ],
    "key": "MyArc FDC Dip Switches/Drive 1 Drive Type",
@@ -433,6 +439,7 @@
     30
    ],
    "core_flags": [
+    "h3",
     "h4"
    ],
    "key": "MyArc FDC Dip Switches/Drive 2 Drive Type",
@@ -451,6 +458,7 @@
     31
    ],
    "core_flags": [
+    "h3",
     "h4"
    ],
    "key": "MyArc FDC Dip Switches/Drive 3 Drive Type",

@@ -56,6 +56,7 @@ from . import gameid as gid
 from . import cmdpipe as cp
 from . import events as evm
 from . import kernel as krn
+from . import osdmask as osd
 
 STATE_DIR = '/tmp'                       # where Main writes CORENAME, FULLPATH...: the game announced there too
 
@@ -567,14 +568,18 @@ class Coreshell(object):
         game = req.get('game')
         sysv, gamev, origin = self._layers(p, game)
         vals = ln.effective(p, sysv, gamev)
+        # what MiSTer's menu shows of this core: the running core's menu mask, else as last seen running here, else
+        # as it starts (osdmask.py); options it hides aren't listed, ones it greys out are "disabled"
+        mask = osd.mask_for(self.paths, self._pid(req), p)
         items = []
-        for o in pf.visible_menu(p):
+        for o in pf.visible_menu(p, mask):
             k = pf.option_key(o)
             src = origin.get(k, 'default')
             items.append({'key': k, 'page': o['page'], 'name': o['name'], 'values': o['values'],
                           'value': vals[k], 'default': o['default'], 'from': src,
                           'per_game': src in ('game', 'game_display'),
-                          'per_display': src in ('display', 'game_display')})
+                          'per_display': src in ('display', 'game_display'),
+                          'disabled': osd.state(o.get('core_flags'), mask) == 'd'})
         # Super MemCard: its page on every system it keeps saves for (no core built for it)
         items += self.smc.menu_items(p)
         # the PSX controller setup (Manual / Auto: controllers.py); while the game Auto started runs, what the core
@@ -783,6 +788,27 @@ class Coreshell(object):
             if core.lower() != (p.get('core_name') or '').lower():
                 return None
         return last
+
+    def _note_mask_later(self, req):
+        """Once the launched core runs, its menu mask as Main reads it is kept (osdmask.py), so its menu outside a
+        game shows what MiSTer's would. Only with a Main that answers (Phosphor's, corehost); in a thread."""
+        try:
+            pid = self._pid(req)
+            p = self.profile(pid)
+        except (KeyError, ValueError, OSError):
+            return
+        if not any(o.get('core_flags') for o in p.get('menu', [])):
+            return
+
+        def run():
+            time.sleep(3.0)
+            for _ in range(40):
+                m = osd.running_mask(p)
+                if m:
+                    osd.remember(self.paths, pid, m)
+                    return
+                time.sleep(0.5)
+        threading.Thread(target=run, name='osd-mask', daemon=True).start()
 
     def _core_values(self, p, keys):
         """{option key: value} the running core has, asked from the running Main's API (opt); {} when no Main
@@ -1025,6 +1051,7 @@ class Coreshell(object):
                 plan = out.get('plan') or {}
                 self.events.game_started(req.get('rom') or None, system=plan.get('system'),
                                          rbf=plan.get('rbf_file') or req.get('rbf'), by=req.get('from') or 'frontend')
+                self._note_mask_later(req)
         except (KeyError, ValueError, OSError, RuntimeError) as e:
             msg = str(e.args[0] if e.args else e)
             if req.get('cmd') == 'launch':

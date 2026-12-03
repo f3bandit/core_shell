@@ -79,7 +79,8 @@ def build(confstr_text, system, name, rbf, games_dir=None, saves_dir=None,
             'values': o['values'],
             'default': o['values'][0],
             'bits': o['bits'],
-            'core_flags': o['flags'],
+            # (with its page's: MiSTer's menu shows no page whose header the core hides, nor its lines)
+            'core_flags': core.get('page_flags', {}).get(o['page'], []) + o['flags'],
         })
 
     # unique keys: a core can list the same name twice (variants shown or
@@ -175,15 +176,18 @@ def is_junk(o):
     return bool(JUNK_PAGE.match(o['page'] or '') or JUNK_NAME.match(o['name'].strip()))
 
 
-def visible_menu(prof):
-    """The unified menu: every option the profile doesn't hide, debug aids left out."""
+def visible_menu(prof, mask=None):
+    """The unified menu: every option the profile doesn't hide, debug aids left out, and (with the core's menu
+    mask, {bit: 0|1}: osdmask.py) none MiSTer's menu would hide for the core as it is."""
+    from . import osdmask
     hidden = {h.lower() for h in prof.get('hide', [])}
     shown = {h.lower() for h in prof.get('show', [])}
 
     def named(o, names):
         return option_key(o).lower() in names or o['name'].lower() in names
     return [o for o in prof['menu']
-            if not named(o, hidden) and (named(o, shown) or not is_junk(o))]
+            if not named(o, hidden) and (named(o, shown) or not is_junk(o))
+            and osdmask.state(o.get('core_flags'), mask or {}) != 'h']
 
 
 def diff(old, new):

@@ -77,6 +77,8 @@ def from_dump(d, setnames):
                     source={'from': 'dump', 'rbf': os.path.basename(rel),
                             'rbf_md5': d['rbf_md5'], 'main': d.get('main'),
                             'dumped': d.get('dumped')})
+    if d.get('osd_mask'):
+        prof['osd_mask'] = d['osd_mask']             # (the core's menu mask as it starts: coreshell/osdmask.py)
     fname = system + ('' if variant == 'stock' else '@' + variant)
     ov = os.path.join(SYSTEMS, 'overrides', fname + '.json')
     if os.path.exists(ov):

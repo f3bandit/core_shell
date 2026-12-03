@@ -437,7 +437,10 @@
     57,
     60
    ],
-   "core_flags": [],
+   "core_flags": [
+    "H1",
+    "D2"
+   ],
    "key": "Save State/Slot",
    "mgl_ok": true
   },
