@@ -426,18 +426,6 @@
   "has_profile": false
  },
  {
-  "rbf": "_LLAPI/_Experimental/Jaguar_LLAPI_DS_Experimental_20261201.rbf",
-  "md5": "56f448a4790a6ecf2a49e4e522c9268a",
-  "db": "llapi_folder",
-  "has_profile": false
- },
- {
-  "rbf": "_LLAPI/_Experimental/Jaguar_LLAPI_Single_Experimental_20261201.rbf",
-  "md5": "b4643af416640d79e3c24a5a54a87b3f",
-  "db": "llapi_folder",
-  "has_profile": false
- },
- {
   "rbf": "_LLAPI/_Experimental/PSX_LLAPI_DS_20261031.rbf",
   "md5": "f330eb880274a26d485325fd413305fa",
   "db": "llapi_folder",
@@ -590,6 +578,90 @@
  {
   "rbf": "_SNAC+LLAPI Enhanced/_Console/SNES_20261124.rbf",
   "md5": "c06f53567529c6239449259a5960f61a",
+  "db": "llapi_folder",
+  "has_profile": false
+ },
+ {
+  "rbf": "_SNAC+LLAPI Enhanced/_Experimental/Atari5200_LLAPI_Experimental_20261203.rbf",
+  "md5": "a931e607a84c6c36333a35ebe5bca370",
+  "db": "llapi_folder",
+  "has_profile": false
+ },
+ {
+  "rbf": "_SNAC+LLAPI Enhanced/_Experimental/Atari7800_LLAPI12_Experimental_20261204.rbf",
+  "md5": "560ae1b29dbea6237764d0b44c77eddb",
+  "db": "llapi_folder",
+  "has_profile": false
+ },
+ {
+  "rbf": "_SNAC+LLAPI Enhanced/_Experimental/Atari7800_LLAPI_Experimental_20261203.rbf",
+  "md5": "16968164addc38165303f0a73cfea980",
+  "db": "llapi_folder",
+  "has_profile": false
+ },
+ {
+  "rbf": "_SNAC+LLAPI Enhanced/_Experimental/ColecoVision_LLAPI12_Experimental_20261204.rbf",
+  "md5": "6b59a431df06b503bc056041515c68d7",
+  "db": "llapi_folder",
+  "has_profile": false
+ },
+ {
+  "rbf": "_SNAC+LLAPI Enhanced/_Experimental/ColecoVision_LLAPI_Experimental_20261203.rbf",
+  "md5": "12d69782309cf2d6a4516d8a11c397d1",
+  "db": "llapi_folder",
+  "has_profile": false
+ },
+ {
+  "rbf": "_SNAC+LLAPI Enhanced/_Experimental/Intv_LLAPI_Experimental_20261203.rbf",
+  "md5": "4fadf017e52c5f6c3498a99152c4317a",
+  "db": "llapi_folder",
+  "has_profile": false
+ },
+ {
+  "rbf": "_SNAC+LLAPI Enhanced/_Experimental/Jaguar_LLAPI_DS_Experimental_20261203.rbf",
+  "md5": "c7596a4f444055e7bf090190eff7be27",
+  "db": "llapi_folder",
+  "has_profile": false
+ },
+ {
+  "rbf": "_SNAC+LLAPI Enhanced/_Experimental/Jaguar_LLAPI_Single_Experimental_20261203.rbf",
+  "md5": "e20571afd251edc7d574f2f68197d85c",
+  "db": "llapi_folder",
+  "has_profile": false
+ },
+ {
+  "rbf": "_SNAC+LLAPI Enhanced/_Experimental/N64_80MHz_LLAPI12_Rumble_Experimental_20261203.rbf",
+  "md5": "1cf44cadd3a02e9e1fc0aa67ccd77b6e",
+  "db": "llapi_folder",
+  "has_profile": false
+ },
+ {
+  "rbf": "_SNAC+LLAPI Enhanced/_Experimental/N64_LLAPI12_Rumble_Experimental_20261203.rbf",
+  "md5": "5de56c529e5af6f74b46cf1aad68fb2f",
+  "db": "llapi_folder",
+  "has_profile": false
+ },
+ {
+  "rbf": "_SNAC+LLAPI Enhanced/_Experimental/NES_LLAPI12_Experimental_20261204.rbf",
+  "md5": "5a9e1bff66cb3141882618d67fe39fa9",
+  "db": "llapi_folder",
+  "has_profile": false
+ },
+ {
+  "rbf": "_SNAC+LLAPI Enhanced/_Experimental/NES_LLAPI_Experimental_20261203.rbf",
+  "md5": "63525db308b5387f6f6ac07083167c65",
+  "db": "llapi_folder",
+  "has_profile": false
+ },
+ {
+  "rbf": "_SNAC+LLAPI Enhanced/_Experimental/SNES_LLAPI12_Experimental_20261204.rbf",
+  "md5": "315f30dc84100f42d03a98294e94b2e6",
+  "db": "llapi_folder",
+  "has_profile": false
+ },
+ {
+  "rbf": "_SNAC+LLAPI Enhanced/_Experimental/SNES_LLAPI_Experimental_20261203.rbf",
+  "md5": "6de6f797e017b6ace59245e2feb18b45",
   "db": "llapi_folder",
   "has_profile": false
  },
