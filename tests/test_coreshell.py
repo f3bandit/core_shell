@@ -505,7 +505,7 @@ class Api(unittest.TestCase):
         self.assertTrue(slots['f1']['game'])
         rom = os.path.join(self.tmp.name, 'games', 'TEST', 'Game (USA).sfc')
         r = self.q(cmd='plan', profile='test', rom=rom, files={'s0': '/media/fat/saves/TEST/card.sav'})
-        self.assertIn('<file delay="1" type="s" index="0" path="/media/fat/saves/TEST/card.sav"/>', r['plan']['mgl'])
+        self.assertIn('<file delay="0" type="s" index="0" path="/media/fat/saves/TEST/card.sav"/>', r['plan']['mgl'])
         self.assertFalse(self.q(cmd='plan', profile='test', rom=rom, files={'s0': '/x/card.txt'})['ok'])
         self.assertFalse(self.q(cmd='plan', profile='test', rom=rom, files={'s9': '/x/card.sav'})['ok'])
 

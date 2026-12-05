@@ -737,12 +737,15 @@ def build_mgl(prof, rom, values, send_options, extra=None, status=None, ini=None
              '\t<rbf>%s</rbf>' % prof['rbf']]
     if prof.get('setname'):
         lines.append('\t<setname same_dir="1">%s</setname>' % prof['setname'])
+    # delay 0: Main sends the file as soon as the core has started (its own wait). The 1 s Coreshell asked for was a
+    # flat second on every launch; every system was checked without it on the SS1 (Dec 5 2026: 15 consoles, the CD
+    # systems' discs mounted, a C64 disk)
     if rom:
         slot = slot_for(prof, rom)
-        lines.append('\t<file delay="1" type=%s index=%s path=%s/>' % (
+        lines.append('\t<file delay="0" type=%s index=%s path=%s/>' % (
             quoteattr(slot['type']), quoteattr(str(slot['index'])), quoteattr(rom)))
     for slot, path in (extra or []):
-        lines.append('\t<file delay="1" type=%s index=%s path=%s/>' % (
+        lines.append('\t<file delay="0" type=%s index=%s path=%s/>' % (
             quoteattr(slot['type']), quoteattr(str(slot['index'])), quoteattr(path)))
     for key in send_options:
         o = pf.find_option(prof, key)

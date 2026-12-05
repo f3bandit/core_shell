@@ -38,7 +38,7 @@ class Events(unittest.TestCase):
         self.mgl = os.path.join(t, 'game.mgl')
         open(self.mgl, 'w').write('<mistergamedescription>\n\t<rbf>_Console/Odd</rbf>\n'
                                   '\t<setname same_dir="1">RA_Odd</setname>\n'
-                                  '\t<file delay="1" type="f" index="1" path="/g/Tom &amp; Jerry.nes"/>\n'
+                                  '\t<file delay="0" type="f" index="1" path="/g/Tom &amp; Jerry.nes"/>\n'
                                   '</mistergamedescription>\n')
 
         def answers(line):
