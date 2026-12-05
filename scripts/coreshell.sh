@@ -16,6 +16,12 @@ case "${1:-start}" in
   start|boot)
     running && exit 0
     cd "$DIR" || exit 1
+    # the first start after a boot (/tmp is new at every boot): settings a rollback left for the Linux it put back
+    # (restore points; where Phosphor's update-guard is installed, its own boot entry does this)
+    if [ ! -e /tmp/coreshell.booted ]; then
+      : > /tmp/coreshell.booted
+      [ -x /media/fat/phosphor/modules/update-guard/update-guard.sh ] || bash "$DIR/bin/restore-points" boot </dev/null >/dev/null 2>&1
+    fi
     : > "$LOG"
     setsid sh "$DIR/scripts/core-shell-supervisor" "$SOCK" "$LOG" </dev/null >/dev/null 2>&1 &
     echo $! > "$PID"

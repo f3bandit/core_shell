@@ -7,17 +7,21 @@
 # Every distinct file is kept once however many points use it; Linux images by their version (/MiSTer.version),
 # the rest by checksum. Nothing is rolled back unless asked. A rollback saves what it replaces first, so it can be
 # undone, and swaps files the way MiSTer's own updater does (written beside, renamed over, Linux last).
+# Each point also keeps the settings inside Linux (GUARD: network, hostname, hosts, sshd_config, SSH keys) with their
+# permissions and owner; a rollback puts them back as they were, at the next boot when it put back Linux itself.
 #
 #   points                     saved sets, newest first
 #   save-point [label]         save the current system files now (label: a-z0-9-, e.g. before-update-all)
 #   delete-point <point>...    delete restore points
 #   rollback [point] [--hold]  go back (default: to before the last update); --hold also holds Linux updates
 #                              (python3 -m coreshell kernel hold; kernel unhold releases it)
+#   boot                       at start-up (Coreshell's): settings a rollback left for the Linux it put back
 #   status                     key=value summary
 #
 # Settings (optional): /media/fat/coreshell/settings/restore-points.ini
 #   SYSTEM_FILES="MiSTer|menu.rbf|linux/zImage_dtb"   ("|linux/linux.img" too keeps the image, 375 MB)
 #   KEEP_POINTS="3"
+#   GUARD="/etc/dhcpcd.conf|/etc/hostname|/etc/hosts|/etc/ssh/sshd_config|/root/.ssh/authorized_keys"
 #
 # Copyright (c) 2026 f3bandit. Licensed under the Apache License 2.0 (LICENSE, NOTICE).
 
@@ -38,6 +42,9 @@ MD5_CACHE="$CS/state/restore-points.md5cache"
 HISTORY="$CS/logs/restore-points.log"
 SYSTEM_FILES="MiSTer|menu.rbf|linux/zImage_dtb"
 KEEP_POINTS="3"
+# the settings inside Linux kept with every point (SSH host private keys left out: copies on the SD card are readable
+# by anyone with the card or the network share; add "/etc/ssh/ssh_host_*" to include them)
+GUARD="/etc/dhcpcd.conf|/etc/hostname|/etc/hosts|/etc/ssh/sshd_config|/root/.ssh/authorized_keys"
 
 # ---------- helpers (from phosphor-modules lib/common.sh and update-guard.sh) ----------
 
@@ -108,6 +115,23 @@ mountpoint_of() {
 	' /proc/mounts
 }
 
+# root_rw / root_restore : the running Linux writable for a moment (MiSTer runs it read-only)
+root_rw() {
+	ROOT_WAS_RO=0
+	if grep -qE '^[^ ]+ / [^ ]+ ro[, ]' /proc/mounts; then
+		mount -o remount,rw / || return 1
+		ROOT_WAS_RO=1
+	fi
+	return 0
+}
+
+root_restore() {
+	sync
+	[ "$ROOT_WAS_RO" = 1 ] && mount -o remount,ro / 2>/dev/null
+	ROOT_WAS_RO=0
+	return 0
+}
+
 # free_kb <path> : free space in KB on the file system holding <path>
 free_kb() {
 	df -kP "$1" 2>/dev/null | awk 'NR == 2 { print $4 }'
@@ -120,7 +144,7 @@ linux_version() {
 }
 
 load_point_settings() {
-	ini_load "$INI" SYSTEM_FILES KEEP_POINTS
+	ini_load "$INI" SYSTEM_FILES KEEP_POINTS GUARD
 	case "$KEEP_POINTS" in ''|*[!0-9]*) KEEP_POINTS=3 ;; esac
 	[ "$KEEP_POINTS" -lt 2 ] && KEEP_POINTS=2   # "current" + "before the last update" at least
 	STORE="$POINTS_DIR/store"
@@ -185,6 +209,125 @@ set_fingerprint() {
 	md5sum | cut -c1-32
 }
 
+# ---------- settings inside Linux, kept with each point ----------
+
+# the settings files: "file <mode> <uid> <gid> <folder mode> <path>" for those there now, "absent - - - - <path>"
+# for a named one that isn't (wildcards only list what's there)
+settings_now() {
+	local pats=() p f IFS_SAVE
+	IFS_SAVE="$IFS"; IFS='|'; read -r -a pats <<< "$GUARD"; IFS="$IFS_SAVE"
+	for p in "${pats[@]}"; do
+		[ -n "$p" ] || continue
+		case "$p" in /*) ;; *) continue ;; esac
+		case "$p" in *..*) continue ;; esac
+		case "$p" in
+			*[*?[]*) for f in "$ROOT"$p; do [ -f "$f" ] && settings_line "${f#"$ROOT"}"; done ;;
+			*) if [ -f "$ROOT$p" ]; then settings_line "$p"; else printf 'absent - - - - %s\n' "$p"; fi ;;
+		esac
+	done | sort -k6 -u
+}
+
+# settings_line <path> : "file <mode> <uid> <gid> <folder mode> <path>"
+settings_line() {
+	local f="$1" st dst
+	st="$(stat -c '%a %u %g' "$ROOT$f")" && dst="$(stat -c %a "$ROOT${f%/*}")" || return 0
+	printf 'file %s %s %s\n' "$st" "$dst" "$f"
+}
+
+# save_settings <point folder> : copy the settings into it (settings.list + settings/<path>)
+save_settings() {
+	local d="$1" w="$1/.settings.part" kind mode uid gid dmode f
+	rm -rf "$w"; mkdir -p "$w/settings" || { LAST_ERROR="can't write in $d"; return 1; }
+	settings_now > "$w/settings.list" || { rm -rf "$w"; LAST_ERROR="can't list the settings"; return 1; }
+	while read -r kind mode uid gid dmode f; do
+		[ "$kind" = file ] || continue
+		mkdir -p "$w/settings${f%/*}" && cp "$ROOT$f" "$w/settings$f" || { rm -rf "$w"; LAST_ERROR="copying $f failed"; return 1; }
+	done < "$w/settings.list"
+	# (the list goes last: a point with a list always has its copies)
+	rm -rf "$d/settings.list" "$d/settings" && mv "$w/settings" "$d/settings" && mv "$w/settings.list" "$d/settings.list"
+	local rc=$?
+	rm -rf "$w"
+	[ "$rc" = 0 ] || LAST_ERROR="couldn't keep the settings in $d"
+	return $rc
+}
+
+# settings_differ <point folder> : true when the settings there aren't what's in Linux now
+settings_differ() {
+	local d="$1" kind mode uid gid dmode f
+	[ -f "$d/settings.list" ] || return 1
+	while read -r kind mode uid gid dmode f; do
+		case "$kind" in
+			absent) [ -e "$ROOT$f" ] && return 0 ;;
+			file) [ -f "$ROOT$f" ] && cmp -s "$d/settings$f" "$ROOT$f" && [ "$(stat -c '%a %u %g' "$ROOT$f")" = "$mode $uid $gid" ] || return 0 ;;
+		esac
+	done < "$d/settings.list"
+	return 1
+}
+
+# apply_settings <point folder> : put the settings back in the running Linux, as they were: contents,
+# permissions, owner and folder permissions; a file that wasn't there is removed. SETTINGS_CHANGED: the ones
+# that were different.
+apply_settings() {
+	local d="$1" kind mode uid gid dmode f rc=0
+	SETTINGS_CHANGED=""
+	[ -f "$d/settings.list" ] || return 0
+	root_rw || { LAST_ERROR="can't make the Linux file system writable"; return 1; }
+	while read -r kind mode uid gid dmode f; do
+		case "$f" in /*) ;; *) continue ;; esac
+		case "$f" in *..*) continue ;; esac
+		case "$kind" in
+			absent)
+				[ -e "$ROOT$f" ] && rm -f "$ROOT$f" && SETTINGS_CHANGED="$SETTINGS_CHANGED $f" && history "settings: removed $f (it wasn't there)" ;;
+			file)
+				[ -f "$ROOT$f" ] && cmp -s "$d/settings$f" "$ROOT$f" && [ "$(stat -c '%a %u %g' "$ROOT$f")" = "$mode $uid $gid" ] \
+					&& [ "$(stat -c %a "$ROOT${f%/*}")" = "$dmode" ] && continue
+				mkdir -p "$ROOT${f%/*}" && chmod "$dmode" "$ROOT${f%/*}" \
+				&& cp "$d/settings$f" "$ROOT$f.new" && chmod "$mode" "$ROOT$f.new" && chown "$uid:$gid" "$ROOT$f.new" \
+				&& mv -f "$ROOT$f.new" "$ROOT$f" \
+				|| { rm -f "$ROOT$f.new"; LAST_ERROR="putting back $f failed"; rc=1; continue; }
+				SETTINGS_CHANGED="$SETTINGS_CHANGED $f"
+				history "settings: put back $f" ;;
+		esac
+	done < "$d/settings.list"
+	root_restore
+	return $rc
+}
+
+# settings_at_boot <point folder> : a rollback that changed Linux: its settings go into that Linux at the next
+# boot (a copy, so pruning the point can't lose them)
+AT_BOOT_NAME="settings-at-boot"
+settings_at_boot() {
+	local w="$POINTS_DIR/$AT_BOOT_NAME"
+	rm -rf "$w.part" "$w"
+	mkdir -p "$w.part" && cp "$1/settings.list" "$w.part/" && { [ ! -d "$1/settings" ] || cp -r "$1/settings" "$w.part/"; } \
+		&& mv "$w.part" "$w" || { rm -rf "$w.part"; LAST_ERROR="couldn't keep the settings for the next boot"; return 1; }
+}
+
+# boot_settings : at boot, settings a rollback left for this Linux. The boot entry runs last (S99user), after
+# the network and sshd started with the stock files: those that changed are read again, the way MiSTer's own
+# scripts do it, so they apply at this boot rather than the next.
+boot_settings() {
+	local w="$POINTS_DIR/$AT_BOOT_NAME"
+	[ -f "$w/settings.list" ] || return 0
+	if apply_settings "$w"; then rm -rf "$w"; history "settings put back after the rollback"
+	else history "settings after the rollback: $LAST_ERROR (kept for the next boot)"; return 1; fi
+	[ -z "$ROOT" ] && settings_reload $SETTINGS_CHANGED
+	return 0
+}
+
+# settings_reload <path>... : the running Linux reads these settings again
+settings_reload() {
+	local f
+	for f in "$@"; do
+		case "$f" in
+			/etc/hostname) hostname -F /etc/hostname 2>/dev/null && history "settings: hostname set again" ;;
+			/etc/dhcpcd.conf) [ -x /etc/init.d/S41dhcpcd ] && /etc/init.d/S41dhcpcd restart >/dev/null 2>&1 && history "settings: dhcpcd restarted" ;;
+			/etc/ssh/sshd_config) [ -x /etc/init.d/S50sshd ] && /etc/init.d/S50sshd restart >/dev/null 2>&1 && history "settings: sshd restarted" ;;
+		esac
+	done
+	return 0
+}
+
 # ---------- points ----------
 
 list_points() {
@@ -228,12 +371,17 @@ store_name() {
 	printf '%s-%s' "$1" "${2##*/}"
 }
 
-# save_point <label> [relative file]... : record the given files (default: all system files)
+# save_point <label> [relative file]... : record the given files (default: all system files), and the settings
+# inside Linux; "--none" for the settings alone (a rollback that only changes those)
 save_point() {
 	local label="$1" files=() f id obj need=0 free name tmp
 	shift
-	if [ "$#" -gt 0 ]; then files=("$@"); else mapfile -t files < <(sys_files); fi
-	[ "${#files[@]}" -gt 0 ] || { LAST_ERROR="no system files found under $SD"; return 1; }
+	if [ "${1:-}" = --none ]; then :
+	elif [ "$#" -gt 0 ]; then files=("$@")
+	else
+		mapfile -t files < <(sys_files)
+		[ "${#files[@]}" -gt 0 ] || { LAST_ERROR="no system files found under $SD"; return 1; }
+	fi
 	points_ok_dest || return 1
 
 	# only files the store doesn't already have need space
@@ -271,6 +419,8 @@ save_point() {
 		fi
 		printf '%s %s\n' "$id" "$f" >> "$tmp/manifest"
 	done
+	: >> "$tmp/manifest"
+	save_settings "$tmp" || { rm -rf "$tmp"; return 1; }
 	{
 		echo "label=$label"
 		echo "created=$(date '+%Y-%m-%d %H:%M:%S')"
@@ -332,7 +482,11 @@ point_current() {
 	local fp newest
 	fp="$(current_set | set_fingerprint)"
 	newest="$(point_with "$fp")"
-	[ -n "$newest" ] && return 0    # this exact set is already saved (e.g. after a rollback)
+	if [ -n "$newest" ]; then
+		# this exact set is already saved (e.g. after a rollback): its settings become today's
+		save_settings "$PDIR/$newest" || { history "couldn't save the settings with $newest: $LAST_ERROR"; return 1; }
+		return 0
+	fi
 	save_point "system" || { history "couldn't save a restore point: $LAST_ERROR"; return 1; }
 }
 
@@ -422,20 +576,28 @@ do_rollback() {
 		need_linux=1
 	fi
 
-	if [ "${#changed[@]}" = 0 ] && [ "$need_linux" = 0 ]; then
-		echo "Your system files already match $p."
+	# the settings inside Linux kept with the point (points from before settings were kept have none)
+	local settings=0
+	if [ -f "$PDIR/$p/settings.list" ]; then
+		if [ "${#changed[@]}" -gt 0 ] || [ "$need_linux" = 1 ] || settings_differ "$PDIR/$p"; then settings=1; fi
+	fi
+
+	if [ "${#changed[@]}" = 0 ] && [ "$need_linux" = 0 ] && [ "$settings" = 0 ]; then
+		echo "Your system files and settings already match $p."
 		return 0
 	fi
 	if [ "$need_linux" = 1 ]; then
 		fetch_linux "$want_linux" "$SD/linux/linux.img.new" || { echo "Linux $want_linux: $LAST_ERROR; nothing changed."; return 1; }
 	fi
-	echo "Will put back: ${changed[*]}"
+	[ "${#changed[@]}" -gt 0 ] && echo "Will put back: ${changed[*]}"
+	[ "$settings" = 1 ] && echo "Will put back the settings inside Linux as they were at $p"
 
-	# record what's there now, so this can be undone
+	# record what's there now (the system files it replaces, and the settings), so this can be undone
 	local existing=()
 	for f in "${changed[@]}"; do [ -f "$SD/$f" ] && existing+=("$f"); done
+	[ "${#existing[@]}" -gt 0 ] || existing=(--none)
 	SAVED_POINT=""
-	if [ "${#existing[@]}" -gt 0 ] && ! save_point "pre-rollback" "${existing[@]}"; then
+	if ! save_point "pre-rollback" "${existing[@]}"; then
 		echo "Couldn't save the current files first ($LAST_ERROR); nothing changed."
 		return 1
 	fi
@@ -463,13 +625,22 @@ do_rollback() {
 		echo "Put back linux/linux.img (Linux ${id#linux-})"
 	fi
 	sync
+	# the settings: now, in the running Linux; when Linux itself was put back, at the next boot, in that one
+	if [ "$settings" = 1 ]; then
+		if [ "$linux" = 1 ]; then
+			settings_at_boot "$PDIR/$p" && echo "Your settings go back in at the next boot" \
+				|| echo "The settings couldn't be kept for the next boot ($LAST_ERROR); the system files are back"
+		elif apply_settings "$PDIR/$p"; then echo "Put back the settings inside Linux"
+		else echo "Settings: $LAST_ERROR. Undo with: coreshell/bin/restore-points rollback $undo"; return 1; fi
+	fi
 	history "rolled back to $p (Linux $(point_info "$p" linux)); undo point: ${undo:-none}"
 
 	[ "$hold" = 1 ] && [ "$linux" = 1 ] && hold_linux
 	echo
-	echo "Done. Reboot to start the restored system."
+	if [ "${#changed[@]}" -gt 0 ] || [ "$need_linux" = 1 ]; then echo "Done. Reboot to start the restored system."
+	else echo "Done. Network and SSH settings take effect after a reboot."; fi
 	[ -n "$undo" ] && echo "To undo: coreshell/bin/restore-points rollback $undo"
-	if [ "$hold" != 1 ]; then
+	if [ "$hold" != 1 ] && { [ "${#changed[@]}" -gt 0 ] || [ "$need_linux" = 1 ]; }; then
 		echo "Note: the next Update All will update these files again. Add --hold to keep Linux at this version (Coreshell's kernel hold)."
 	fi
 	return 0
@@ -517,6 +688,7 @@ case "${1:-}" in
 	save-point)   shift; cmd_save_point "$@" ;;
 	delete-point) shift; load_point_settings; for p in "$@"; do delete_point "$p"; done ;;
 	rollback)     shift; cmd_rollback "$@" ;;
+	boot)         load_point_settings; boot_settings ;;
 	status)       cmd_status ;;
-	*) sed -n '2,21p' "$0" | sed 's/^# \{0,1\}//'; exit 1 ;;
+	*) sed -n '2,25p' "$0" | sed 's/^# \{0,1\}//'; exit 1 ;;
 esac

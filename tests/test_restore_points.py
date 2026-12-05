@@ -87,6 +87,97 @@ class RestorePoints(unittest.TestCase):
         self.assertIn('damaged', r.stdout)
         self.assertEqual(self.get('MiSTer'), b'main-two')
 
+    def root(self, rel, data=None, mode=None):
+        """a file inside the fake Linux: written when data is given; its contents (or None)"""
+        p = os.path.join(self.rootfs, rel.lstrip('/'))
+        if data is not None:
+            os.makedirs(os.path.dirname(p), exist_ok=True)
+            with open(p, 'wb') as f:
+                f.write(data)
+            if mode is not None:
+                os.chmod(p, mode)
+        if not os.path.exists(p):
+            return None
+        with open(p, 'rb') as f:
+            return f.read()
+
+    def mode(self, rel):
+        return oct(os.stat(os.path.join(self.rootfs, rel.lstrip('/'))).st_mode & 0o777)
+
+    def test_settings_go_with_the_point(self):
+        # your settings: a key with SSH's own permissions, and a hostname
+        os.makedirs(os.path.join(self.rootfs, 'root/.ssh'), mode=0o700)
+        os.chmod(os.path.join(self.rootfs, 'root/.ssh'), 0o700)
+        self.root('/root/.ssh/authorized_keys', b'ssh-ed25519 AAAA mine\n', 0o600)
+        self.root('/etc/hostname', b'my-ss1\n', 0o644)
+        r = self.run_rp('save-point', 'before-update-all')
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        before = r.stdout.split()[-1]
+        # an update: a new Main, and the settings back to stock (no key, folder 775, hostname MiSTer); the same Linux
+        # (a Linux rollback: the next test)
+        self.put('MiSTer', b'main-two')
+        os.remove(os.path.join(self.rootfs, 'root/.ssh/authorized_keys'))
+        os.chmod(os.path.join(self.rootfs, 'root/.ssh'), 0o775)
+        self.root('/etc/hostname', b'MiSTer\n')
+        r = self.run_rp('rollback', before)
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        self.assertEqual(self.get('MiSTer'), b'main-1')
+        # no Linux change: the settings went straight back, with their permissions
+        self.assertEqual(self.root('/root/.ssh/authorized_keys'), b'ssh-ed25519 AAAA mine\n')
+        self.assertEqual(self.mode('/root/.ssh/authorized_keys'), '0o600')
+        self.assertEqual(self.mode('/root/.ssh'), '0o700')
+        self.assertEqual(self.root('/etc/hostname'), b'my-ss1\n')
+        # undo: the pre-rollback point noted the key as absent, so it goes again
+        undo = [l.split()[-1] for l in r.stdout.splitlines() if l.startswith('To undo:')][0]
+        r = self.run_rp('rollback', undo)
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        self.assertEqual(self.get('MiSTer'), b'main-two')
+        self.assertIsNone(self.root('/root/.ssh/authorized_keys'))
+        self.assertEqual(self.root('/etc/hostname'), b'MiSTer\n')
+
+    def test_settings_after_a_linux_rollback_wait_for_boot(self):
+        # linux.img kept in the points (so the rollback puts Linux back from the store)
+        os.makedirs(os.path.join(self.sd, 'coreshell', 'settings'))
+        with open(os.path.join(self.sd, 'coreshell', 'settings', 'restore-points.ini'), 'w') as f:
+            f.write('SYSTEM_FILES="MiSTer|menu.rbf|linux/zImage_dtb|linux/linux.img"\n')
+        img = os.path.join(self.sd, 'linux', 'linux.img')
+        if not shutil.which('mke2fs'):
+            self.skipTest('needs mke2fs')
+        subprocess.run(['dd', 'if=/dev/zero', 'of=' + img, 'bs=1k', 'count=256'], capture_output=True)
+        subprocess.run(['mke2fs', '-q', '-F', img], capture_output=True)
+        self.root('/etc/hostname', b'my-ss1\n', 0o644)
+        r = self.run_rp('save-point', 'before')
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        before = r.stdout.split()[-1]
+        # the update: Linux 261203 (another image), hostname back to stock
+        subprocess.run(['dd', 'if=/dev/zero', 'of=' + img, 'bs=1k', 'count=300'], capture_output=True)
+        subprocess.run(['mke2fs', '-q', '-F', img], capture_output=True)
+        with open(os.path.join(self.rootfs, 'MiSTer.version'), 'w') as f:
+            f.write('261203\n')
+        self.root('/etc/hostname', b'MiSTer\n')
+        r = self.run_rp('rollback', before)
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        self.assertIn('next boot', r.stdout)
+        self.assertEqual(self.root('/etc/hostname'), b'MiSTer\n')          # the running Linux left alone
+        # the next boot, in the Linux the rollback put back
+        with open(os.path.join(self.rootfs, 'MiSTer.version'), 'w') as f:
+            f.write('260912\n')
+        r = self.run_rp('boot')
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        self.assertEqual(self.root('/etc/hostname'), b'my-ss1\n')
+        self.assertFalse(os.path.exists(os.path.join(self.sd, 'coreshell', 'restore-points', 'settings-at-boot')))
+
+    def test_settings_only_rollback(self):
+        self.root('/etc/hosts', b'127.0.0.1 localhost\n', 0o644)
+        r = self.run_rp('save-point', 'mine')
+        p = r.stdout.split()[-1]
+        self.root('/etc/hosts', b'changed\n', 0o600)
+        r = self.run_rp('rollback', p)
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        self.assertEqual(self.root('/etc/hosts'), b'127.0.0.1 localhost\n')
+        self.assertEqual(self.mode('/etc/hosts'), '0o644')
+        self.assertIn('already match', self.run_rp('rollback', p).stdout)
+
     def test_update_guard_takes_over(self):
         ug = os.path.join(self.sd, 'ug.sh')
         with open(ug, 'w') as f:
