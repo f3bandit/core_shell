@@ -6,6 +6,18 @@
   "has_profile": true
  },
  {
+  "rbf": "_Arcade/cores/1944_mister_20261204.rbf",
+  "md5": "b620adb909dcb5d84766b7d0a96dab37",
+  "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
+  "has_profile": false
+ },
+ {
+  "rbf": "_Arcade/cores/19xx_mister_20261204.rbf",
+  "md5": "593d2671001d485b76f9710c388c8596",
+  "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
+  "has_profile": false
+ },
+ {
   "rbf": "_Arcade/cores/3wonders_mister_20261202.rbf",
   "md5": "5e4c65252d6bce301d55caef902828fa",
   "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
@@ -24,10 +36,28 @@
   "has_profile": true
  },
  {
+  "rbf": "_Arcade/cores/armwar_mister_20261204.rbf",
+  "md5": "8f07f5887ea64afb1afd31d6310037a5",
+  "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
+  "has_profile": false
+ },
+ {
   "rbf": "_Arcade/cores/atarisys2_20261117.rbf",
   "md5": "5c352c75579859f3bd95fe495cd1ddd4",
   "db": "distribution_mister",
   "has_profile": true
+ },
+ {
+  "rbf": "_Arcade/cores/avsp_mister_20261204.rbf",
+  "md5": "89aa43f83a073b5ce0b526cbd02f366f",
+  "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
+  "has_profile": false
+ },
+ {
+  "rbf": "_Arcade/cores/batcir_mister_20261204.rbf",
+  "md5": "16711bb33fdfa474737b5e7e489d0281",
+  "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
+  "has_profile": false
  },
  {
   "rbf": "_Arcade/cores/captcomm_mister_20261202.rbf",
@@ -42,10 +72,46 @@
   "has_profile": true
  },
  {
+  "rbf": "_Arcade/cores/choko_mister_20261204.rbf",
+  "md5": "3b637cf31d2b0a631216627ecd5176d1",
+  "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
+  "has_profile": false
+ },
+ {
+  "rbf": "_Arcade/cores/csclub_mister_20261204.rbf",
+  "md5": "93534f34a20c1e6f570bc43ff74a8239",
+  "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
+  "has_profile": false
+ },
+ {
   "rbf": "_Arcade/cores/cworld2j_mister_20261202.rbf",
   "md5": "6621c4dfd3e41aaefa1d3f25157319fe",
   "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
   "has_profile": true
+ },
+ {
+  "rbf": "_Arcade/cores/cybots_mister_20261204.rbf",
+  "md5": "a48316d82f1da2c97c85880d3313fbb0",
+  "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
+  "has_profile": false
+ },
+ {
+  "rbf": "_Arcade/cores/ddsom_mister_20261204.rbf",
+  "md5": "520c9c891f9dc72d58625c45f3ae8024",
+  "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
+  "has_profile": false
+ },
+ {
+  "rbf": "_Arcade/cores/ddtod_mister_20261204.rbf",
+  "md5": "7dcf05b819e8b75593351746dbe735ca",
+  "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
+  "has_profile": false
+ },
+ {
+  "rbf": "_Arcade/cores/dimahoo_mister_20261204.rbf",
+  "md5": "c7803b672a7a7032be78be21933f66fc",
+  "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
+  "has_profile": false
  },
  {
   "rbf": "_Arcade/cores/dino_mister_20261202.rbf",
@@ -54,10 +120,22 @@
   "has_profile": false
  },
  {
+  "rbf": "_Arcade/cores/dstlk_mister_20261204.rbf",
+  "md5": "c339dfb3531a496c7b2d7f0c3bb384e6",
+  "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
+  "has_profile": false
+ },
+ {
   "rbf": "_Arcade/cores/dynwar_mister_20261202.rbf",
   "md5": "fc5b54d45807e621d161a12a968d46e1",
   "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
   "has_profile": true
+ },
+ {
+  "rbf": "_Arcade/cores/ecofghtr_mister_20261204.rbf",
+  "md5": "1bce970c741951e3a4cb48384dd7087a",
+  "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
+  "has_profile": false
  },
  {
   "rbf": "_Arcade/cores/ffight_mister_20261202.rbf",
@@ -78,6 +156,24 @@
   "has_profile": true
  },
  {
+  "rbf": "_Arcade/cores/gigawing_mister_20261204.rbf",
+  "md5": "83247eed1f839ef6b2ad0399bae81891",
+  "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
+  "has_profile": false
+ },
+ {
+  "rbf": "_Arcade/cores/hsf2_mister_20261204.rbf",
+  "md5": "9db874d2a659158659554155d74f9ad6",
+  "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
+  "has_profile": false
+ },
+ {
+  "rbf": "_Arcade/cores/jyangoku_mister_20261204.rbf",
+  "md5": "e956e60d5a111404d3b73c99bd7c0787",
+  "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
+  "has_profile": false
+ },
+ {
   "rbf": "_Arcade/cores/knights_mister_20261202.rbf",
   "md5": "03276971187d5cbb1e51df4dd915cd3e",
   "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
@@ -92,6 +188,12 @@
  {
   "rbf": "_Arcade/cores/mbombrd_mister_20261202.rbf",
   "md5": "fb6b5d2f4cecb811b118c31c86c6efe7",
+  "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
+  "has_profile": false
+ },
+ {
+  "rbf": "_Arcade/cores/megaman2_mister_20261204.rbf",
+  "md5": "26aa7cab68f03314d82cb27c2e3b51a5",
   "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
   "has_profile": false
  },
@@ -114,6 +216,36 @@
   "has_profile": false
  },
  {
+  "rbf": "_Arcade/cores/mmancp2u_mister_20261204.rbf",
+  "md5": "1d8a36b05861080d22491c3ee032b07b",
+  "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
+  "has_profile": false
+ },
+ {
+  "rbf": "_Arcade/cores/mmatrix_mister_20261204.rbf",
+  "md5": "30af308569ca7bfeb1fec362eb2de182",
+  "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
+  "has_profile": false
+ },
+ {
+  "rbf": "_Arcade/cores/mpang_mister_20261204.rbf",
+  "md5": "e2542d6cdfec212e542dfe9734314997",
+  "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
+  "has_profile": false
+ },
+ {
+  "rbf": "_Arcade/cores/msh_mister_20261204.rbf",
+  "md5": "fda0264110f45696c883a013e299ff73",
+  "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
+  "has_profile": false
+ },
+ {
+  "rbf": "_Arcade/cores/mshvsf_mister_20261204.rbf",
+  "md5": "26bfbd9a2f451898b8651c99f1a8e2f6",
+  "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
+  "has_profile": false
+ },
+ {
   "rbf": "_Arcade/cores/msword_mister_20261202.rbf",
   "md5": "6ce568f7312fc39c6afe4e4f36e90215",
   "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
@@ -126,10 +258,22 @@
   "has_profile": true
  },
  {
+  "rbf": "_Arcade/cores/mvsc_mister_20261204.rbf",
+  "md5": "3e605e2de03cdd61a8cc5d120e9d110f",
+  "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
+  "has_profile": false
+ },
+ {
   "rbf": "_Arcade/cores/nemo_mister_20261202.rbf",
   "md5": "bbce914ab0185bf6a9c5e3b083c28104",
   "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
   "has_profile": true
+ },
+ {
+  "rbf": "_Arcade/cores/nwarr_mister_20261204.rbf",
+  "md5": "276cc982568dda072b5bdbb21dc6058a",
+  "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
+  "has_profile": false
  },
  {
   "rbf": "_Arcade/cores/pang3_mister_20261202.rbf",
@@ -144,8 +288,20 @@
   "has_profile": true
  },
  {
+  "rbf": "_Arcade/cores/progear_mister_20261204.rbf",
+  "md5": "6ad034079aa77d82b086ceff37ef0ed0",
+  "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
+  "has_profile": false
+ },
+ {
   "rbf": "_Arcade/cores/punisher_mister_20261202.rbf",
   "md5": "cad79cb2ba844eee57a8e41974448e09",
+  "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
+  "has_profile": false
+ },
+ {
+  "rbf": "_Arcade/cores/pzloop2_mister_20261204.rbf",
+  "md5": "d0d85e71fcfbcd9fd862666964022471",
   "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
   "has_profile": false
  },
@@ -156,10 +312,22 @@
   "has_profile": true
  },
  {
+  "rbf": "_Arcade/cores/qndream_mister_20261204.rbf",
+  "md5": "5993c0fb4499a005864db403846b7b94",
+  "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
+  "has_profile": false
+ },
+ {
   "rbf": "_Arcade/cores/qtono2j_mister_20261202.rbf",
   "md5": "496a74f7621861ffbd07a8f34f62276c",
   "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
   "has_profile": true
+ },
+ {
+  "rbf": "_Arcade/cores/ringdest_mister_20261204.rbf",
+  "md5": "143039da1891f0bb732a72afddc7051c",
+  "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
+  "has_profile": false
  },
  {
   "rbf": "_Arcade/cores/sf2_mister_20261202.rbf",
@@ -180,8 +348,56 @@
   "has_profile": true
  },
  {
+  "rbf": "_Arcade/cores/sfa2_mister_20261204.rbf",
+  "md5": "304cb8aad1de596a0579f543ef8735cf",
+  "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
+  "has_profile": false
+ },
+ {
+  "rbf": "_Arcade/cores/sfa3_mister_20261204.rbf",
+  "md5": "01b40b6f22b02e0ea7c5b129948ffb72",
+  "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
+  "has_profile": false
+ },
+ {
+  "rbf": "_Arcade/cores/sfa_mister_20261204.rbf",
+  "md5": "50784231cde6cf0736ef10818d7dd9e7",
+  "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
+  "has_profile": false
+ },
+ {
+  "rbf": "_Arcade/cores/sfz2al_mister_20261204.rbf",
+  "md5": "7b94ec3d308063503aa25a91156b51fa",
+  "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
+  "has_profile": false
+ },
+ {
+  "rbf": "_Arcade/cores/sgemf_mister_20261204.rbf",
+  "md5": "fdeb21f7087d3d198aa061c93bc37632",
+  "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
+  "has_profile": false
+ },
+ {
   "rbf": "_Arcade/cores/slammast_mister_20261202.rbf",
   "md5": "4d751d62906a23233ee2cb8546aa920c",
+  "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
+  "has_profile": false
+ },
+ {
+  "rbf": "_Arcade/cores/spf2t_mister_20261204.rbf",
+  "md5": "805e03bd70ed5fd965f84cc3f8e94ecd",
+  "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
+  "has_profile": false
+ },
+ {
+  "rbf": "_Arcade/cores/ssf2_mister_20261204.rbf",
+  "md5": "cdcdc1d2d907a0cfe70783d064415255",
+  "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
+  "has_profile": false
+ },
+ {
+  "rbf": "_Arcade/cores/ssf2t_mister_20261204.rbf",
+  "md5": "6fb6edfd13273cf4ef182707a70e4cb9",
   "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
   "has_profile": false
  },
@@ -204,6 +420,24 @@
   "has_profile": true
  },
  {
+  "rbf": "_Arcade/cores/vhunt2_mister_20261204.rbf",
+  "md5": "d52ac840b470d1ac543a5bff5ad09da8",
+  "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
+  "has_profile": false
+ },
+ {
+  "rbf": "_Arcade/cores/vsav2_mister_20261204.rbf",
+  "md5": "432640721b560b8cbb8cc1b390dc75e2",
+  "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
+  "has_profile": false
+ },
+ {
+  "rbf": "_Arcade/cores/vsav_mister_20261204.rbf",
+  "md5": "a4d02f03dcaab9c077b50b8ca5fb0d06",
+  "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
+  "has_profile": false
+ },
+ {
   "rbf": "_Arcade/cores/willow_mister_20261202.rbf",
   "md5": "7fbf44fafce9aa3491ed3297fcdc881b",
   "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
@@ -212,6 +446,18 @@
  {
   "rbf": "_Arcade/cores/wof_mister_20261202.rbf",
   "md5": "3cddc7168280b37ac7c7797f174a2cc7",
+  "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
+  "has_profile": false
+ },
+ {
+  "rbf": "_Arcade/cores/xmcota_mister_20261204.rbf",
+  "md5": "05e5d30d4436e6eb2605cf5f3df5cea5",
+  "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
+  "has_profile": false
+ },
+ {
+  "rbf": "_Arcade/cores/xmvsf_mister_20261204.rbf",
+  "md5": "13d1755f3fdec3ff918757844514ba50",
   "db": "Coin-OpCollection/Distribution-MiSTerFPGA",
   "has_profile": false
  },
@@ -420,24 +666,6 @@
   "has_profile": false
  },
  {
-  "rbf": "_LLAPI/_Experimental/Amiga_LLAPI-2P_20261029.rbf",
-  "md5": "64d0309461e91b8f7e95d893647a3dc9",
-  "db": "llapi_folder",
-  "has_profile": false
- },
- {
-  "rbf": "_LLAPI/_Experimental/PSX_LLAPI_DS_20261031.rbf",
-  "md5": "f330eb880274a26d485325fd413305fa",
-  "db": "llapi_folder",
-  "has_profile": false
- },
- {
-  "rbf": "_LLAPI/_Experimental/PSX_LLAPI_SingleRAM_Diagnostic_20261031.rbf",
-  "md5": "310b39f9bce6814c9f735626110a4061",
-  "db": "llapi_folder",
-  "has_profile": false
- },
- {
   "rbf": "_LLAPI/cores/DonkeyKong_LLAPI_20241024.rbf",
   "md5": "f2226e4530d1d09a47934e9ed764421d",
   "db": "llapi_folder",
@@ -582,6 +810,12 @@
   "has_profile": false
  },
  {
+  "rbf": "_SNAC+LLAPI Enhanced/_Experimental/Astrocade_LLAPI12_Experimental_20261205.rbf",
+  "md5": "6bede0c98d84397a64124005446b6c7d",
+  "db": "llapi_folder",
+  "has_profile": false
+ },
+ {
   "rbf": "_SNAC+LLAPI Enhanced/_Experimental/Atari5200_LLAPI_Experimental_20261203.rbf",
   "md5": "a931e607a84c6c36333a35ebe5bca370",
   "db": "llapi_folder",
@@ -608,6 +842,18 @@
  {
   "rbf": "_SNAC+LLAPI Enhanced/_Experimental/ColecoVision_LLAPI_Experimental_20261203.rbf",
   "md5": "12d69782309cf2d6a4516d8a11c397d1",
+  "db": "llapi_folder",
+  "has_profile": false
+ },
+ {
+  "rbf": "_SNAC+LLAPI Enhanced/_Experimental/ColecoVision_Upstream_LLAPI12_Experimental_20261204.rbf",
+  "md5": "f12f5444507a32b0819e44316e030f24",
+  "db": "llapi_folder",
+  "has_profile": false
+ },
+ {
+  "rbf": "_SNAC+LLAPI Enhanced/_Experimental/GX4000_LLAPI12_Experimental_20261205.rbf",
+  "md5": "b891f148012ee8d2e3815802aa812382",
   "db": "llapi_folder",
   "has_profile": false
  },
@@ -654,14 +900,32 @@
   "has_profile": false
  },
  {
-  "rbf": "_SNAC+LLAPI Enhanced/_Experimental/SNES_LLAPI12_Experimental_20261204.rbf",
+  "rbf": "_SNAC+LLAPI Enhanced/_Experimental/SMS_LLAPI12_Experimental_20261204.rbf",
+  "md5": "f5f41918f085655ffa0fb036824e6c8a",
+  "db": "llapi_folder",
+  "has_profile": false
+ },
+ {
+  "rbf": "_SNAC+LLAPI Enhanced/_Experimental/SNES NTT_LLAPI12_Experimental_20261204.rbf",
   "md5": "315f30dc84100f42d03a98294e94b2e6",
   "db": "llapi_folder",
   "has_profile": false
  },
  {
-  "rbf": "_SNAC+LLAPI Enhanced/_Experimental/SNES_LLAPI_Experimental_20261203.rbf",
+  "rbf": "_SNAC+LLAPI Enhanced/_Experimental/SNES NTT_LLAPI_Experimental_20261203.rbf",
   "md5": "6de6f797e017b6ace59245e2feb18b45",
+  "db": "llapi_folder",
+  "has_profile": false
+ },
+ {
+  "rbf": "_SNAC+LLAPI Enhanced/_Experimental/Vectrex_LLAPI12_Experimental_20261205.rbf",
+  "md5": "0ce858b3c4dcca8550bfd13bbf2b19f7",
+  "db": "llapi_folder",
+  "has_profile": false
+ },
+ {
+  "rbf": "_SNAC+LLAPI Enhanced/_Utilities/LLAPI_Tool_20261205.rbf",
+  "md5": "60554521d7a297774d0f2a21f60f9e0b",
   "db": "llapi_folder",
   "has_profile": false
  },
