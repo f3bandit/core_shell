@@ -722,11 +722,13 @@ class Coreshell(object):
         if not mra.lower().endswith('.mra') or not os.path.isfile(mra):
             raise RuntimeError("That arcade game's .mra isn't there")
         with self.lock:
+            # its core fast-load patched (corepatches.py): an unchanged copy of the .mra that finds the patched core
+            load = cpatch.arcade_fastload(self.paths, mra, log=lambda m: _step('patch', m)) or mra
             bridge_replaced(self.paths.root)   # (a Main replaced while it runs: mains.py)
-            write_main(self.fifo, 'load_core %s' % mra)
-        _step('load', mra)
+            write_main(self.fifo, 'load_core %s' % load)
+        _step('load', load)
         self._announce(mra)
-        return {'plan': {'mode': 'arcade', 'mgl_file': mra}}
+        return {'plan': {'mode': 'arcade', 'mgl_file': load, 'fastload': load != mra}}
 
     def _bare_launch(self, req, why):
         """A core with no profile (its menu couldn't be read: refresh.py's failed dumps): Coreshell still starts it,

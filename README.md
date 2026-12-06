@@ -232,7 +232,8 @@ game of that system runs, `PSX keeps its own cards`. Details for frontends:
 
 Main sends a core its files (ROMs) over the HPS's GPIO bus, a handshake per 16-bit word: about 1.5 MB/s. For a
 core with a fast-load patch (`patches/<core>.fastload.cspatch`, made for that exact stock core: SNES 20260823,
-MegaDrive 20260603, S32X 20260603, Gameboy 20260603), Coreshell launches the patched copy and writes its path to `/tmp/fastload.ok`. A Main with the fast path
+MegaDrive 20260603, S32X 20260603, Gameboy 20260603, and the arcade cores jtcps15 (CPS1.5, CPS Changer) and jtrungun),
+Coreshell launches the patched copy and writes its path to `/tmp/fastload.ok`. A Main with the fast path
 (Phosphor's, corehost) then sends the file's data through the HPS lightweight bridge, and a small block added to the
 core plays the words into the core's own loader exactly as Main would. Measured on a SuperStation One (the game
 file from first to last read):
@@ -244,6 +245,17 @@ file from first to last read):
 | S32X | Doom (3 MB) | 2.03 s | 0.59 s |
 | Gameboy | Star Ocean – Blue Sphere (GBC, 4 MB) | 3.09 s | 1.76 s (the core makes Main wait on every word) |
 
+Arcade, from Phosphor's "Loading" to the game running (the .mra's ROMs read from zips too):
+
+| Core | Game | Stock | Fast |
+|---|---|---|---|
+| jtcps15 | Street Fighter Zero (CPS Changer, 14 MB) | 16.6 s | 11.2 s |
+| jtrungun | Run and Gun (17 MB) | 19.4 s | 13.8 s |
+
+jotego's cores (jtframe) write each byte of a ROM straight on to SDRAM without asking Main to wait, and keep only
+two while the SDRAM is busy: they rely on Main's own pace. Their patches hold the words at least 600 ns apart
+(Street Fighter Zero's graphics come out damaged at 320 ns, right at 400 ns).
+
 Only cores that load big files the slow way get one: GBA, N64 and NeoGeo's big ROMs already go straight into DDR,
 disc systems read at CD speed, and the other consoles' games are small (corepatch/README.md).
 
@@ -252,6 +264,10 @@ disc systems read at CD speed, and the other consoles' games are small (corepatc
   that needs the Super MemCard patch.
 - Main uses the bridge only for the file named in `/tmp/fastload.ok`, and only after the core answers on GPI 25.
   A patched core that doesn't answer loads the usual way, and a stock core never sees a bridge access.
+- Arcade games too: Main finds an .mra's core in `<arcade root>/cores`, the arcade root being the .mra's path up to
+  its first `_` folder, and the ROMs in the games' mame folder. So for an .mra whose core has a patch, Coreshell puts
+  the patched core in `/tmp/coreshell/_Arcade/cores` and an unchanged copy of the .mra in `/tmp/coreshell/_Arcade`,
+  and launches that: the same game, ROMs and settings, the patched core.
 - `"fast_load": false` in `settings/coreshell.json` turns it off. `plan` and `launch` answer `"fastload"`.
 
 ## Keeping up with Update All

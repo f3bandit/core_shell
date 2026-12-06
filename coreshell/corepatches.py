@@ -188,12 +188,20 @@ def patched_rbf(paths, prof, rbf_file, log=None, on=False, kind='memcard'):
     if not hit:
         return None
     patch, result = hit
-    name = os.path.basename(rbf_file)
     prefix = os.path.basename(prof['rbf'])
-    out = os.path.join(OUT, name)
+    if not _patch_to(exe, patch, result, rbf_file, OUT, prefix, log):
+        return None
+    log('core patch: %s' % os.path.basename(patch))
+    return os.path.join(os.path.relpath(OUT, paths.root), prefix)
+
+
+def _patch_to(exe, patch, result, rbf_file, outdir, prefix, log):
+    """The patched copy of rbf_file at <outdir>/<its name> (made unless it's there with the result's md5), the only
+    file starting with prefix there (Main takes the last by name). True when it's there."""
+    out = os.path.join(outdir, os.path.basename(rbf_file))
     try:
-        os.makedirs(OUT, exist_ok=True)
-        for old in glob.glob(os.path.join(OUT, prefix + '*.rbf')):   # only this core in the loader's way
+        os.makedirs(outdir, exist_ok=True)
+        for old in glob.glob(os.path.join(outdir, prefix + '*.rbf')):   # only this core in the loader's way
             if old != out:
                 os.remove(old)
         if not (os.path.exists(out) and md5_of(out) == result):
@@ -201,9 +209,84 @@ def patched_rbf(paths, prof, rbf_file, log=None, on=False, kind='memcard'):
                                timeout=30)
             if r.returncode:
                 log('core patch %s: %s' % (os.path.basename(patch), r.stdout.decode('utf-8', 'replace').strip()))
-                return None
+                return False
     except (OSError, subprocess.SubprocessError) as e:
         log('core patch %s: %s' % (os.path.basename(patch), e))
+        return False
+    return True
+
+
+# Arcade games (.mra): Main finds the core by the <rbf> name in <arcade root>/cores, the arcade root being the .mra's
+# path up to its first "/_" folder (mra_loader.cpp set_arcade_root / get_rbf), and the ROMs in the games' mame folder
+# whatever the root. So a fast-load patched arcade core goes into ARCADE/cores and an unchanged copy of the .mra into
+# ARCADE: Main loads that copy, the patched core and the same ROMs.
+ARCADE = '/tmp/coreshell/_Arcade'
+
+
+def mra_core(mra):
+    """(the core file a .mra loads, as Main finds it, or None; its <setname> or ''): Main's get_rbf for arcade:
+    <root>/cores/Arcade-<rbf> or <rbf>, followed by '.' or '_', the last by name."""
+    import xml.etree.ElementTree as ET
+    try:
+        root = ET.parse(mra).getroot()
+    except (ET.ParseError, OSError):
+        return None, ''
+    name = (root.findtext('rbf') or '').strip()
+    setname = (root.findtext('setname') or '').strip()
+    i = mra.find('/_')
+    j = mra.find('/', i + 1) if i >= 0 else -1
+    if not name or j < 0:
+        return None, setname
+    cores = os.path.join(mra[:j], 'cores')
+    best = ''
+    try:
+        files = os.listdir(cores)
+    except OSError:
+        return None, setname
+    for f in files:
+        if not f.lower().endswith('.rbf'):
+            continue
+        for want in ('arcade-' + name.lower(), name.lower()):
+            if f.lower().startswith(want) and f[len(want):len(want) + 1] in ('.', '_') and f > best:
+                best = f
+    return (os.path.join(cores, best) if best else None), setname
+
+
+def arcade_fastload(paths, mra, log=None, running=None):
+    copy = _arcade_fastload(paths, mra, log, running)
+    if not copy:
+        fastload_note(None)
+    return copy
+
+
+def _arcade_fastload(paths, mra, log=None, running=None):
+    """The .mra to load for a fast-load launch of this arcade game (ARCADE/<its name>, its core patched in
+    ARCADE/cores), or None: the stock .mra (no patch for its exact core, turned off, a Main without the fast path,
+    anything failed). Writes /tmp/fastload.ok either way (fastload_note)."""
+    from .launcher import fastload_main, ini_main
+    log = log or (lambda m: None)
+    rbf_file, setname = mra_core(mra)
+    try:
+        if not rbf_file or not fastload(paths, rbf_file):
+            return None
+        rbf_name = os.path.splitext(os.path.basename(rbf_file))[0]
+        names = [n for n in (setname, rbf_name.split('_')[0]) if n]
+        if not fastload_main(paths, ini_main(paths, names), running):
+            return None
+        exe = os.path.join(paths.root, EXE)
+        patch, result = index(paths, 'fastload')[md5_of(rbf_file)]
+        cores = os.path.join(ARCADE, 'cores')
+        if not _patch_to(exe, patch, result, rbf_file, cores, rbf_name.split('_')[0], log):
+            return None
+        os.makedirs(ARCADE, exist_ok=True)
+        for old in glob.glob(os.path.join(ARCADE, '*.mra')):
+            os.remove(old)
+        copy = os.path.join(ARCADE, os.path.basename(mra))
+        with open(mra, 'rb') as a, open(copy, 'wb') as b:
+            b.write(a.read())
+        log('core patch: %s' % os.path.basename(patch))
+        fastload_note(os.path.join(cores, os.path.basename(rbf_file)))
+        return copy
+    except (OSError, KeyError) as e:
+        log('fast load: %s' % e)
         return None
-    log('core patch: %s' % os.path.basename(patch))
-    return os.path.join(os.path.relpath(OUT, paths.root), prefix)

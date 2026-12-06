@@ -15,7 +15,8 @@ docs/finding-blocks.md):
     free_alms.txt  X,Y,ALM     ALMs the stock core leaves empty inside its own logic blocks
     tiles.txt      X,Y         the free logic blocks the block may use
     polarity.txt   FREQ=MHz    the block's clock (50: a board clock; else the core's own clk_sys); STAGE (fastmap);
-                   ROUTER, SEED  the nextpnr router and placement seed that route it in time (default router2, then 1)
+                   ROUTER, SEED  the nextpnr router and placement seed that route it in time (default router2, then 1);
+                   GAP           the least clocks between two words, for a core that can't take them any faster
 
 1. yosys        fastload/fastload.v
 2. nextpnr      placed and routed into the stock core (NPNR_BASE_RBF; nextpnr-base.patch), 50 MHz or no patch
@@ -75,8 +76,9 @@ def main():
     os.makedirs(work, exist_ok=True)
 
     js = os.path.join(work, 'fastload.json')
-    run(['yosys', '-q', '-p', 'read_verilog -sv %s; synth_intel_alm -family cyclonev -noclkbuf -top top; write_json %s'
-         % (os.path.join(HERE, 'fastload', 'fastload.v'), js)])
+    gap = int(pol.get('GAP', '0'))   # the least clocks from one word to the next (fastload.v)
+    run(['yosys', '-q', '-p', 'read_verilog -sv %s; chparam -set GAP %d top; synth_intel_alm -family cyclonev -noclkbuf '
+         '-top top; write_json %s' % (os.path.join(HERE, 'fastload', 'fastload.v'), gap, js)])
 
     blockf = os.path.join(work, 'block.txt')
     open(blockf, 'w').write('')

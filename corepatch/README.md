@@ -9,7 +9,7 @@ Quartus. Coreshell applies two kinds, and nothing else (`coreshell/corepatches.p
   the front port's controller, SNAC-portN).
 - **Fast file loading** (`patches/<core>.fastload.cspatch`, Dec 2026): every launch of that exact stock core under a
   Main with the fast path (Phosphor's, corehost); `"fast_load": false` turns it off. Today: SNES 20260823,
-  MegaDrive 20260603, S32X 20260603, Gameboy 20260603. Below.
+  MegaDrive 20260603, S32X 20260603, Gameboy 20260603, and the arcade cores jtcps15 and jtrungun. Below.
 
 `PSX_20260807.memcard.cspatch` (Nov 27 2026) makes the core's own options mean what they say: **SNAC MemCard =
 Real** is the memory cards in the front ports with any Pad type from USB (NeGcon, DualShock, GunCon...: a pad command
@@ -87,6 +87,22 @@ ms); MegaDrive Cave Story (4 MB) 3.08 → 0.89 s; S32X Doom (3 MB) 2.03 → 0.59
 changed, and fastcheck PASS (MegaDrive with ACK_MODEL: its acknowledge waits on its memory controller, outside the
 simulated part, the stock core's the same).
 
+Arcade (Dec 6 2026): of 310 arcade cores that load over the GPIO bus, the ones with the biggest ROM sets (CPS2, CPS3,
+PGM, Cave and most CPS1 sets already go to DDR) were tried. jtcps15 (CPS1.5, 14 MB) and jtrungun (17 MB) are built;
+Raiden 2, Boogie Wings and Night Slashers don't route (router2 and router1; Raiden 2 also at gp_outd: those cores
+leave too little room). Main finds an .mra's core in `<arcade root>/cores`, so Coreshell launches an unchanged copy of the
+.mra from `/tmp/coreshell/_Arcade` with the patched core in `/tmp/coreshell/_Arcade/cores`.
+
+Both are jotego's (jtframe): their download (jtframe_dwnld.v) writes each byte straight on to SDRAM, keeps one more
+while a write is pending, and never asks hps_io to wait, so it relies on Main's pace (about 1 µs a byte). Played as
+fast as hps_io acknowledges (about 300 ns), bytes were lost: Street Fighter Zero crashed (ILLEGAL INSTRUCTION) or its
+sprites came out damaged at 240 and 320 ns between words; at 400 ns it was right four times out of four, as at 640
+and 800 ns. `GAP` in the map's `polarity.txt` (clocks of the block's 50 MHz) holds the words that far apart: these
+two have 30 (600 ns, half as much again as the least that worked). Measured on a SuperStation One (Phosphor's Main,
+"Loading" to the game running): Street Fighter Zero (CPS Changer) 16.6 → 11.2 s, Run and Gun 19.4 → 13.8 s (its
+attract demo frame for frame the same as stock). coreverify 0 lost, 0 changed; fastcheck PASS (ACK_MODEL, 16 words
+in 481 cycles).
+
 Building one (`build_fastload.py STOCK.rbf`): the core's map in `fastload/<core>/` (found with core_map:
 docs/finding-blocks.md and maps/SNES_20260823.md):
 
@@ -102,7 +118,8 @@ The map comes from core_map's `tools/bitdecode/fastmap.py` (the synchronisers fo
 core, the rest from the HPS's fixed nodes and coremap; it reproduces the SNES map exactly). `polarity.txt` holds the
 block's clock (`FREQ`: 50 for a board clock; a core whose board clocks all go through PLLs gets its own `clk_sys`,
 `COREMAP_CLK` for coremap) and where it takes over (`STAGE`: gp_outr's inputs, or gp_outd's when the router can't
-reach one). A patch is then checked in core_map's `fastcheck.py`: Main's transfer, slow and fast, into the decoded
+reach one), and `GAP`, the least clocks between two words (0: as fast as hps_io acknowledges), for a core whose
+loader can't take them that fast. A patch is then checked in core_map's `fastcheck.py`: Main's transfer, slow and fast, into the decoded
 patched core, the same words at hps_io's input both times.
 
 nextpnr places and routes it (router2, router1 when router2 doesn't settle; 50 MHz needed; SNES: 119 MHz), `tools/coreverify` (`COREVERIFY_FREE_ALMS`: settings

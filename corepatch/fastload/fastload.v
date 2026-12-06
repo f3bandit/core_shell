@@ -13,11 +13,15 @@
 //   GPI 25 (always 0 in stock cores): 1 = fast mode on and everything sent has been played (also how Main knows the
 //   core has this patch before it touches the bridge). Fast mode is never on while Main reads the core magic.
 // Clock: the core's own 50 MHz global (a board clock pin), shared (NPNR_SHARE); the bridge's clock is the same.
+//
+// GAP (clocks, from the core's map: polarity.txt): the least time from one word's strobe to the next. 0 = as fast
+// as hps_io acknowledges. For cores that write each word on to SDRAM without asking hps_io to wait (jtframe's
+// download keeps only two bytes while its SDRAM is busy): they rely on Main's own pace.
 
 (* blackbox *) module MISTRAL_TAP (output Q);   endmodule  // a base node read (NPNR_TAPS)
 (* blackbox *) module MISTRAL_SINK (input D);   endmodule  // a base node taken over (NPNR_SINKS)
 
-module top;
+module top #(parameter integer GAP = 0);
 	wire clk;
 	(* keep, PIN = "CLK50" *) MISTRAL_TAP t_clk (.Q(clk));
 	(* keep, NODE = "LWCLK" *) MISTRAL_SINK s_lwclk (.D(clk));
@@ -97,6 +101,13 @@ module top;
 	reg [15:0] dout = 16'd0;
 	reg        strobe = 1'b0, half = 1'b0;
 	reg  [1:0] wait_n = 2'd0;
+	// clocks since the last strobe, up to GAP
+	localparam GW = GAP > 1 ? $clog2(GAP + 1) : 1;
+	reg [GW-1:0] since = {GW{1'b0}};
+	wire spaced = GAP == 0 || since == GAP[GW-1:0];
+	always @(posedge clk)
+		if (st == S_SET && wait_n == 2'd0 && !ack && spaced) since <= {GW{1'b0}};
+		else if (!spaced) since <= since + 1'd1;
 	always @(posedge clk) begin
 		pop <= 1'b0;
 		if (!mode) begin
@@ -107,7 +118,7 @@ module top;
 				wait_n <= 2'd3; st <= S_SET;
 			end
 			S_SET: if (wait_n != 2'd0) wait_n <= wait_n - 2'd1;
-			       else if (!ack) begin strobe <= 1'b1; st <= S_RISE; end
+			       else if (!ack && spaced) begin strobe <= 1'b1; st <= S_RISE; end
 			S_RISE: if (ack) begin                      // hps_io took it (and any wait it asked for is over)
 				strobe <= 1'b0;
 				if (half) pop <= 1'b1;

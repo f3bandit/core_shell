@@ -108,3 +108,57 @@ class Fastload(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class ArcadeFastload(Fastload):
+    """An arcade game: its .mra's core patched into ARCADE/cores, an unchanged copy of the .mra in ARCADE."""
+    def setUp(self):
+        super().setUp()
+        d = self.tmp.name
+        os.makedirs(os.path.join(d, '_Arcade', 'cores'))
+        os.makedirs(os.path.join(d, '_Arcade', '_alternatives', '_Foo'))
+        self.core = os.path.join(d, '_Arcade', 'cores', 'TEST_20260101.rbf')
+        with open(self.core, 'wb') as f:
+            f.write(b'stock core')
+        open(os.path.join(d, '_Arcade', 'cores', 'TESTER_20990101.rbf'), 'wb').close()   # another core's prefix
+        self.mra = os.path.join(d, '_Arcade', '_alternatives', '_Foo', 'Test Game (World).mra')
+        with open(self.mra, 'w') as f:
+            f.write('<misterromdescription><name>Test Game</name><setname>testg</setname><rbf>test</rbf>'
+                    '<rom index="0" zip="testg.zip"><part name="a.bin"/></rom></misterromdescription>\n')
+        self.arcade = os.path.join(d, 'tmp', '_Arcade')
+        self.p2 = mock.patch.object(cp, 'ARCADE', self.arcade)
+        self.p2.start()
+
+    def tearDown(self):
+        self.p2.stop()
+        super().tearDown()
+
+    def test_mra_core(self):
+        self.assertEqual(cp.mra_core(self.mra), (self.core, 'testg'))
+        open(os.path.join(self.tmp.name, '_Arcade', 'cores', 'TEST_20260201.rbf'), 'wb').close()
+        self.assertTrue(cp.mra_core(self.mra)[0].endswith('TEST_20260201.rbf'))   # (the last by name, as Main)
+
+    def test_fast_main(self):
+        copy = cp.arcade_fastload(self.paths, self.mra, running=self.fast)
+        self.assertEqual(copy, os.path.join(self.arcade, 'Test Game (World).mra'))
+        self.assertEqual(open(copy).read(), open(self.mra).read())
+        patched = os.path.join(self.arcade, 'cores', 'TEST_20260101.rbf')
+        self.assertEqual(open(patched).read(), 'patched')
+        self.assertEqual(open(self.ok).read().strip(), os.path.realpath(patched))
+        self.assertEqual(cp.mra_core(copy)[0], patched)                   # Main finds the patched core from the copy
+        self.assertEqual(open(self.core, 'rb').read(), b'stock core')
+
+    def test_stock_main(self):
+        cp.arcade_fastload(self.paths, self.mra, running=self.fast)
+        self.assertIsNone(cp.arcade_fastload(self.paths, self.mra, running=self.stock))
+        self.assertFalse(os.path.exists(self.ok))
+
+    def test_turned_off(self):
+        with open(os.path.join(self.tmp.name, cp.SETTINGS), 'w') as f:
+            f.write('{"fast_load": false}')
+        self.assertIsNone(cp.arcade_fastload(self.paths, self.mra, running=self.fast))
+
+    def test_no_patch_for_that_core(self):
+        with open(self.core, 'wb') as f:
+            f.write(b'another build')
+        self.assertIsNone(cp.arcade_fastload(self.paths, self.mra, running=self.fast))
