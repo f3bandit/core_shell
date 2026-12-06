@@ -14,6 +14,7 @@
 #undef private
 #undef protected
 #include <cstdio>
+#include <cstdlib>
 #include <cstring>
 #include <fstream>
 #include <queue>
@@ -114,6 +115,14 @@ int main(int argc, char **argv)
 					clk = out;
 				}
 			}
+	// COREMAP_CLK=GCLK.000.036.0003: that global instead (a core whose board clocks all go through PLLs: the clock
+	// of its own GPIO synchronisers, for the fast-load patch)
+	if (const char *want = getenv("COREMAP_CLK")) {
+		int x, y, z;
+		char t[16];
+		if (sscanf(want, "%15[^.].%d.%d.%d", t, &x, &y, &z) == 4)
+			clk = CycloneV::rnode(cv->rnode_type_lookup(t), x, y, z);
+	}
 	printf("clk %s\n", clk ? CycloneV::rn2s(clk).c_str() : "-");
 	if (!clk)
 		return 0;

@@ -74,6 +74,11 @@ its hps_io and its loader are untouched; the FIO commands, the start and end of 
 - Main (phosphor-main / corehost `fpga_fastload_write`): only for the core file named in `/tmp/fastload.ok`
   (Coreshell writes it at launch), writes the data with `writel` to the bridge, `dsb`, waits for GPI 25, clears GPO 21.
 
+Which cores it's for: only cores that load big files over the GPIO bus. A core whose Load entry carries a DDR
+address in its CONF_STR (`F...,Load,300C0000`: GBA, N64) has Main copy the file straight into DDR already, NeoGeo's
+loader does the same for its big ROMs (Metal Slug 3, 90 MB: about 8 s stock), and PSX reads its disc a sector at a
+time at CD speed. Those gain nothing (and GBA, N64 and PSX use 94-99% of the chip). Checked Dec 5 2026.
+
 Measured on a SuperStation One (Dec 5 2026, Phosphor's Main): Bahamut Lagoon (8 MB) 6210 ms → 1882 / 1907 ms,
 Super Metroid (3 MB) 986 ms, games running; the stock core with fast mode asked loads the usual way (6338 ms).
 
@@ -88,7 +93,14 @@ docs/finding-blocks.md and maps/SNES_20260823.md):
 | `free_alms.txt` | ALMs the stock core leaves empty inside its own logic blocks |
 | `tiles.txt` | the free logic blocks the block may use |
 
-nextpnr places and routes it (50 MHz needed; SNES: 119 MHz), `tools/coreverify` (`COREVERIFY_FREE_ALMS`: settings
+The map comes from core_map's `tools/bitdecode/fastmap.py` (the synchronisers found by simulating the decoded
+core, the rest from the HPS's fixed nodes and coremap; it reproduces the SNES map exactly). `polarity.txt` holds the
+block's clock (`FREQ`: 50 for a board clock; a core whose board clocks all go through PLLs gets its own `clk_sys`,
+`COREMAP_CLK` for coremap) and where it takes over (`STAGE`: gp_outr's inputs, or gp_outd's when the router can't
+reach one). A patch is then checked in core_map's `fastcheck.py`: Main's transfer, slow and fast, into the decoded
+patched core, the same words at hps_io's input both times.
+
+nextpnr places and routes it (router2, router1 when router2 doesn't settle; 50 MHz needed; SNES: 119 MHz), `tools/coreverify` (`COREVERIFY_FREE_ALMS`: settings
 changes allowed only in those empty ALMs) checks every stock link and setting is kept but the taken-over inputs
 (SNES: 0 lost, 18 taken over, 0 changed), `mkpatch.py` makes the patch. The build is reproducible: the same patch,
 byte for byte, every time. Checked before the hardware test in a simulation of the decoded patched bitstream
