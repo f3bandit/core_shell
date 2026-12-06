@@ -231,11 +231,21 @@ game of that system runs, `PSX keeps its own cards`. Details for frontends:
 ## Fast file loading
 
 Main sends a core its files (ROMs) over the HPS's GPIO bus, a handshake per 16-bit word: about 1.5 MB/s. For a
-core with a fast-load patch (`patches/<core>.fastload.cspatch`, made for that exact stock core: today SNES
-20260823), Coreshell launches the patched copy and writes its path to `/tmp/fastload.ok`. A Main with the fast path
+core with a fast-load patch (`patches/<core>.fastload.cspatch`, made for that exact stock core: SNES 20260823,
+MegaDrive 20260603, S32X 20260603, Gameboy 20260603), Coreshell launches the patched copy and writes its path to `/tmp/fastload.ok`. A Main with the fast path
 (Phosphor's, corehost) then sends the file's data through the HPS lightweight bridge, and a small block added to the
-core plays the words into the core's own loader exactly as Main would. Bahamut Lagoon (8 MB): 6.2 s → 1.9 s; Super
-Metroid (3 MB): under 1 s.
+core plays the words into the core's own loader exactly as Main would. Measured on a SuperStation One (the game
+file from first to last read):
+
+| Core | Game | Stock | Fast |
+|---|---|---|---|
+| SNES | Bahamut Lagoon (8 MB) | 6.2 s | 1.9 s |
+| MegaDrive | Cave Story (4 MB) | 3.08 s | 0.89 s |
+| S32X | Doom (3 MB) | 2.03 s | 0.59 s |
+| Gameboy | Star Ocean – Blue Sphere (GBC, 4 MB) | 3.09 s | 1.76 s (the core makes Main wait on every word) |
+
+Only cores that load big files the slow way get one: GBA, N64 and NeoGeo's big ROMs already go straight into DDR,
+disc systems read at CD speed, and the other consoles' games are small (corepatch/README.md).
 
 - The stock core file never changes: the patched copy goes to `/tmp/coreshell/cores/` at launch (`corepatch/`).
 - A launch with any other Main, or any other build of the core, gets the stock core as always, and so does a launch

@@ -1,0 +1,6 @@
+ACK_INV=0
+DATA_INV=0
+FREQ=50
+STAGE=gp_outd
+ROUTER=router1
+SEED=2

@@ -14,7 +14,8 @@ docs/finding-blocks.md):
     free.txt       NODE        the stock routing into the taken-over inputs, freed for the block
     free_alms.txt  X,Y,ALM     ALMs the stock core leaves empty inside its own logic blocks
     tiles.txt      X,Y         the free logic blocks the block may use
-    polarity.txt   FREQ=MHz    the block's clock (50: a board clock; else the core's own clk_sys)
+    polarity.txt   FREQ=MHz    the block's clock (50: a board clock; else the core's own clk_sys); STAGE (fastmap);
+                   ROUTER, SEED  the nextpnr router and placement seed that route it in time (default router2, then 1)
 
 1. yosys        fastload/fastload.v
 2. nextpnr      placed and routed into the stock core (NPNR_BASE_RBF; nextpnr-base.patch), 50 MHz or no patch
@@ -84,11 +85,13 @@ def main():
                NPNR_BLOCK_FILE=blockf)
     patched = os.path.join(work, core + '.fastload.rbf')
     # router2 first (the SNES patch); router1 when router2 doesn't settle (a fuller core: NeoGeo)
-    routers = [(os.environ['ROUTER'], 1800)] if os.environ.get('ROUTER') else [('router2', 600), ('router1', 1800)]
+    want = os.environ.get('ROUTER') or pol.get('ROUTER')
+    routers = [(want, 1800)] if want else [('router2', 600), ('router1', 1800)]
+    seed = ['--seed', pol['SEED']] if pol.get('SEED') else []      # (a placement that meets timing)
     for router, tmo in routers:
         try:
-            r = subprocess.run([NEXTPNR, '--device', '5CSEBA6U23I7', '--freq', '%g' % freq, '--router', router,
-                                '--json', js, '--rbf', patched], env=env, stdout=subprocess.PIPE,
+            r = subprocess.run([NEXTPNR, '--device', '5CSEBA6U23I7', '--freq', '%g' % freq, '--router', router]
+                               + seed + ['--json', js, '--rbf', patched], env=env, stdout=subprocess.PIPE,
                                stderr=subprocess.STDOUT, text=True, timeout=tmo)
             log, ok = r.stdout, r.returncode == 0
         except subprocess.TimeoutExpired as e:

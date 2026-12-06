@@ -8,7 +8,8 @@ Quartus. Coreshell applies two kinds, and nothing else (`coreshell/corepatches.p
   real memory cards in the front ports under any controller type (the stock core only lets a card in when that Pad is
   the front port's controller, SNAC-portN).
 - **Fast file loading** (`patches/<core>.fastload.cspatch`, Dec 2026): every launch of that exact stock core under a
-  Main with the fast path (Phosphor's, corehost); `"fast_load": false` turns it off. Today: SNES 20260823. Below.
+  Main with the fast path (Phosphor's, corehost); `"fast_load": false` turns it off. Today: SNES 20260823,
+  MegaDrive 20260603, S32X 20260603, Gameboy 20260603. Below.
 
 `PSX_20260807.memcard.cspatch` (Nov 27 2026) makes the core's own options mean what they say: **SNAC MemCard =
 Real** is the memory cards in the front ports with any Pad type from USB (NeGcon, DualShock, GunCon...: a pad command
@@ -79,8 +80,12 @@ address in its CONF_STR (`F...,Load,300C0000`: GBA, N64) has Main copy the file 
 loader does the same for its big ROMs (Metal Slug 3, 90 MB: about 8 s stock), and PSX reads its disc a sector at a
 time at CD speed. Those gain nothing (and GBA, N64 and PSX use 94-99% of the chip). Checked Dec 5 2026.
 
-Measured on a SuperStation One (Dec 5 2026, Phosphor's Main): Bahamut Lagoon (8 MB) 6210 ms → 1882 / 1907 ms,
-Super Metroid (3 MB) 986 ms, games running; the stock core with fast mode asked loads the usual way (6338 ms).
+Measured on a SuperStation One (Dec 5-6 2026, Phosphor's Main), games running after: SNES Bahamut Lagoon (8 MB) 6210
+ms → 1882 / 1907 ms, Super Metroid (3 MB) 986 ms, and the stock core with fast mode asked loads the usual way (6338
+ms); MegaDrive Cave Story (4 MB) 3.08 → 0.89 s; S32X Doom (3 MB) 2.03 → 0.59 s; Gameboy Star Ocean – Blue Sphere
+(GBC, 4 MB) 3.09 → 1.76 s (the core holds Main's acknowledge on every word). Each patch: coreverify 0 lost, 0
+changed, and fastcheck PASS (MegaDrive with ACK_MODEL: its acknowledge waits on its memory controller, outside the
+simulated part, the stock core's the same).
 
 Building one (`build_fastload.py STOCK.rbf`): the core's map in `fastload/<core>/` (found with core_map:
 docs/finding-blocks.md and maps/SNES_20260823.md):
