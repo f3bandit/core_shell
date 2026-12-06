@@ -1,8 +1,17 @@
-"""Core patches at launch: Super MemCard's only (a stock core with the card's logic added, corepatch/).
+"""Core patches at launch (a stock core with logic added, corepatch/): two kinds, nothing else.
 
-Only Super MemCard patches are applied (<core>.memcard.<n>.cspatch: the PSX core reaching the real card in the front
-port while a USB pad plays). No core is ever patched for the front port's controller: controllers are USB (or
-Bluetooth) in Main, the frontend and every core, as stock (the front-port pad patch was dropped, Nov 2026).
+- Super MemCard (<core>.memcard.<n>.cspatch): the PSX core reaching the real card in the front port while a USB pad
+  plays. Used when a launch needs it (below).
+- Fast file loading (<core>.fastload.cspatch, f3bandit, Dec 2026): Main sends the core its files (ROMs) through the
+  HPS lightweight bridge instead of the GPIO handshake, ~3x faster (an 8 MB SNES game: 6.2 s -> 1.9 s); the core's
+  own loader gets the same words the same way, nothing else in it changes. Used for every launch of that exact stock
+  core when the Main that runs it has the fast path (Phosphor's Main, corehost: "/tmp/fastload.ok" in the binary);
+  /tmp/fastload.ok then names the patched file, and Main only uses the bridge for that core, and only after it
+  answers. "fast_load": false in coreshell/settings/coreshell.json turns it off. A launch that needs the Super MemCard
+  patch gets that one (a core runs one patch at a time).
+
+No core is ever patched for the front port's controller: controllers are USB (or Bluetooth) in Main, the frontend and
+every core, as stock (the front-port pad patch was dropped, Nov 2026).
 
 A patch (coreshell/patches/*.cspatch) is made on a PC for one exact stock core file and holds only the added
 logic. At launch, if one matches the installed stock core's MD5, bin/corepatch writes the patched core to
@@ -36,7 +45,9 @@ OUT = '/tmp/coreshell/cores'
 SETTINGS = 'coreshell/settings/coreshell.json'
 
 _md5_cache = {}      # path -> ((size, mtime), md5)
-_index = {}          # (dir mtime) -> {stock md5: (patch path, result md5)}
+_index = {}          # (dir mtime, kind) -> {stock md5: (patch path, result md5)}
+KINDS = {'memcard': '*.memcard.*cspatch', 'fastload': '*.fastload.cspatch'}
+FASTLOAD_OK = '/tmp/fastload.ok'     # the patched core's file, for Main (phosphor-main/corehost user_io.cpp)
 
 
 MEMCARD_KEY = 'SNAC MemCard'
@@ -52,7 +63,7 @@ def settings(paths):
             s = json.load(f)
     except (OSError, ValueError):
         s = {}
-    return {'memcard_patch': bool(s.get('memcard_patch', False))}
+    return {'memcard_patch': bool(s.get('memcard_patch', False)), 'fast_load': bool(s.get('fast_load', True))}
 
 
 def md5_of(path):
@@ -69,17 +80,17 @@ def md5_of(path):
     return _md5_cache[path][1]
 
 
-def index(paths):
-    """{stock md5: (patch file, result md5)}"""
+def index(paths, kind='memcard'):
+    """{stock md5: (patch file, result md5)} for one kind of patch (KINDS: nothing else is patched)"""
     d = os.path.join(paths.root, PATCHES)
     try:
-        stamp = os.stat(d).st_mtime
+        stamp = (os.stat(d).st_mtime, kind)
     except OSError:
         return {}
     if stamp in _index:
         return _index[stamp]
     out = {}
-    for p in glob.glob(os.path.join(d, '*.memcard.*cspatch')):   # (Super MemCard's only: nothing else is patched)
+    for p in glob.glob(os.path.join(d, KINDS[kind])):
         try:
             with open(p, 'rb') as f:
                 head = f.read(40)
@@ -87,19 +98,39 @@ def index(paths):
             continue
         if len(head) == 40 and head[:8] == b'CSPATCH1':
             out[head[8:24].hex()] = (p, head[24:40].hex())
-    _index.clear()
+    for k in [k for k in _index if k[1] == kind]:
+        del _index[k]
     _index[stamp] = out
     return out
 
 
-def available(paths, rbf_file):
-    """A Super MemCard patch for this exact stock core is here, and the tool to apply it."""
+def available(paths, rbf_file, kind='memcard'):
+    """A patch of this kind for this exact stock core is here, and the tool to apply it."""
     if not rbf_file or not os.access(os.path.join(paths.root, EXE), os.X_OK):
         return False
     try:
-        return md5_of(rbf_file) in index(paths)
+        return md5_of(rbf_file) in index(paths, kind)
     except OSError:
         return False
+
+
+def fastload(paths, rbf_file):
+    """Fast file loading for a launch of this stock core: a patch for it is here and it's not turned off (the
+    launcher also checks the Main that runs it has the fast path)."""
+    return settings(paths)['fast_load'] and available(paths, rbf_file, 'fastload')
+
+
+def fastload_note(path):
+    """/tmp/fastload.ok: the patched core's file for this launch (Main sends it its files through the bridge), or
+    gone (every other launch)."""
+    try:
+        if path:
+            with open(FASTLOAD_OK, 'w') as f:
+                f.write(os.path.realpath(path) + '\n')
+        elif os.path.exists(FASTLOAD_OK):
+            os.remove(FASTLOAD_OK)
+    except OSError:
+        pass
 
 
 def needed(values):
@@ -140,17 +171,18 @@ def decorate_menu(items, paths, rbf_file):
     return items
 
 
-def patched_rbf(paths, prof, rbf_file, log=None, on=False):
+def patched_rbf(paths, prof, rbf_file, log=None, on=False, kind='memcard'):
     """The <rbf> for a launch of prof's stock rbf_file with its patch applied, or None (no patch / turned off /
-    anything failed: the stock core). on: the launch needs it (needed())."""
+    anything failed: the stock core). on: the launch needs it (memcard: needed(); fastload: fastload() and the
+    Main). The patched file is <OUT>/<the stock file name>, the <rbf> its path from the SD card's root."""
     log = log or (lambda m: None)
-    if not rbf_file or not (on or settings(paths)['memcard_patch']):
+    if not rbf_file or not (on or (kind == 'memcard' and settings(paths)['memcard_patch'])):
         return None
     exe = os.path.join(paths.root, EXE)
     if not os.access(exe, os.X_OK):
         return None
     try:
-        hit = index(paths).get(md5_of(rbf_file))
+        hit = index(paths, kind).get(md5_of(rbf_file))
     except OSError:
         return None
     if not hit:

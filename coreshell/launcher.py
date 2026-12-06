@@ -392,10 +392,34 @@ def main_has_handoff(path):
     return _HANDOFF[key]
 
 
-def handoff_main(paths, main, running=None):
+_FASTLOAD = {}
+
+
+def main_has_fastload(path):
+    """True when this Main build sends a fastload-patched core its files through the HPS bridge (corepatches.py,
+    /tmp/fastload.ok: Phosphor's Main, corehost)."""
+    try:
+        st = os.stat(path)
+    except (OSError, TypeError):
+        return False
+    key = (path, st.st_mtime, st.st_size)
+    if key not in _FASTLOAD:
+        with open(path, 'rb') as f:
+            _FASTLOAD[key] = b'/tmp/fastload.ok' in f.read()
+    return _FASTLOAD[key]
+
+
+def fastload_main(paths, main, running=None):
+    """Will the Main that ends up running this launch send a fastload-patched core its files through the bridge?"""
+    return handoff_main(paths, main, running, has=main_has_fastload)
+
+
+def handoff_main(paths, main, running=None, has=None):
     """Will the Main that ends up running this launch take the handoff? The running Main gets the MGL;
     a main= other than the usual hands it to that Main, unless the running one is Phosphor's (which keeps
-    itself for the ports, the RetroAchievements cores...)."""
+    itself for the ports, the RetroAchievements cores...). has: the Main's ability asked about (default the
+    handoff)."""
+    main_has_handoff = has or globals()['main_has_handoff']
     if running is None:
         from .supermemcard import running_main
         running = running_main(paths.root)
@@ -849,6 +873,8 @@ def plan(paths, prof, rom=None, save=None, game_vals=None, system_vals=None, fil
             if not supercard:
                 warnings.append('SNAC MemCard Real: no core patch for this core build, so the front-port card is '
                                 'only used with Pad = SNAC-port (the core as stock)')
+    # fast file loading (corepatches.py): a patch for this exact stock core, and a Main that uses it
+    fast = (not supercard and cp.fastload(paths, rbf_file) and fastload_main(paths, main, running))
     return {
         'system': prof['system'],
         'rbf_file': rbf_file,
@@ -863,6 +889,7 @@ def plan(paths, prof, rom=None, save=None, game_vals=None, system_vals=None, fil
         'save': save and save_path(paths, prof, rom),
         'warnings': warnings,
         'supercard': supercard,
+        'fastload': bool(fast),
     }
 
 
@@ -875,6 +902,13 @@ def launch(paths, prof, rom=None, save=None, game_vals=None, system_vals=None,
     patched = cp.patched_rbf(paths, prof, p['rbf_file'], log=log, on=p['supercard'])
     if p['supercard'] and not patched:
         raise RuntimeError('SNAC MemCard Real: the core patch couldn\'t be applied (the stock core would ignore the card)')
+    fast = None
+    if not patched and p['fastload']:
+        patched = cp.patched_rbf(paths, prof, p['rbf_file'], log=log, on=True, kind='fastload')
+        if patched:
+            fast = os.path.join(cp.OUT, os.path.basename(p['rbf_file']))
+    cp.fastload_note(fast)               # (Main: only that file gets its files through the bridge)
+    p['fastload'] = bool(fast)
     if patched:
         p['mgl'] = p['mgl'].replace('\t<rbf>%s</rbf>' % prof['rbf'], '\t<rbf>%s</rbf>' % patched, 1)
     p['core_patch'] = bool(patched)

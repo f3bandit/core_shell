@@ -1,5 +1,5 @@
 diff --git a/mistral/CMakeLists.txt b/mistral/CMakeLists.txt
-index 1f1be40..cc92fff 100644
+index 1f1be406..cc92fff9 100644
 --- a/mistral/CMakeLists.txt
 +++ b/mistral/CMakeLists.txt
 @@ -1,5 +1,6 @@
@@ -10,7 +10,7 @@ index 1f1be40..cc92fff 100644
      archdefs.h
      arch.h
 diff --git a/mistral/arch.cc b/mistral/arch.cc
-index 9dd2e81..d11d86c 100644
+index 9dd2e81b..d11d86c1 100644
 --- a/mistral/arch.cc
 +++ b/mistral/arch.cc
 @@ -140,6 +140,8 @@ Arch::Arch(ArchArgs args)
@@ -32,7 +32,7 @@ index 9dd2e81..d11d86c 100644
          return is_alm_legal(data.lab_data.lab, data.lab_data.alm) && check_lab_input_count(data.lab_data.lab) &&
                 check_mlab_groups(data.lab_data.lab);
 diff --git a/mistral/arch.h b/mistral/arch.h
-index 10309bf..8a81d9b 100644
+index 10309bf0..8a81d9b5 100644
 --- a/mistral/arch.h
 +++ b/mistral/arch.h
 @@ -357,7 +357,7 @@ struct Arch : BaseArch<ArchRanges>
@@ -98,7 +98,7 @@ index 10309bf..8a81d9b 100644
      bool is_comb_cell(IdString cell_type) const;        // lab.cc
 diff --git a/mistral/base.cc b/mistral/base.cc
 new file mode 100644
-index 0000000..a9bce1e
+index 00000000..68cf1083
 --- /dev/null
 +++ b/mistral/base.cc
 @@ -0,0 +1,256 @@
@@ -359,7 +359,7 @@ index 0000000..a9bce1e
 +
 +NEXTPNR_NAMESPACE_END
 diff --git a/mistral/bitstream.cc b/mistral/bitstream.cc
-index b46a9f6..c27a16d 100644
+index b46a9f6b..c27a16d0 100644
 --- a/mistral/bitstream.cc
 +++ b/mistral/bitstream.cc
 @@ -346,6 +346,8 @@ struct MistralBitgen
@@ -388,7 +388,7 @@ index b46a9f6..c27a16d 100644
          write_cells();
          write_labs();
 diff --git a/mistral/constids.inc b/mistral/constids.inc
-index 754a96b..10fc850 100644
+index 754a96b3..10fc8508 100644
 --- a/mistral/constids.inc
 +++ b/mistral/constids.inc
 @@ -113,3 +113,7 @@ X(oscena)
@@ -400,7 +400,7 @@ index 754a96b..10fc850 100644
 +X(PIN)
 +X(NODE)
 diff --git a/mistral/globals.cc b/mistral/globals.cc
-index 0d97133..60ea4c3 100644
+index 0d971335..60ea4c3c 100644
 --- a/mistral/globals.cc
 +++ b/mistral/globals.cc
 @@ -195,7 +195,12 @@ struct MistralGlobalRouter
@@ -417,8 +417,24 @@ index 0d97133..60ea4c3 100644
                  route_clk_net(ni);
                  continue;
              }
+diff --git a/mistral/lab.cc b/mistral/lab.cc
+index 692197fd..ea268cae 100644
+--- a/mistral/lab.cc
++++ b/mistral/lab.cc
+@@ -217,7 +217,10 @@ ControlSig get_ctrlsig(const Context *ctx, const CellInfo *cell, IdString port,
+         // For ENA, 1 (and 0) are explicit control set choices even though they aren't routed, as "no ENA" still
+         // consumes a clock+ENA pair
+         CellPinState st = PIN_1;
+-        result.net = ctx->nets.at((st == PIN_1) ? ctx->id("$PACKER_VCC_NET") : ctx->id("$PACKER_GND_NET")).get();
++        // into an existing core the packer drops an unread constant net: then "no ENA" stays a null net
++        auto it = ctx->nets.find((st == PIN_1) ? ctx->id("$PACKER_VCC_NET") : ctx->id("$PACKER_GND_NET"));
++        if (it != ctx->nets.end())
++            result.net = it->second.get();
+     }
+     if (cell->pin_data.count(port))
+         result.inverted = cell->pin_data.at(port).state == PIN_INV;
 diff --git a/mistral/pack.cc b/mistral/pack.cc
-index 5dae403..22ea57b 100644
+index 5dae4034..22ea57b2 100644
 --- a/mistral/pack.cc
 +++ b/mistral/pack.cc
 @@ -499,6 +499,20 @@ struct MistralPacker

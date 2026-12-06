@@ -6,11 +6,13 @@
 //   - every routing link of the stock core is still there, except links into the TAKEN nodes (the ones the
 //     patch takes over on purpose, e.g. the HPS UART's RXD and the front-port pins' outputs), and
 //   - every block setting of the stock core (logic, memory, DSP, IO, clocks...) is unchanged, except in logic
-//     blocks the stock core left empty.
+//     blocks the stock core left empty, and the per-ALM settings of the unused ALMs inside its own blocks listed in
+//     COREVERIFY_FREE_ALMS (x,y,alm;...: the ones NPNR_FREE_ALMS opened to the patch's LUTs).
 //
 // Copyright (c) 2026 f3bandit. Licensed under the Apache License 2.0 (LICENSE, NOTICE). Built on Mistral (BSD 3-Clause, Olivier Galibert et al.).
 #include "cyclonev.h"
 #include <cstdio>
+#include <cstdlib>
 #include <cstring>
 #include <fstream>
 #include <map>
@@ -66,7 +68,22 @@ int main(int argc, char **argv)
 		fprintf(stderr, "coreverify: can't read the bitstreams\n");
 		return 1;
 	}
-	int bad = 0, taken_n = 0, added = 0;
+	std::set<std::tuple<int, int, int>> free_alms;     // x, y, alm
+	if (const char *fa = getenv("COREVERIFY_FREE_ALMS")) {
+		std::string all(fa), item;
+		size_t p = 0;
+		while (p < all.size()) {
+			size_t q = all.find(';', p);
+			item = all.substr(p, q == std::string::npos ? std::string::npos : q - p);
+			int x, y, z;
+			if (sscanf(item.c_str(), "%d,%d,%d", &x, &y, &z) == 3)
+				free_alms.insert({x, y, z});
+			if (q == std::string::npos)
+				break;
+			p = q + 1;
+		}
+	}
+	int bad = 0, taken_n = 0, added = 0, in_free = 0;
 	for (auto &l : a.links)
 		if (!b.links.count(l)) {
 			if (taken.count(CycloneV::rn2s(l.second))) {
@@ -90,6 +107,11 @@ int main(int argc, char **argv)
 			new_tiles.insert(std::get<1>(k));
 			continue;                         // ours, in a block the stock core left empty
 		}
+		if (is_logic(std::get<0>(k)) && free_alms.count({int(CycloneV::pos2x(std::get<1>(k))), int(CycloneV::pos2y(std::get<1>(k))),
+		                                                 std::get<3>(k)})) {
+			in_free++;
+			continue;                         // ours, in an ALM of a stock block the stock core left unused
+		}
 		if (changed++ < 20)
 			printf("CHANGED %s %d.%d %s.%d\n", CycloneV::block_type_names[std::get<0>(k)],
 			       CycloneV::pos2x(std::get<1>(k)), CycloneV::pos2y(std::get<1>(k)),
@@ -101,8 +123,8 @@ int main(int argc, char **argv)
 			       CycloneV::pos2x(std::get<1>(kv.first)), CycloneV::pos2y(std::get<1>(kv.first)),
 			       CycloneV::bmux_type_names[std::get<2>(kv.first)], std::get<3>(kv.first));
 	new_blocks = new_tiles.size();
-	printf("links: %zu stock, %d lost, %d taken over, %d added; settings: %zu stock, %d changed; %d new logic blocks\n",
-	       a.links.size(), bad, taken_n, added, a.settings.size(), changed, new_blocks);
+	printf("links: %zu stock, %d lost, %d taken over, %d added; settings: %zu stock, %d changed; %d new logic blocks, "
+	       "%d settings in unused ALMs\n", a.links.size(), bad, taken_n, added, a.settings.size(), changed, new_blocks, in_free);
 	if (bad || changed) {
 		printf("FAIL\n");
 		return 1;

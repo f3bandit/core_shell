@@ -1,4 +1,5 @@
-"""Core patches: Super MemCard's only, and only when the user turned them on."""
+"""Core patches: Super MemCard's (only when a launch needs it or the user turned it on) and fast file loading;
+nothing else is ever picked up."""
 import os
 import tempfile
 import unittest
@@ -28,11 +29,13 @@ class MemcardOnly(unittest.TestCase):
     def test_only_memcard_patches_indexed(self):
         _patch(os.path.join(self.d, cp.PATCHES, 'NES_20260823.frontpad.v2.cspatch'), '11' * 16, '22' * 16)
         _patch(os.path.join(self.d, cp.PATCHES, 'PSX_20260807.memcard.v1.cspatch'), '33' * 16, '44' * 16)
+        _patch(os.path.join(self.d, cp.PATCHES, 'SNES_20260823.fastload.cspatch'), '55' * 16, '66' * 16)
         idx = cp.index(self.paths)
         self.assertEqual(list(idx), ['33' * 16])            # (the front-pad patch is never picked up)
+        self.assertEqual(list(cp.index(self.paths, 'fastload')), ['55' * 16])
 
     def test_off_by_default(self):
-        self.assertEqual(cp.settings(self.paths), {'memcard_patch': False})
+        self.assertEqual(cp.settings(self.paths), {'memcard_patch': False, 'fast_load': True})
         rbf = os.path.join(self.d, 'PSX_20260807.rbf')
         open(rbf, 'wb').close()
         with mock.patch.object(cp, 'index') as idx:
@@ -42,7 +45,7 @@ class MemcardOnly(unittest.TestCase):
     def test_on_when_asked(self):
         with open(os.path.join(self.d, cp.SETTINGS), 'w') as f:
             f.write('{"memcard_patch": true}')
-        self.assertEqual(cp.settings(self.paths), {'memcard_patch': True})
+        self.assertEqual(cp.settings(self.paths), {'memcard_patch': True, 'fast_load': True})
 
 
 

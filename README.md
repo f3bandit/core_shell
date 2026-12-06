@@ -228,6 +228,22 @@ warning when the running Main can't reach the card. Errors: `card busy` while a
 game of that system runs, `PSX keeps its own cards`. Details for frontends:
 [docs/CONSOLE_MODE.md](docs/CONSOLE_MODE.md#super-memcard-page).
 
+## Fast file loading
+
+Main sends a core its files (ROMs) over the HPS's GPIO bus, a handshake per 16-bit word: about 1.5 MB/s. For a
+core with a fast-load patch (`patches/<core>.fastload.cspatch`, made for that exact stock core: today SNES
+20260823), Coreshell launches the patched copy and writes its path to `/tmp/fastload.ok`. A Main with the fast path
+(Phosphor's, corehost) then sends the file's data through the HPS lightweight bridge, and a small block added to the
+core plays the words into the core's own loader exactly as Main would. Bahamut Lagoon (8 MB): 6.2 s → 1.9 s; Super
+Metroid (3 MB): under 1 s.
+
+- The stock core file never changes: the patched copy goes to `/tmp/coreshell/cores/` at launch (`corepatch/`).
+- A launch with any other Main, or any other build of the core, gets the stock core as always, and so does a launch
+  that needs the Super MemCard patch.
+- Main uses the bridge only for the file named in `/tmp/fastload.ok`, and only after the core answers on GPI 25.
+  A patched core that doesn't answer loads the usual way, and a stock core never sees a bridge access.
+- `"fast_load": false` in `settings/coreshell.json` turns it off. `plan` and `launch` answer `"fastload"`.
+
 ## Keeping up with Update All
 
 Two parts, so a console never waits on the cloud:

@@ -1,0 +1,100 @@
+#!/usr/bin/env python3
+"""build_fastload: the fast file loading patch for one stock core (run on a PC, not the MiSTer).
+
+    build_fastload.py STOCK.rbf [--map fastload/<core>] [--out DIR]
+
+fastload/fastload.v placed and routed into the stock core with the core's map (fastload/<core>/, from core_map:
+docs/finding-blocks.md):
+
+    taps.txt       NAME=NODE   what the block reads: CLK50 (the core's 50 MHz global), GO0..15/GO17/GO21 (the outputs
+                               of the core's first GPIO synchroniser, gp_outd), ACK (hps_io's acknowledge), the
+                               lightweight bridge's write channel (AWVALID, WVALID, WLAST, BREADY, AWID*, WDATA*)
+    sinks.txt      NAME=NODE   what it drives: the inputs of the second synchroniser (gp_outr) for data and strobe
+                               (D0..15, D17), GPI 25 (ST), the bridge's clock (LWCLK) and answers
+    free.txt       NODE        the stock routing into the taken-over inputs, freed for the block
+    free_alms.txt  X,Y,ALM     ALMs the stock core leaves empty inside its own logic blocks
+    tiles.txt      X,Y         the free logic blocks the block may use
+
+1. yosys        fastload/fastload.v
+2. nextpnr      placed and routed into the stock core (NPNR_BASE_RBF; nextpnr-base.patch), 50 MHz or no patch
+3. coreverify   the stock core untouched: every link and setting kept but the nodes taken over on purpose
+4. mkpatch      the difference, as DIR/<core>.fastload.cspatch (only for that exact stock file)
+
+Tools as build_patch.py: NEXTPNR, COREVERIFY, BASELINKS (tools/, built against libmistral), yosys on PATH.
+Copyright (c) 2026 f3bandit. Licensed under the Apache License 2.0 (LICENSE, NOTICE).
+"""
+import argparse
+import os
+import re
+import subprocess
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+NEXTPNR = os.environ.get('NEXTPNR', 'nextpnr-mistral')
+COREVERIFY = os.environ.get('COREVERIFY', 'coreverify')
+BASELINKS = os.environ.get('BASELINKS', 'baselinks')
+
+
+def run(cmd, env=None, log=None):
+    r = subprocess.run(cmd, env=env, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
+    if log:
+        open(log, 'w').write(r.stdout)
+    if r.returncode:
+        sys.exit('%s failed:\n%s' % (cmd[0], r.stdout[-3000:]))
+    return r.stdout
+
+
+def lines(path):
+    return [l.strip() for l in open(path) if l.strip() and not l.startswith('#')]
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('stock')
+    ap.add_argument('--map', help='the core map (default fastload/<core>)')
+    ap.add_argument('--out', default='.')
+    a = ap.parse_args()
+    core = os.path.splitext(os.path.basename(a.stock))[0]
+    mp = a.map or os.path.join(HERE, 'fastload', core)
+    if not os.path.isdir(mp):
+        sys.exit('%s: no map (%s): find the blocks first (core_map docs/finding-blocks.md)' % (core, mp))
+    taps, sinks = lines(os.path.join(mp, 'taps.txt')), lines(os.path.join(mp, 'sinks.txt'))
+    free = lines(os.path.join(mp, 'free.txt'))
+    alms = ';'.join(lines(os.path.join(mp, 'free_alms.txt')))
+    tiles = ';'.join(lines(os.path.join(mp, 'tiles.txt')))
+    clk = dict(t.split('=', 1) for t in taps)['CLK50']
+    work = os.path.join(a.out, 'work', core + '.fastload')
+    os.makedirs(work, exist_ok=True)
+
+    js = os.path.join(work, 'fastload.json')
+    run(['yosys', '-q', '-p', 'read_verilog -sv %s; synth_intel_alm -family cyclonev -noclkbuf -top top; write_json %s'
+         % (os.path.join(HERE, 'fastload', 'fastload.v'), js)])
+
+    blockf = os.path.join(work, 'block.txt')
+    open(blockf, 'w').write('')
+    env = dict(os.environ, NPNR_BASE_RBF=a.stock, NPNR_SHARE=clk, NPNR_TAPS=','.join(taps),
+               NPNR_SINKS=','.join(sinks), NPNR_FREE=','.join(free), NPNR_FREE_ALMS=alms, NPNR_ONLY_TILES=tiles,
+               NPNR_BLOCK_FILE=blockf)
+    patched = os.path.join(work, core + '.fastload.rbf')
+    log = run([NEXTPNR, '--device', '5CSEBA6U23I7', '--freq', '50', '--router', 'router2', '--json', js,
+               '--rbf', patched], env=env, log=os.path.join(work, 'nextpnr.log'))
+    fmax = re.findall(r'Max frequency for clock .clk.: ([\d.]+) MHz', log)
+    print('%s: placed and routed, %s MHz (needs 50)' % (core, fmax[-1] if fmax else '?'))
+    if not fmax or float(fmax[-1]) < 50:
+        sys.exit('  timing too tight, not making a patch')
+
+    taken = [s.split('=', 1)[1] for s in sinks] + free
+    v = run([COREVERIFY, a.stock, patched] + taken, env=dict(os.environ, COREVERIFY_FREE_ALMS=alms),
+            log=os.path.join(work, 'coreverify.log'))
+    print('  ' + v.strip().splitlines()[-2])
+    if v.strip().splitlines()[-1] != 'PASS':
+        sys.exit('  coreverify: FAIL')
+
+    out = os.path.join(a.out, core + '.fastload.cspatch')
+    p = run([sys.executable, os.path.join(HERE, 'mkpatch.py'), a.stock, patched, out,
+             '--name', 'fast file loading (bridge)'])
+    print('  ' + p.strip())
+
+
+if __name__ == '__main__':
+    main()

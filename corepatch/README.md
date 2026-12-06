@@ -1,11 +1,14 @@
-# Core patches: Super MemCard's only
+# Core patches: Super MemCard and fast file loading
 
 A core patch changes a **stock** core's bitstream on the MiSTer, as the core loads, without its source and without
-Quartus. Coreshell applies **only Super MemCard patches**
-(`patches/<core>.memcard.cspatch`), and only when a launch needs one, or with `"memcard_patch": true` in
-`coreshell/settings/coreshell.json` for every launch (off by default). Today that's one: the PSX core with the real
-memory cards in the front ports under any controller type (the stock core only lets a card in when that Pad is the
-front port's controller, SNAC-portN).
+Quartus. Coreshell applies two kinds, and nothing else (`coreshell/corepatches.py`):
+
+- **Super MemCard** (`patches/<core>.memcard.cspatch`): only when a launch needs one, or with `"memcard_patch": true`
+  in `coreshell/settings/coreshell.json` for every launch (off by default). Today that's one: the PSX core with the
+  real memory cards in the front ports under any controller type (the stock core only lets a card in when that Pad is
+  the front port's controller, SNAC-portN).
+- **Fast file loading** (`patches/<core>.fastload.cspatch`, Dec 2026): every launch of that exact stock core under a
+  Main with the fast path (Phosphor's, corehost); `"fast_load": false` turns it off. Today: SNES 20260823. Below.
 
 `PSX_20260807.memcard.cspatch` (Nov 27 2026) makes the core's own options mean what they say: **SNAC MemCard =
 Real** is the memory cards in the front ports with any Pad type from USB (NeGcon, DualShock, GunCon...: a pad command
@@ -50,6 +53,47 @@ New logic in free space: `build_patch.py STOCK.rbf --design DESIGN.v --name memc
    setting unchanged, and nothing added touches a stock clock mux.
 6. `mkpatch.py`: the difference as `<core>.memcard.vN.cspatch`.
 
+## Fast file loading (`fastload/`)
+
+Main sends a core its files over the HPS GPIO bus: hps_io's FIO protocol, a GPO write and a wait for hps_io's
+acknowledge per 16-bit word (about 1.5 MB/s). `fastload/fastload.v` adds a small block (an AXI write slave, one
+32-bit holding register, a player) that takes those words from the HPS **lightweight bridge** instead (an AXI3 write
+anywhere in 0xFF200000..0xFF3FFFFF, 32 bits = two words, low half first). The bridge is unused by stock cores (its
+clock is routed in the same way Quartus routes the f2sdram ports'); the free f2sdram ports aren't reachable (u-boot
+configures them).
+
+The block plays each word into the core exactly the way Main does: it takes over the inputs of the core's second GPIO
+synchroniser (`gp_outr`) for data (GPO 15:0) and strobe (GPO 17), reads the first synchroniser's outputs (`gp_outd`)
+so everything else passes through unchanged, and waits on hps_io's acknowledge (GPI 17) for every word. The core,
+its hps_io and its loader are untouched; the FIO commands, the start and end of a file still come from Main.
+
+- GPO 21 (unused by stock cores): fast mode. While it's 1 the block drives data and strobe; Main keeps GPO 17 low.
+- GPI 25 (0 in stock cores, through a GOUT inverter the stock core sets: the block drives its inverse): 1 = fast mode
+  on and everything sent played. Main toggles GPO 21 on, off, on and needs GPI 25 to follow each time before it
+  touches the bridge; a core that doesn't follow loads the usual way.
+- Main (phosphor-main / corehost `fpga_fastload_write`): only for the core file named in `/tmp/fastload.ok`
+  (Coreshell writes it at launch), writes the data with `writel` to the bridge, `dsb`, waits for GPI 25, clears GPO 21.
+
+Measured on a SuperStation One (Dec 5 2026, Phosphor's Main): Bahamut Lagoon (8 MB) 6210 ms → 1882 / 1907 ms,
+Super Metroid (3 MB) 986 ms, games running; the stock core with fast mode asked loads the usual way (6338 ms).
+
+Building one (`build_fastload.py STOCK.rbf`): the core's map in `fastload/<core>/` (found with core_map:
+docs/finding-blocks.md and maps/SNES_20260823.md):
+
+| file | what |
+|---|---|
+| `taps.txt` | `NAME=NODE` the block reads: CLK50 (the core's 50 MHz global), GO0..15, GO17, GO21 (gp_outd's outputs), ACK, the bridge's write channel |
+| `sinks.txt` | `NAME=NODE` it drives: gp_outr's data and strobe inputs (D0..15, D17), GPI 25 (ST), the bridge's clock (LWCLK) and answers |
+| `free.txt` | the stock routing into those inputs, freed for the block |
+| `free_alms.txt` | ALMs the stock core leaves empty inside its own logic blocks |
+| `tiles.txt` | the free logic blocks the block may use |
+
+nextpnr places and routes it (50 MHz needed; SNES: 119 MHz), `tools/coreverify` (`COREVERIFY_FREE_ALMS`: settings
+changes allowed only in those empty ALMs) checks every stock link and setting is kept but the taken-over inputs
+(SNES: 0 lost, 18 taken over, 0 changed), `mkpatch.py` makes the patch. The build is reproducible: the same patch,
+byte for byte, every time. Checked before the hardware test in a simulation of the decoded patched bitstream
+(core_map `tools/bitdecode`): slow loads unchanged, 16 fast words in 202 cycles, every word and address right.
+
 ## How it's applied (on the MiSTer)
 
 `corepatch PATCH STOCK.rbf OUT.rbf` (C, static): checks STOCK's MD5, decompresses the logic frames (Cyclone V's
@@ -60,5 +104,6 @@ writes OUT only if its MD5 is the one the patch was checked for. Under a second 
 
 Built on [Mistral](https://github.com/Ravenslofty/mistral) (Olivier Galibert and contributors, BSD 3-Clause), the
 open Cyclone V bitstream library, and [nextpnr](https://github.com/YosysHQ/nextpnr) (ISC). `nextpnr-base.patch`
-applies to nextpnr at the revision in `nextpnr-base.rev`, built against Mistral `ebfc0dd`. Mistery
+applies to nextpnr at the revision in `nextpnr-base.rev`, built against Mistral `ebfc0dd` (a newer GCC needs
+`#include <array>` added to libmistral's headers that use std::array). Mistery
 (meathax, BSD 3-Clause) was used to study the stock cores.

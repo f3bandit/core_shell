@@ -19,7 +19,9 @@ return, nothing more:
 - Whatever our Main or frontend changes for its own screen (16-bit framebuffer, fb modes, OSD) is undone before any
   other Main or core gets the screen, for every core and every Main, not one at a time.
 - Game ports and hybrid ARM games run on their own original Mains (with the shim), as stock.
-- The only core patch is Super MemCard's, opt-in (`corepatch/README.md`); no core is patched for anything else.
+- Two core patches, nothing else (`corepatch/README.md`): Super MemCard's (PSX, used when a launch needs it) and
+  fast file loading (the core's files sent through the HPS bridge; the core's own loader gets the same words). Both
+  change only that stock core, as it loads, and only that exact stock file.
 - A change that seems to need more than that is discussed before it's made.
 
 A feature that already exists in Phosphor (phosphor-main, the shell) or SS1 Tool is ported from there, not written
