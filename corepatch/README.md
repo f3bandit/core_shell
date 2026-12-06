@@ -9,7 +9,7 @@ Quartus. Coreshell applies two kinds, and nothing else (`coreshell/corepatches.p
   the front port's controller, SNAC-portN).
 - **Fast file loading** (`patches/<core>.fastload.cspatch`, Dec 2026): every launch of that exact stock core under a
   Main with the fast path (Phosphor's, corehost); `"fast_load": false` turns it off. Today: SNES 20260823,
-  MegaDrive 20260603, S32X 20260603, Gameboy 20260603, and the arcade cores jtcps15 and jtrungun. Below.
+  MegaDrive 20260603, S32X 20260603, Gameboy 20260603, and the arcade core jtrungun. Below.
 
 `PSX_20260807.memcard.cspatch` (Nov 27 2026) makes the core's own options mean what they say: **SNAC MemCard =
 Real** is the memory cards in the front ports with any Pad type from USB (NeGcon, DualShock, GunCon...: a pad command
@@ -88,20 +88,25 @@ changed, and fastcheck PASS (MegaDrive with ACK_MODEL: its acknowledge waits on 
 simulated part, the stock core's the same).
 
 Arcade (Dec 6 2026): of 310 arcade cores that load over the GPIO bus, the ones with the biggest ROM sets (CPS2, CPS3,
-PGM, Cave and most CPS1 sets already go to DDR) were tried. jtcps15 (CPS1.5, 14 MB) and jtrungun (17 MB) are built;
+PGM, Cave and most CPS1 sets already go to DDR) were tried. jtrungun (Run and Gun, 17 MB) is built;
 Raiden 2, Boogie Wings and Night Slashers don't route (router2 and router1; Raiden 2 also at gp_outd: those cores
 leave too little room). Main finds an .mra's core in `<arcade root>/cores`, so Coreshell launches an unchanged copy of the
 .mra from `/tmp/coreshell/_Arcade` with the patched core in `/tmp/coreshell/_Arcade/cores`.
 
-Both are jotego's (jtframe): their download (jtframe_dwnld.v) writes each byte straight on to SDRAM, keeps one more
+jotego's cores (jtframe): their download (jtframe_dwnld.v) writes each byte straight on to SDRAM, keeps one more
 while a write is pending, and never asks hps_io to wait, so it relies on Main's pace (about 1 µs a byte). Played as
 fast as hps_io acknowledges (about 300 ns), bytes were lost: Street Fighter Zero crashed (ILLEGAL INSTRUCTION) or its
 sprites came out damaged at 240 and 320 ns between words; at 400 ns it was right four times out of four, as at 640
-and 800 ns. `GAP` in the map's `polarity.txt` (clocks of the block's 50 MHz) holds the words that far apart: these
-two have 30 (600 ns, half as much again as the least that worked). Measured on a SuperStation One (Phosphor's Main,
-"Loading" to the game running): Street Fighter Zero (CPS Changer) 16.6 → 11.2 s, Run and Gun 19.4 → 13.8 s (its
-attract demo frame for frame the same as stock). coreverify 0 lost, 0 changed; fastcheck PASS (ACK_MODEL, 16 words
-in 481 cycles).
+and 800 ns (a jtcps15 patch built for the test). `GAP` in the map's `polarity.txt` (clocks of the block's 50 MHz)
+holds the words that far apart: jtrungun has 30 (600 ns, half as much again as the least that worked). Measured on a
+SuperStation One (Phosphor's Main, "Loading" to the game running): Run and Gun 19.4 → 13.8 s (its attract demo frame
+for frame the same as stock). coreverify 0 lost, 0 changed; fastcheck PASS (ACK_MODEL, 16 words in 481 cycles).
+
+No patch where the core has jtframe's DDR load (`JTFRAME_MR_DDRLOAD`): its .mra gives the ROM an address
+(`address="0x30000000"`), Main puts the whole ROM in DDR and the core reads it into SDRAM at its own pace. All of
+jotego's CPS1 and CPS1.5 .mra files on the SS1 do (39; Street Fighter Zero, CPS Changer: 5.3 s stock from the launch);
+only old third-party copies
+without the address (the 2 jtcps15 ones in `_Arcade Offset`) load the slow way, 18.7 s. jtrungun isn't built with it.
 
 Building one (`build_fastload.py STOCK.rbf`): the core's map in `fastload/<core>/` (found with core_map:
 docs/finding-blocks.md and maps/SNES_20260823.md):

@@ -232,7 +232,7 @@ game of that system runs, `PSX keeps its own cards`. Details for frontends:
 
 Main sends a core its files (ROMs) over the HPS's GPIO bus, a handshake per 16-bit word: about 1.5 MB/s. For a
 core with a fast-load patch (`patches/<core>.fastload.cspatch`, made for that exact stock core: SNES 20260823,
-MegaDrive 20260603, S32X 20260603, Gameboy 20260603, and the arcade cores jtcps15 (CPS1.5, CPS Changer) and jtrungun),
+MegaDrive 20260603, S32X 20260603, Gameboy 20260603, and the arcade core jtrungun),
 Coreshell launches the patched copy and writes its path to `/tmp/fastload.ok`. A Main with the fast path
 (Phosphor's, corehost) then sends the file's data through the HPS lightweight bridge, and a small block added to the
 core plays the words into the core's own loader exactly as Main would. Measured on a SuperStation One (the game
@@ -249,12 +249,14 @@ Arcade, from Phosphor's "Loading" to the game running (the .mra's ROMs read from
 
 | Core | Game | Stock | Fast |
 |---|---|---|---|
-| jtcps15 | Street Fighter Zero (CPS Changer, 14 MB) | 16.6 s | 11.2 s |
 | jtrungun | Run and Gun (17 MB) | 19.4 s | 13.8 s |
 
 jotego's cores (jtframe) write each byte of a ROM straight on to SDRAM without asking Main to wait, and keep only
 two while the SDRAM is busy: they rely on Main's own pace. Their patches hold the words at least 600 ns apart
-(Street Fighter Zero's graphics come out damaged at 320 ns, right at 400 ns).
+(Street Fighter Zero's graphics came out damaged at 320 ns, right at 400 ns). Most of his cores don't need one: built
+with jtframe's DDR load, their .mra gives the ROM an address (`address="0x30000000"`), Main puts it in DDR at once and
+the core reads it at its own pace (all 39 of his CPS1 and CPS1.5 .mra files on the SS1: Street Fighter Zero, CPS Changer, 5.3 s stock from the
+launch).
 
 Only cores that load big files the slow way get one: GBA, N64 and NeoGeo's big ROMs already go straight into DDR,
 disc systems read at CD speed, and the other consoles' games are small (corepatch/README.md).
