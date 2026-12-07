@@ -780,6 +780,12 @@
   "has_profile": false
  },
  {
+  "rbf": "_RA_Cores/Cores/MegaCD.rbf",
+  "md5": "0dc82c2f2c84a28b7e7e0376a5232a5c",
+  "db": "theypsilon/RetroAchievementsDB_MiSTer",
+  "has_profile": true
+ },
+ {
   "rbf": "_RA_Cores/Cores/MegaDrive.rbf",
   "md5": "ba44684e4c23b38a69e9b423f248e022",
   "db": "theypsilon/RetroAchievementsDB_MiSTer",
@@ -794,6 +800,12 @@
  {
   "rbf": "_RA_Cores/Cores/SNES.rbf",
   "md5": "ceb180061b08b359a139c4271c3a330c",
+  "db": "theypsilon/RetroAchievementsDB_MiSTer",
+  "has_profile": true
+ },
+ {
+  "rbf": "_RA_Cores/Cores/Saturn.rbf",
+  "md5": "fffd9dbc4df7cd548a0445b441d026cb",
   "db": "theypsilon/RetroAchievementsDB_MiSTer",
   "has_profile": true
  },
@@ -1140,6 +1152,12 @@
   "has_profile": false
  },
  {
+  "rbf": "_SNAC+LLAPI Enhanced/cores/jtcontra_llapi22.rbf",
+  "md5": "b2820e4fbdb12f7be8ed20c046e7e6db",
+  "db": "llapi_folder",
+  "has_profile": false
+ },
+ {
   "rbf": "_SNAC+LLAPI Enhanced/cores/jtcop_llapi20.rbf",
   "md5": "4c5efc238efc9d0c57ffe1f2b7a1f2d9",
   "db": "llapi_folder",
@@ -1466,6 +1484,18 @@
  {
   "rbf": "_SNAC+LLAPI Enhanced/cores/jts16_llapi21.rbf",
   "md5": "6c6d3a0b2928dbb3c8b408934f757624",
+  "db": "llapi_folder",
+  "has_profile": false
+ },
+ {
+  "rbf": "_SNAC+LLAPI Enhanced/cores/jts16b_llapi22.rbf",
+  "md5": "6a1c8c3449d29c2a7677c70e7b7500d1",
+  "db": "llapi_folder",
+  "has_profile": false
+ },
+ {
+  "rbf": "_SNAC+LLAPI Enhanced/cores/jts16b_multi_llapi22.rbf",
+  "md5": "5c949b2a685bcaf2540357090cfd632f",
   "db": "llapi_folder",
   "has_profile": false
  },

@@ -38,8 +38,8 @@
   "version": "260912"
  },
  "main_source": {
-  "commit": "6e943e565776eef92f198bf2d60fae41c66c1cf7",
-  "date": "2026-12-05",
+  "commit": "5771e3e67cca29082bdb8b5e4b33c5109168e25f",
+  "date": "2026-12-06",
   "failed": []
  },
  "needs_dump": [
@@ -77,8 +77,10 @@
   "_Console/GameAndWatch_20230630.rbf0e9a2dd421a781733d01816f430733ba",
   "_Other/3S-ARM_20261021.rbfd4a8e7ab1305f62b7c32cce83617213a",
   "_Other/DVD_20261122.rbf53a913f3903720c9fc1d112ca7f553ae",
+  "_RA_Cores/Cores/MegaCD.rbf0dc82c2f2c84a28b7e7e0376a5232a5c",
   "_RA_Cores/Cores/MegaDrive.rbfba44684e4c23b38a69e9b423f248e022",
   "_RA_Cores/Cores/NES.rbf1fda35b272d0ac202c7645100902c792",
-  "_RA_Cores/Cores/SNES.rbfceb180061b08b359a139c4271c3a330c"
+  "_RA_Cores/Cores/SNES.rbfceb180061b08b359a139c4271c3a330c",
+  "_RA_Cores/Cores/Saturn.rbffffd9dbc4df7cd548a0445b441d026cb"
  ]
 }
