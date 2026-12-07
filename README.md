@@ -230,6 +230,10 @@ game of that system runs, `PSX keeps its own cards`. Details for frontends:
 
 ## Fast file loading
 
+A test, kept in the repo but not in the releases: the release leaves out the fast-load patches (`patches/*.fastload.cspatch`)
+and the block (`corepatch/fastload/`), so no core is patched for it on a console. To try it, copy a patch into the
+console's `coreshell/patches/`.
+
 Main sends a core its files (ROMs) over the HPS's GPIO bus, a handshake per 16-bit word: about 1.5 MB/s. For a
 core with a fast-load patch (`patches/<core>.fastload.cspatch`, made for that exact stock core: SNES 20260823,
 MegaDrive 20260603, S32X 20260603, Gameboy 20260603, and the arcade core jtrungun),

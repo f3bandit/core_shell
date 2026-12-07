@@ -65,6 +65,8 @@ jobs:
           cp README.md LICENSE pkg/
           cp corepatch/corepatch pkg/bin/
           rm -f pkg/corepatch/corepatch
+          # fast file loading is a test: its patches and the block stay in the repo, out of the release
+          rm -rf pkg/corepatch/fastload pkg/patches/*.fastload.cspatch
           find pkg -name __pycache__ -prune -exec rm -rf {} +
           echo "$TAG" > pkg/VERSION
           tar czf coreshell.tar.gz -C pkg .

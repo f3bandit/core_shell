@@ -9,7 +9,8 @@ Quartus. Coreshell applies two kinds, and nothing else (`coreshell/corepatches.p
   the front port's controller, SNAC-portN).
 - **Fast file loading** (`patches/<core>.fastload.cspatch`, Dec 2026): every launch of that exact stock core under a
   Main with the fast path (Phosphor's, corehost); `"fast_load": false` turns it off. Today: SNES 20260823,
-  MegaDrive 20260603, S32X 20260603, Gameboy 20260603, and the arcade core jtrungun. Below.
+  MegaDrive 20260603, S32X 20260603, Gameboy 20260603, and the arcade core jtrungun. Below. A test: the release
+  leaves these patches and `corepatch/fastload/` out (release.yml), so on a console nothing is patched for it.
 
 `PSX_20260807.memcard.cspatch` (Nov 27 2026) makes the core's own options mean what they say: **SNAC MemCard =
 Real** is the memory cards in the front ports with any Pad type from USB (NeGcon, DualShock, GunCon...: a pad command
