@@ -217,10 +217,19 @@ def _patch_to(exe, patch, result, rbf_file, outdir, prefix, log):
 
 
 # Arcade games (.mra): Main finds the core by the <rbf> name in <arcade root>/cores, the arcade root being the .mra's
-# path up to its first "/_" folder (mra_loader.cpp set_arcade_root / get_rbf), and the ROMs in the games' mame folder
-# whatever the root. So a fast-load patched arcade core goes into ARCADE/cores and an unchanged copy of the .mra into
-# ARCADE: Main loads that copy, the patched core and the same ROMs.
+# path up to its first "/_" folder (mra_loader.cpp set_arcade_root / get_rbf), and the ROMs in games/mame, or with no
+# games/mame folder in <arcade root>/mame (and a zip named /x/y.zip in <that root>/x). So a fast-load patched arcade
+# core goes into ARCADE/cores, an unchanged copy of the .mra into ARCADE, and the real arcade root's other folders
+# (mame, hbmame...) are linked into ARCADE: Main loads that copy, the patched core and the same ROMs.
 ARCADE = '/tmp/coreshell/_Arcade'
+
+
+def arcade_root(mra):
+    """Main's arcade root for this .mra: its path up to the end of its first "/_" folder, or None (Main then uses
+    the SD card's root)."""
+    i = mra.find('/_')
+    j = mra.find('/', i + 1) if i >= 0 else -1
+    return mra[:j] if j >= 0 else None
 
 
 def mra_core(mra):
@@ -233,11 +242,10 @@ def mra_core(mra):
         return None, ''
     name = (root.findtext('rbf') or '').strip()
     setname = (root.findtext('setname') or '').strip()
-    i = mra.find('/_')
-    j = mra.find('/', i + 1) if i >= 0 else -1
-    if not name or j < 0:
+    top = arcade_root(mra)
+    if not name or not top:
         return None, setname
-    cores = os.path.join(mra[:j], 'cores')
+    cores = os.path.join(top, 'cores')
     best = ''
     try:
         files = os.listdir(cores)
@@ -276,11 +284,18 @@ def _arcade_fastload(paths, mra, log=None, running=None):
         exe = os.path.join(paths.root, EXE)
         patch, result = index(paths, 'fastload')[md5_of(rbf_file)]
         cores = os.path.join(ARCADE, 'cores')
+        for old in glob.glob(os.path.join(cores, '*.rbf')):     # only this game's core where Main looks
+            if os.path.basename(old) != os.path.basename(rbf_file):
+                os.remove(old)
         if not _patch_to(exe, patch, result, rbf_file, cores, rbf_name.split('_')[0], log):
             return None
-        os.makedirs(ARCADE, exist_ok=True)
-        for old in glob.glob(os.path.join(ARCADE, '*.mra')):
-            os.remove(old)
+        for old in os.listdir(ARCADE):                          # the last game's .mra copy and links
+            if old.lower().endswith('.mra') or os.path.islink(os.path.join(ARCADE, old)):
+                os.remove(os.path.join(ARCADE, old))
+        top = arcade_root(mra)
+        for d in sorted(os.listdir(top)):                       # its ROM folders where Main looks without games/mame
+            if d != 'cores' and os.path.isdir(os.path.join(top, d)) and not os.path.lexists(os.path.join(ARCADE, d)):
+                os.symlink(os.path.join(top, d), os.path.join(ARCADE, d))
         copy = os.path.join(ARCADE, os.path.basename(mra))
         with open(mra, 'rb') as a, open(copy, 'wb') as b:
             b.write(a.read())

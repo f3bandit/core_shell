@@ -716,7 +716,8 @@ class Coreshell(object):
 
     def _arcade_launch(self, req):
         """An arcade game: its .mra, which names its own core and ROMs (Main reads it): Coreshell loads it as it is,
-        with the launch log, as phosphord did (play.c)."""
+        with the launch log, as phosphord did (play.c); with a fast-load patch for its core, an unchanged copy of it
+        that finds the patched core (corepatches.arcade_fastload)."""
         mra = req.get('rom') or ''
         _step('start', 'arcade %s' % (mra or '(none)'))
         if not mra.lower().endswith('.mra') or not os.path.isfile(mra):

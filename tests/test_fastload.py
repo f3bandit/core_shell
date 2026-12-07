@@ -148,6 +148,21 @@ class ArcadeFastload(Fastload):
         self.assertEqual(cp.mra_core(copy)[0], patched)                   # Main finds the patched core from the copy
         self.assertEqual(open(self.core, 'rb').read(), b'stock core')
 
+    def test_rom_folders(self):
+        # no games/mame: Main looks for the ROMs in <arcade root>/mame, so the copy's root links to the real one's
+        mame = os.path.join(self.tmp.name, '_Arcade', 'mame')
+        os.makedirs(mame)
+        os.makedirs(os.path.join(self.arcade, 'cores'))
+        open(os.path.join(self.arcade, 'cores', 'jtold.rbf'), 'wb').close()          # the last game's core
+        copy = cp.arcade_fastload(self.paths, self.mra, running=self.fast)
+        self.assertEqual(cp.arcade_root(copy), self.arcade)
+        self.assertEqual(os.path.realpath(os.path.join(self.arcade, 'mame')), os.path.realpath(mame))
+        self.assertTrue(os.path.islink(os.path.join(self.arcade, '_alternatives')))
+        self.assertFalse(os.path.islink(os.path.join(self.arcade, 'cores')))
+        self.assertEqual(os.listdir(os.path.join(self.arcade, 'cores')), ['TEST_20260101.rbf'])
+        cp.arcade_fastload(self.paths, self.mra, running=self.fast)                 # again: the same, no errors
+        self.assertEqual(sorted(os.listdir(self.arcade)), ['Test Game (World).mra', '_alternatives', 'cores', 'mame'])
+
     def test_stock_main(self):
         cp.arcade_fastload(self.paths, self.mra, running=self.fast)
         self.assertIsNone(cp.arcade_fastload(self.paths, self.mra, running=self.stock))

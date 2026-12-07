@@ -91,7 +91,8 @@ Arcade (Dec 6 2026): of 310 arcade cores that load over the GPIO bus, the ones w
 PGM, Cave and most CPS1 sets already go to DDR) were tried. jtrungun (Run and Gun, 17 MB) is built;
 Raiden 2, Boogie Wings and Night Slashers don't route (router2 and router1; Raiden 2 also at gp_outd: those cores
 leave too little room). Main finds an .mra's core in `<arcade root>/cores`, so Coreshell launches an unchanged copy of the
-.mra from `/tmp/coreshell/_Arcade` with the patched core in `/tmp/coreshell/_Arcade/cores`.
+.mra from `/tmp/coreshell/_Arcade` with the patched core in `/tmp/coreshell/_Arcade/cores`, and the real arcade
+root's other folders linked there (with no games/mame folder Main reads the ROMs from `<arcade root>/mame`).
 
 jotego's cores (jtframe): their download (jtframe_dwnld.v) writes each byte straight on to SDRAM, keeps one more
 while a write is pending, and never asks hps_io to wait, so it relies on Main's pace (about 1 µs a byte). Played as
