@@ -936,14 +936,8 @@
   "has_profile": false
  },
  {
-  "rbf": "_SNAC+LLAPI Enhanced/_Utilities/LLAPI_Tool_13_Experimental_20261205.rbf",
-  "md5": "2bae2a3e3e2c3246ec3354dab33e813a",
-  "db": "llapi_folder",
-  "has_profile": false
- },
- {
-  "rbf": "_SNAC+LLAPI Enhanced/_Utilities/LLAPI_Tool_20261205.rbf",
-  "md5": "60554521d7a297774d0f2a21f60f9e0b",
+  "rbf": "_SNAC+LLAPI Enhanced/_Utilities/Controller_Lab_20261208.rbf",
+  "md5": "0ea2f09ce6568c4ec829aee0d5830377",
   "db": "llapi_folder",
   "has_profile": false
  },
@@ -1418,6 +1412,12 @@
  {
   "rbf": "_SNAC+LLAPI Enhanced/cores/jtpole_llapi22.rbf",
   "md5": "efc49363a82a58664107b11ddd849ef7",
+  "db": "llapi_folder",
+  "has_profile": false
+ },
+ {
+  "rbf": "_SNAC+LLAPI Enhanced/cores/jtprmr_llapi22_test.rbf",
+  "md5": "a06e20a198eb27f7144844d338021c33",
   "db": "llapi_folder",
   "has_profile": false
  },
