@@ -327,7 +327,8 @@ class Coreshell(object):
 
     def cmd_events(self, req):
         """What happened since seq ({"since": seq, "wait": up to 30 s for one}): game_started, rom_loaded,
-        game_ended, saves, core_changed, achievement_unlocked, retroachievements (events.py)."""
+        game_ended, saves, core_changed (events.py); addon_started/addon_ended (takeover.py), main (mains.py), caps
+        (caps.py) and kernel (kernel.py)."""
         evs, last = self.events.since(int(req.get('since') or 0), req.get('wait') or 0)
         return {'events': evs, 'seq': last}
 
