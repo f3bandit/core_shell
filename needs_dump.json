@@ -672,14 +672,38 @@
   "has_profile": false
  },
  {
-  "rbf": "_Enhanced SNAC+LLAPI/_Utilities/Audio_Lab_20261210.rbf",
+  "rbf": "_Enhanced SNAC+LLAPI/_Utilities/Audio_Lab_20261211.rbf",
   "md5": "aab0345231eaa4fa152ce13e1fbc002f",
   "db": "llapi_folder",
   "has_profile": false
  },
  {
-  "rbf": "_Enhanced SNAC+LLAPI/_Utilities/Controller_Lab_20261209.rbf",
-  "md5": "5041eb801de391d3122af9c556fbc014",
+  "rbf": "_Enhanced SNAC+LLAPI/_Utilities/Controller_Lab_20261211.rbf",
+  "md5": "cbd1b405a82bbcc7a9c4a239d2e31025",
+  "db": "llapi_folder",
+  "has_profile": false
+ },
+ {
+  "rbf": "_Enhanced SNAC+LLAPI/_Utilities/Display_Lab_20261211.rbf",
+  "md5": "b4074f28ddf687f32b3430872bb0d254",
+  "db": "llapi_folder",
+  "has_profile": false
+ },
+ {
+  "rbf": "_Enhanced SNAC+LLAPI/_Utilities/Memory_Lab_v0.7_RC1_20261211.rbf",
+  "md5": "3f6a5c349d80de49def37e4b1e25b794",
+  "db": "llapi_folder",
+  "has_profile": false
+ },
+ {
+  "rbf": "_Enhanced SNAC+LLAPI/_Utilities/Memory_Lab_v0.8_RC1_Dual_20261211.rbf",
+  "md5": "fc9ea6e838ff05cc22f8b3b6658f9bf9",
+  "db": "llapi_folder",
+  "has_profile": false
+ },
+ {
+  "rbf": "_Enhanced SNAC+LLAPI/_Utilities/Memory_Lab_v0.8_RC1_VGA_20261211.rbf",
+  "md5": "d3b2e7bfce42f74c7f586ddcc613c53d",
   "db": "llapi_folder",
   "has_profile": false
  },
