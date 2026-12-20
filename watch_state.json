@@ -6,7 +6,7 @@
   },
   "MiSTer_3S-ARM": {
    "db": "MultiDatabases/3s-arm",
-   "md5": "36d0d58c50a1ce02c69c6f10cb958292"
+   "md5": "5c0914f6bc1b7c452b652a5f220433e2"
   },
   "MiSTer_DVDcss": {
    "db": "MultiDatabases/mister-dvd",
@@ -38,8 +38,8 @@
   "version": "260912"
  },
  "main_source": {
-  "commit": "985a386126c6cb0f2ba0bfc95a9da50bc1301632",
-  "date": "2026-12-18",
+  "commit": "61378e4bd003eb9827ca513c6fcc21ae58c302a3",
+  "date": "2026-12-19",
   "failed": []
  },
  "needs_dump": [
