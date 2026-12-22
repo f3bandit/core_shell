@@ -1735,7 +1735,7 @@
  },
  {
   "rbf": "_RA_Cores/Cores/MegaCD.rbf",
-  "md5": "0dc82c2f2c84a28b7e7e0376a5232a5c",
+  "md5": "48d087d91e884ef3d4f67fc0f77b62d4",
   "db": "theypsilon/RetroAchievementsDB_MiSTer",
   "has_profile": true
  },
@@ -1752,6 +1752,12 @@
   "has_profile": true
  },
  {
+  "rbf": "_RA_Cores/Cores/S32X.rbf",
+  "md5": "a4d2a3209ad0aca748243d0fe4902056",
+  "db": "theypsilon/RetroAchievementsDB_MiSTer",
+  "has_profile": true
+ },
+ {
   "rbf": "_RA_Cores/Cores/SNES.rbf",
   "md5": "ceb180061b08b359a139c4271c3a330c",
   "db": "theypsilon/RetroAchievementsDB_MiSTer",
@@ -1759,7 +1765,7 @@
  },
  {
   "rbf": "_RA_Cores/Cores/Saturn.rbf",
-  "md5": "fffd9dbc4df7cd548a0445b441d026cb",
+  "md5": "7950b325cce6f9d17f7d391d928711d5",
   "db": "theypsilon/RetroAchievementsDB_MiSTer",
   "has_profile": true
  },
