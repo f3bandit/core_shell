@@ -558,8 +558,8 @@
   "has_profile": false
  },
  {
-  "rbf": "_Console (Dual SDRAM)/Saturn_20250927.rbf",
-  "md5": "fbc628a990d9806e156ebac620826253",
+  "rbf": "_Console (Dual SDRAM)/Saturn_20261223.rbf",
+  "md5": "70ef1edfe4ee7a5d3ce643a789e291bf",
   "db": "TheJesusFish/Dual-Ram-Console-Cores",
   "has_profile": false
  },
@@ -726,14 +726,14 @@
   "has_profile": false
  },
  {
-  "rbf": "_Enhanced SNAC+LLAPI/_Utilities/Memory_Lab_v1.0_XDS_Dual_RAM_20261213.rbf",
-  "md5": "2683cd32eb042a1b1b0dcff9dc970e5d",
+  "rbf": "_Enhanced SNAC+LLAPI/_Utilities/Memory_Lab_v1.2_RC2_XDS_Dual_RAM_20261230.rbf",
+  "md5": "50bfdf3ac19f3ee257e7102b4024d61d",
   "db": "llapi_folder",
   "has_profile": false
  },
  {
-  "rbf": "_Enhanced SNAC+LLAPI/_Utilities/Memory_Lab_v1.0_XSD_Single_RAM_20261213.rbf",
-  "md5": "f7e868903c0403fe09c2f2274e421290",
+  "rbf": "_Enhanced SNAC+LLAPI/_Utilities/Memory_Lab_v1.2_RC2_XSD_Single_RAM_20261230.rbf",
+  "md5": "12b3ba3e28c4d1299e84e113f7096741",
   "db": "llapi_folder",
   "has_profile": false
  },
